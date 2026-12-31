@@ -11,6 +11,17 @@ MISS_LIMITS = {
     "entertainment_fan": 4,
     "current_affairs_fan": 6,
 }
+# Persona ID -> the topic it reads in full. It sees only headlines for the others.
+INTERESTS = {
+    "sports_fan": "sports",
+    "entertainment_fan": "entertainment",
+    "current_affairs_fan": "current_affairs",
+}
+TOPIC_NAMES = {
+    "sports": "sports",
+    "entertainment": "entertainment",
+    "current_affairs": "current affairs (politics, business and technology)",
+}
 
 # ----- News -----
 
@@ -80,6 +91,7 @@ LOCKED_DATES = {
 
 CREATOR_MODEL = "claude-sonnet-5-6"  # only for picking answers and writing clues
 CHECKER_MODEL = "claude-haiku-5-5"  # the clue check and the fact check
+PLAYER_MODEL = "claude-haiku-5-5"  # fixed for every official game
 # Haiku's thinking is off. Sonnet 5.6 does not allow that, so it thinks at low effort.
 THINKING = {CREATOR_MODEL: "adaptive", CHECKER_MODEL: "disabled"}
 
@@ -89,6 +101,7 @@ PRICES = {
     CHECKER_MODEL: {"input": 0.10, "cache_write": 0.125, "cache_read": 0.01, "output": 0.50},
 }
 RUN_LIMIT = 0.50  # dollars for one day's creator run
+PLAYER_TRIAL_LIMIT = 0.15  # dollars for one trial of the player
 PROJECT_LIMIT = 5.00  # dollars for the whole project
 CHARACTERS_PER_TOKEN = 2.7  # a little below the 2.8 measured; used before a call is sent
 
@@ -97,6 +110,7 @@ PICK_MAX_TOKENS = 10_000
 WRITE_MAX_TOKENS = 12_000
 REWRITE_MAX_TOKENS = 7_000
 CHECK_MAX_TOKENS = 2_000
+PLAY_MAX_TOKENS = 400  # one move
 
 # ----- Answers and clues -----
 

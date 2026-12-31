@@ -166,6 +166,10 @@ Do not expose the full puzzle JSON to the player, because the required submissio
 9. Count unique correctly solved words, not the number of correct attempts.
 10. Record unattempted clues separately in internal evaluation records. Do not invent blank attempts for the official JSON.
 
+A move that breaks the rules (wrong length, does not fit the letters showing, or a clue that cannot be played) is asked for once more. If the second reply is no better, it counts as a blank, so it costs a miss. The check uses only what the player can already see.
+
+One fixed prompt serves all three personas. It asks the player to solve as many words as it can from its news and what an ordinary Indian fan would know, and to leave a blank otherwise. Nothing is tuned towards a score.
+
 The referee and session state are deterministic and unit-testable. LLM calls are limited to choosing a clue and producing a guess; stop conditions and scoring are enforced in code.
 
 ## Self-improvement loop

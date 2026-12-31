@@ -25,16 +25,19 @@ class BudgetError(AiError):
 class Claude:
     """One run for one news day. It keeps count of what the run has spent."""
 
-    def __init__(self, news_date, data_dir=DATA, client=None):
+    def __init__(self, news_date, data_dir=DATA, client=None, limit=None):
         self.news_date = str(news_date)
         self.data_dir = data_dir
         self.spent = 0.0  # dollars, this run only
+        self.limit = limit or config.RUN_LIMIT
         self._client = client  # tests pass a fake one
 
-    def ask(self, label, model, system, prompt, schema, max_tokens, shared=""):
+    def ask(self, label, model, system, prompt, schema, max_tokens, shared="", game=""):
         """Send one request and return the reply as a dict that follows the schema.
 
         shared: long text that several calls repeat. It is cached, so repeats cost 5-10%.
+        game: which game a move belongs to. It is not sent. It keeps two games from sharing
+        saved replies, while a game that was cut short can still continue for free.
         """
         content = [{"type": "text", "text": prompt}]
         if shared:
@@ -50,7 +53,7 @@ class Claude:
         }
 
         # The file name is a fingerprint of the whole request: any change means a new call.
-        fingerprint = hashlib.sha256(json.dumps(request, sort_keys=True).encode()).hexdigest()
+        fingerprint = hashlib.sha256((json.dumps(request, sort_keys=True) + game).encode()).hexdigest()
         saved = self.data_dir / self.news_date / "ai" / f"{fingerprint[:20]}.json"
         if saved.exists():
             return json.loads(saved.read_text(encoding="utf-8"))
@@ -75,9 +78,9 @@ class Claude:
             raise AiError("this prompt is over 100,000 tokens, where Haiku costs 5 times more")
         price = config.PRICES[model]
         worst = (tokens * price["cache_write"] + max_tokens * price["output"]) / 1_000_000
-        if self.spent + worst > config.RUN_LIMIT:
+        if self.spent + worst > self.limit:
             raise BudgetError(f"this run has spent ${self.spent:.3f} and the next call could "
-                              f"pass the ${config.RUN_LIMIT:.2f} limit")
+                              f"pass the ${self.limit:.2f} limit")
         total = project_total(self.data_dir)
         if total + worst > config.PROJECT_LIMIT:
             raise BudgetError(f"the project has spent ${total:.3f} and the next call could "

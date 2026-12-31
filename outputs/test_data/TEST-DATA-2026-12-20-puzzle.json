@@ -1,0 +1,256 @@
+{
+  "puzzle_id": "TEST-DATA-2026-12-20",
+  "news_date": "2026-12-20",
+  "grid": [
+    "#T##K#M##",
+    "#E##O#A#D",
+    "#N#KHARGE",
+    "#D##L#V#E",
+    "DUBAI#E#P",
+    "#L####L#I",
+    "#K######K",
+    "#A##GOWDA",
+    "IRAN#####"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "TENDULKAR",
+      "clue": "Batting great with a towering 51 Test centuries",
+      "topic": "sports",
+      "source": {
+        "title": "Joe Root will ‘100 percent’ surpass Sachin Tendulkar's Test record: James Anderson says England captain can do it in ‘next 18 months’",
+        "url": "https://www.hindustantimes.com/cricket/joe-root-will-100-percent-surpass-sachin-tendulkars-test-record-james-anderson-says-england-captain-can-do-it-in-next-18-months-101797743541782-amp.html",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "KOHLI",
+      "clue": "Who helped captain Gill add an unbroken 273 in Ahmedabad?",
+      "topic": "sports",
+      "source": {
+        "title": "Character, conviction: Gambhir breaks silence after ODI series win over Sri Lanka",
+        "url": "https://www.cnbctv18.com/sports/character-conviction-gambhir-breaks-silence-after-odi-series-win-over-sri-lanka-20057658.htm",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "MARVEL",
+      "clue": "Studio whose cinematic universe brings the Avengers to the big screen",
+      "topic": "entertainment",
+      "source": {
+        "title": "'Avengers: Doomsday' becomes fastest English film to hit ₹150 crore net in India, crosses ₹300 crore overall",
+        "url": "https://www.cnbctv18.com/entertainment/avengers-doomsday-becomes-fastest-english-film-to-hit-rs-150-crore-net-in-india-crosses-%e2%82%b9300-crore-overall-20057660.htm",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "DEEPIKA",
+      "clue": "Besides Rani Mukerji and Suhana, which leading lady stars in 'King'?",
+      "topic": "entertainment",
+      "source": {
+        "title": "King trailer lights up Burj Khalifa as film's cast descends on Dubai, Shah Rukh Khan strikes his signature pose at world’s tallest building",
+        "url": "https://www.hindustantimes.com/entertainment/bollywood/king-trailer-lights-up-burj-khalifa-cast-descends-on-dubai-shah-rukh-khan-strikes-his-signature-pose-suhana-khan-abhishek-bachchan-jaideep-ahlawat-101797733644856-amp.html",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 4,
+      "answer": "KHARGE",
+      "clue": "Who alleged AAP handed its Rajya Sabha seats to wealthy businesspeople?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Congress Announces Five Guarantees For Punjab, Promises Free Electricity And Interest-Free Loan",
+        "url": "https://news.abplive.com/elections/punjab-assembly-elections-2027-congress-announces-five-guarantees-for-punjab-promises-free-electricity-and-interest-free-loans-1880970",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "DUBAI",
+      "clue": "City where India's young women successfully defended their Asia Cup crown",
+      "topic": "sports",
+      "source": {
+        "title": "Mohsin Naqvi faces another snub as India U19 women refuse to accept Asia Cup trophy after beating Sri Lanka in final",
+        "url": "https://www.hindustantimes.com/cricket/mohsin-naqvi-faces-another-snub-as-india-u19-women-refuse-to-accept-asia-cup-trophy-after-beating-sri-lanka-in-final-101797773624613.html",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 5,
+      "answer": "GOWDA",
+      "clue": "Former Prime Minister who is the patriarch of the JD(S)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "JD(S) promises to field women in 90 constituencies during Karnataka Assembly polls",
+        "url": "https://www.cnbctv18.com/india/politics/jds-promises-to-field-women-in-90-constituencies-during-karnataka-assembly-polls-20057696.htm",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "IRAN",
+      "clue": "Where did some gamers reportedly pay around USD 100 per copy?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "GTA 6 faces ban in Iran over violence and adult content; here's what happened - India TV News",
+        "url": "https://www.indiatvnews.com/technology/news/gta-6-faces-ban-in-iran-over-violence-and-adult-content-here-s-what-happened-2026-12-20-1062380",
+        "published_date": "2026-12-20"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "DUBAI"
+        },
+        {
+          "word": "1D",
+          "guess": "TENDULKAR"
+        },
+        {
+          "word": "2D",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "4D",
+          "guess": "DEEPIKA"
+        },
+        {
+          "word": "7A",
+          "guess": "GOWDA"
+        },
+        {
+          "word": "3D",
+          "guess": "MARVEL"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "DEEPIKA"
+        },
+        {
+          "word": "1D",
+          "guess": "TENDULKAR"
+        },
+        {
+          "word": "3D",
+          "guess": "MARVEL"
+        },
+        {
+          "word": "6A",
+          "guess": "DUBAI"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": "KHARGE"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "TENDULKAR"
+        },
+        {
+          "word": "5A",
+          "guess": "KHARGE"
+        },
+        {
+          "word": "3D",
+          "guess": "MARVEL"
+        },
+        {
+          "word": "8A",
+          "guess": "IRAN"
+        },
+        {
+          "word": "7A",
+          "guess": "GOWDA"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": "DUBAI"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": "DEEPIKA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}
