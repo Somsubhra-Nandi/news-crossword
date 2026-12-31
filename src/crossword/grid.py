@@ -38,18 +38,19 @@ class Grid:
 
 
 def build_grids(candidates, seed, max_grids=20, time_limit=5.0,
-                size=GRID_SIZE, word_count=WORD_COUNT):
+                size=GRID_SIZE, word_count=WORD_COUNT, allowed=None):
     """Return up to max_grids different valid grids.
 
     The same seed gives the same grids in the same order. The time limit (in
     seconds) can only cut that list short. Raises GridError if none are found.
+    allowed(used words, next word) can refuse a word, for rules such as one per story.
     """
     _check_candidates(candidates, size, word_count)
     rng = random.Random(seed)
     deadline = time.monotonic() + time_limit
     found = {}  # rows -> Grid, so the same grid is never kept twice
     while len(found) < max_grids and time.monotonic() < deadline:
-        cells = _build_one(candidates, rng, deadline, size, word_count)
+        cells = _build_one(candidates, rng, deadline, size, word_count, allowed)
         if cells is not None:
             rows = tuple(
                 "".join(cells.get((r, c), EMPTY) for c in range(size)) for r in range(size)
@@ -103,7 +104,7 @@ def _check_candidates(candidates, size, word_count):
         raise ValueError(f"need at least {word_count} candidate words")
 
 
-def _build_one(candidates, rng, deadline, size, word_count):
+def _build_one(candidates, rng, deadline, size, word_count, allowed=None):
     """Try one random start. Returns {(row, col): letter}, or None if it failed."""
     first = rng.choice(candidates)
     direction = rng.choice(list(STEP))
@@ -116,7 +117,8 @@ def _build_one(candidates, rng, deadline, size, word_count):
         nonlocal tries_left
         if len(used_words) == word_count:
             return cells
-        for move in _possible_moves(candidates, cells, used_directions, used_words, rng, size):
+        words = [w for w in candidates if allowed is None or allowed(used_words, w)]
+        for move in _possible_moves(words, cells, used_directions, used_words, rng, size):
             if tries_left == 0 or time.monotonic() > deadline:
                 return None
             tries_left -= 1
