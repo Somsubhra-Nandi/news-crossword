@@ -1,5 +1,9 @@
 """Grid selection, tested on made-up words. Claude is never used."""
+import json
+import os
 import random
+import subprocess
+import sys
 from collections import Counter
 
 import pytest
@@ -138,3 +142,33 @@ def test_predictions_do_not_reach_the_player(clue_set):
     assert set(puzzle) == {"puzzle_id", "news_date", "grid", "words"}
     assert set(puzzle["words"][0]) == {"id", "direction", "row", "col", "answer", "clue", "topic",
                                        "source"}
+
+
+def test_the_same_puzzle_whatever_the_computer(tmp_path, clue_set):
+    """Text hashing differs in every Python process, and a slow clock stands in for a slow computer."""
+    (tmp_path / "clues.json").write_text(json.dumps(clue_set), encoding="utf-8")
+    code = """
+import json, sys, time
+from crossword import choose_grid, config
+config.GRIDS_TO_BUILD, config.REPORT_GAMES = 15, 200
+real, speed = time.monotonic, float(sys.argv[1])
+time.monotonic = lambda: real() * speed
+puzzle, p = choose_grid.choose_puzzle(json.load(open("clues.json", encoding="utf-8")),
+                                      choose_grid.START_PLAYBOOK, 7, "T")
+p["search"].pop("seconds")
+print(json.dumps([puzzle, p], sort_keys=True))
+"""
+    results = [subprocess.run([sys.executable, "-c", code, speed], cwd=tmp_path, capture_output=True,
+                              text=True, check=True, env={**os.environ, "PYTHONHASHSEED": seed}).stdout
+               for seed, speed in (("1", "1"), ("2", "20"))]
+    assert results[0] == results[1]
+
+
+def test_the_untrained_choice_is_compared_before_play(clue_set):
+    weights = {**W, "current_affairs_fan": 1.5}
+    trained = {**choose_grid.START_PLAYBOOK, "weights": weights}
+    _, predictions = choose_grid.choose_puzzle(clue_set, trained, 1, "T")
+    compared = choose_grid.compare_with_start(clue_set, trained, 1, predictions)
+    before, now = compared["expected_solved"]["current_affairs_fan"]
+    assert now > before + 0.5  # it learned that this persona is stronger
+    assert compared["counts"]["detail clues"][1] == sum(c["type"] == "detail" for c in predictions["clues"])

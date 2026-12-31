@@ -10,7 +10,7 @@ import time
 from collections import Counter
 
 from crossword import config, predict
-from crossword.grid import STEP, GridError, build_grids
+from crossword.grid import STEP, Grid, GridError, GridTimeout, build_grids, number_words
 from crossword.puzzle_writer import make_puzzle
 
 COUNTED = ("headline_answers", "detail_clues", "well_known_answers")
@@ -23,6 +23,7 @@ START_PLAYBOOK = {
     "weights": predict.START_WEIGHTS,
     "shifts": {name: 0 for name in (*COUNTED, *config.NEWS_CATEGORIES)},
     "last_change": None,
+    "pointed_to": [],  # the changes the last round pointed to; two rounds must agree
     "lessons": [],
 }
 
@@ -40,7 +41,7 @@ def choose_puzzle(clue_set, playbook, seed, puzzle_id):
     # Well known: a solver without any news guessed it first from one of its clues.
     known = {c["answer"] for c in clue_set["clues"] if c["ranks"]["no_news"] == 1}
     shifts = playbook["shifts"]
-    grids, split = find_grids(kept, answers, rng.random(), shifts)
+    grids, split = find_grids(kept, answers, rng.randrange(2**32), shifts)
     options = []
     for grid in grids:
         crossings = crossing_words(grid)
@@ -109,6 +110,38 @@ def choose_puzzle(clue_set, playbook, seed, puzzle_id):
     return puzzle_from(grid, clues, clue_set, puzzle_id), predictions
 
 
+def compare_with_start(clue_set, playbook, seed, predictions):
+    """What learning changed today: the untrained creator's choice against this one.
+
+    Both use the same day and seed. It is worked out before play and affects nothing.
+    """
+    puzzle, untrained = choose_puzzle(clue_set, START_PLAYBOOK, seed, "untrained")
+    rows = tuple(puzzle["grid"])
+    crossings = crossing_words(Grid(rows, tuple(number_words(rows))))
+    # The untrained choice again, but with the chances the trained creator would give it.
+    table = {persona: [[predict.chance(playbook["weights"], clue["personas"][persona]["inputs"],
+                                       shown, len(clue["answer"]))
+                        for shown in range(len(clue["personas"][persona]["chance_by_letters_shown"]))]
+                       for clue in untrained["clues"]] for persona in config.MISS_LIMITS}
+    now = simulate(table, crossings, config.REPORT_GAMES, random.Random(seed))
+
+    def counts(clues):
+        return {"detail clues": sum(c["type"] == "detail" for c in clues),
+                "answers in a headline": sum(c["in_headline"] for c in clues),
+                "well-known answers": sum(c["well_known"] for c in clues),
+                **{f"{topic.replace('_', ' ')} answers": sum(c["topic"] == topic for c in clues)
+                   for topic in config.NEWS_CATEGORIES}}
+    before, after = counts(untrained["clues"]), counts(predictions["clues"])
+    old = {(c["answer"], c["type"]) for c in untrained["clues"]}
+    new = {(c["answer"], c["type"]) for c in predictions["clues"]}
+    return {
+        "expected_solved": {p: [untrained["personas"][p]["average_solved"],
+                                round(average(now[p]["scores"]), 2)] for p in config.MISS_LIMITS},
+        "counts": {name: [before[name], after[name]] for name in before},
+        "clues_changed": len(new - old),
+    }
+
+
 def puzzle_from(grid, clues, clue_set, puzzle_id):
     topics = {a["answer"]: a["topic"] for a in clue_set["answers"]}
     ready = {}
@@ -156,8 +189,10 @@ def find_grids(kept, answers, seed, shifts=START_PLAYBOOK["shifts"]):
             counts[topics[word]] += 1
             return any(all(counts[t] <= split[t] for t in counts) for split in splits)
         try:
-            grids = build_grids(sorted(kept), seed, config.GRIDS_TO_BUILD, config.GRID_SECONDS,
-                                allowed=allowed)
+            grids = build_grids(sorted(kept), seed, config.GRIDS_TO_BUILD, config.GRID_ATTEMPTS,
+                                config.GRID_SECONDS, allowed=allowed)
+        except GridTimeout:
+            raise
         except GridError:
             continue  # no grid with this split, so try the next most even one
         return grids, splits
@@ -227,7 +262,8 @@ def chance_table(clues, answers, crossings, weights):
         table[persona] = []
         for clue, crossed_by in zip(clues, crossings, strict=True):
             inputs = predict.features(clue, answers[clue["answer"]], persona)
-            table[persona].append([predict.chance(weights, inputs, shown, len(clue["answer"]))
+            # Rounded, so tiny differences between computers cannot change the choice.
+            table[persona].append([round(predict.chance(weights, inputs, shown, len(clue["answer"])), 6)
                                    for shown in range(crossed_by.bit_count() + 1)])
     return table
 
