@@ -13,14 +13,17 @@ from crossword import config, predict
 from crossword.grid import STEP, GridError, build_grids
 from crossword.puzzle_writer import make_puzzle
 
-# The creator's starting settings. Topics are as even as the stories allow. There is no
-# preference for a clue type or for words that appear in headlines.
+COUNTED = ("headline_answers", "detail_clues", "well_known_answers")
+
+# The creator's starting settings. Every shift is 0: topics are as even as the stories allow, and
+# there is no preference for a clue type, headline words or well-known answers.
+# A shift of +1 asks for one more than the creator would otherwise choose, and -1 for one fewer.
 START_PLAYBOOK = {
-    "version": predict.VERSION,
-    "topics": "even",
-    "clue_type_preference": "none",
-    "headline_preference": "none",
+    "version": 0,
     "weights": predict.START_WEIGHTS,
+    "shifts": {name: 0 for name in (*COUNTED, *config.NEWS_CATEGORIES)},
+    "last_change": None,
+    "lessons": [],
 }
 
 
@@ -34,7 +37,10 @@ def choose_puzzle(clue_set, playbook, seed, puzzle_id):
         if not clue["problems"]:
             kept.setdefault(clue["answer"], []).append(clue)
 
-    grids, split = find_grids(kept, answers, rng.random())
+    # Well known: a solver without any news guessed it first from one of its clues.
+    known = {c["answer"] for c in clue_set["clues"] if c["ranks"]["no_news"] == 1}
+    shifts = playbook["shifts"]
+    grids, split = find_grids(kept, answers, rng.random(), shifts)
     options = []
     for grid in grids:
         crossings = crossing_words(grid)
@@ -48,9 +54,29 @@ def choose_puzzle(clue_set, playbook, seed, puzzle_id):
                   for n, (_, _, table, crossings) in some]
         return [n for _, n in sorted(scored, key=lambda pair: (pair[0], -pair[1]), reverse=True)]
 
-    shortlist = best_first(enumerate(options), config.QUICK_GAMES)[:config.SHORTLIST]
-    winner = best_first([(n, options[n]) for n in shortlist], config.CAREFUL_GAMES)[0]
+    def careful_winner(numbers):
+        return best_first([(n, options[n]) for n in numbers[:config.SHORTLIST]], config.CAREFUL_GAMES)[0]
+
+    ranked = best_first(enumerate(options), config.QUICK_GAMES)
+    winner = careful_winner(ranked)
+    counts = [count_words(clues, answers, known) for _, clues, _, _ in options]
+    without = counts[winner]  # what it would choose without these preferences
+    if any(shifts[name] for name in COUNTED):
+        def missing(n):
+            """How many words this option is away from what the preferences ask for."""
+            return sum(abs(counts[n][name] - without[name] - shifts[name])
+                       for name in COUNTED if shifts[name])
+        least = min(map(missing, ranked))
+        winner = careful_winner([n for n in ranked if missing(n) == least])
     grid, clues, table, crossings = options[winner]
+    even = even_splits(topic_supply(kept, answers))[0]
+    preferences = {name: {"asked": shift, "without_it": without[name], "got": counts[winner][name]}
+                   for name, shift in shifts.items() if shift and name in COUNTED}
+    for name, shift in shifts.items():
+        if shift and name in config.NEWS_CATEGORIES:
+            usual = [way[name] for way in even]
+            preferences[name] = {"asked": shift, "without_it": max(usual) if shift > 0 else min(usual),
+                                 "got": sum(answers[w.answer]["topic"] == name for w in grid.words)}
     # Fresh games for the figures we report: the winner's own score is partly luck.
     forecast = simulate(table, crossings, config.REPORT_GAMES, rng)
 
@@ -60,6 +86,7 @@ def choose_puzzle(clue_set, playbook, seed, puzzle_id):
         "seed": seed,
         "search": {"grids": len(grids), "options": len(options), "topics": split,
                    "seconds": round(time.monotonic() - started, 1)},
+        "preferences": preferences,
         "chance_all_on_target": round(joint_chance(forecast), 3),
         "personas": {persona: {
             "chance_on_target": round(on_target(result["scores"]), 3),
@@ -69,7 +96,8 @@ def choose_puzzle(clue_set, playbook, seed, puzzle_id):
         "clues": [{
             "word": word.id, "answer": word.answer, "type": clue["type"],
             "topic": answers[word.answer]["topic"], "story_id": clue["story_id"],
-            "in_headline": answers[word.answer]["in_headline"], "ranks": clue["ranks"],
+            "in_headline": answers[word.answer]["in_headline"],
+            "well_known": word.answer in known, "ranks": clue["ranks"],
             "personas": {persona: {
                 "inputs": predict.features(clue, answers[word.answer], persona),
                 # Entry 0 is the chance with no letters showing, entry 1 with one letter...
@@ -95,12 +123,32 @@ def puzzle_from(grid, clues, clue_set, puzzle_id):
 
 # ----- Which grids to consider -----
 
-def find_grids(kept, answers, seed):
-    """Valid grids with one answer per story and the most even topic split that works."""
+def count_words(clues, answers, known):
+    """How many of the eight words each counted preference applies to."""
+    return {"headline_answers": sum(answers[c["answer"]]["in_headline"] for c in clues),
+            "detail_clues": sum(c["type"] == "detail" for c in clues),
+            "well_known_answers": sum(c["answer"] in known for c in clues)}
+
+
+def sign(number):
+    return (number > 0) - (number < 0)
+
+
+def topic_supply(kept, answers):
+    """topic -> how many different stories it has."""
+    return Counter(topic for topic, _ in {(answers[w]["topic"], answers[w]["story_id"]) for w in kept})
+
+
+def find_grids(kept, answers, seed, shifts=START_PLAYBOOK["shifts"]):
+    """Valid grids with one answer per story and the wanted topic split.
+
+    That is the most even split that works, after moving words between topics as shifts ask.
+    """
     stories = {word: answers[word]["story_id"] for word in kept}
     topics = {word: answers[word]["topic"] for word in kept}
-    supply = Counter(topic for topic, _ in {(topics[w], stories[w]) for w in kept})
-    for splits in even_splits(supply):
+    supply = topic_supply(kept, answers)
+    ways = even_splits(supply)
+    for splits in [shifted_splits(ways[0], supply, shifts), *ways]:
         def allowed(used, word, splits=splits):
             if stories[word] in {stories[w] for w in used}:
                 return False
@@ -127,6 +175,27 @@ def even_splits(supply):
             if sum(counts) == config.WORD_COUNT]
     ways.sort(key=_unevenness)
     return [list(group) for _, group in itertools.groupby(ways, key=_unevenness)]
+
+
+def shifted_splits(splits, supply, shifts):
+    """Move words between topics. +1 for a topic takes one from the largest other topic, and -1
+    gives one to the smallest other topic with a story to spare. An impossible move is skipped."""
+    for topic in config.NEWS_CATEGORIES:
+        for _ in range(abs(shifts[topic])):
+            step = sign(shifts[topic])
+            moved = []
+            for split in splits:
+                if not 0 <= split[topic] + step <= supply[topic]:
+                    continue
+                others = [t for t in split if t != topic and 0 <= split[t] - step <= supply[t]]
+                if others:
+                    wanted = (max if step > 0 else min)(split[t] for t in others)
+                    moved += [{**split, topic: split[topic] + step, t: split[t] - step}
+                              for t in others if split[t] == wanted]
+            if moved:  # of several equally even starting points, keep those that moved furthest
+                furthest = (max if step > 0 else min)(split[topic] for split in moved)
+                splits = [split for split in moved if split[topic] == furthest]
+    return splits
 
 
 def _unevenness(split):
