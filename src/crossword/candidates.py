@@ -29,6 +29,9 @@ surname, unless the public knows them by their first name.
 TEAM, FILM, MINISTER or COMPANY.
 - Give at least {per_topic} answers for each topic (sports, entertainment, current_affairs) where its \
 stories allow it, and never more than {topic_limit}.
+- For each topic, where its stories allow, include two answers that suit a hard clue: a familiar \
+word, place or thing that is in no headline and is not the obvious guess, tied to a surprising or \
+fun fact in its article. If a topic has no good story for this, give fewer. Never force it.
 - Use as many different stories as you can. At most {per_story} answers from one story.
 - Nothing connected with a death, accident, violent crime, arrest or court accusation, even if an \
 article only mentions it.
@@ -61,7 +64,7 @@ SCHEMA = {
                              skip={"type": "string", "enum": SKIP_REASONS}),
         "answers": _list_of(answer=_TEXT, article_id=_TEXT, quote=_TEXT, full_name=_TEXT),
         "clues": _list_of(answer=_TEXT, type={"type": "string", "enum": CLUE_TYPES},
-                          clue=_TEXT, quote=_TEXT),
+                          clue=_TEXT, quote=_TEXT, hard={"type": "boolean"}),
     },
     "required": ["articles", "answers", "clues"],
     "additionalProperties": False,
