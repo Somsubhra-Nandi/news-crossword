@@ -39,10 +39,22 @@ Make them fun to solve:
 action. Do not keep writing "person who did something".
 - Stay fair: a joke must not hide what is being asked for."""
 
+HARD = """Hard clues: only someone who read that article should be able to solve one, even with some \
+letters showing.
+- Only a detail clue can be hard. Set "hard" to true for these and to false for every other clue.
+- The answer is a familiar word, place or thing, not an obscure name, and it is in no headline. What \
+makes it hard is the fact, not the word.
+- The article states the answer clearly, but it is not the famous name or word most people would guess.
+- The fact is surprising or fun, so someone who misses it still enjoys finding out."""
+
 WRITE = """Fill "clues" with one familiar clue and one detail clue for each answer below. Leave the \
 other lists empty.
 
 {style}
+
+{hard}
+- For each topic (sports, entertainment, current_affairs), where its stories allow, make at least two \
+of the detail clues hard. If a topic has no good story for this, write fewer. Never force it.
 
 Answers:
 {answers}"""
@@ -51,6 +63,10 @@ REWRITE = """These clues had a problem. Fill "clues" with one new clue of the sa
 below. Fix the problem, and use a different fact from the other clue shown. Leave the other lists empty.
 
 {style}
+
+{hard}
+- Replace a clue marked hard with another hard one if the article has a good fact for it. If not, \
+write an ordinary detail clue and set "hard" to false.
 
 Clues to replace:
 {clues}"""
@@ -143,7 +159,7 @@ def make_clues(claude, day):
 def write_clues(claude, articles, answers):
     lines = "\n".join(f"- {_describe(a, articles)}" for a in answers)
     reply = _ask_creator(claude, "write clues", articles,
-                         WRITE.format(style=STYLE, answers=lines), config.WRITE_MAX_TOKENS)
+                         WRITE.format(style=STYLE, hard=HARD, answers=lines), config.WRITE_MAX_TOKENS)
     clues = []
     for answer in answers:
         for kind in CLUE_TYPES:
@@ -155,6 +171,7 @@ def write_clues(claude, articles, answers):
                     **{k: answer[k] for k in ("answer", "article_id", "story_id", "full_name")},
                     "clue": written["clue"].strip(),
                     "quote": written["quote"],
+                    "hard": kind == "detail" and written["hard"],  # the writer's own mark
                     "rewritten": False,
                 })
     return clues
@@ -164,21 +181,22 @@ def rewrite(claude, articles, clues, failed):
     """Replace each failed clue once. The first version is kept for the record."""
     lines = []
     for clue in failed:
-        lines.append(f"- {clue['type']} | {_describe(clue, articles)}\n"
+        lines.append(f"- {clue['type']}{', hard' if clue['hard'] else ''} | {_describe(clue, articles)}\n"
                      f"  Old clue: {clue['clue']}\n"
                      f"  Problem: {'; '.join(clue['problems'].values())}")
         other = _other_clue(clue, clues)
         if other:
             lines.append(f"  The other clue, whose fact you must not reuse: {other['clue']}")
     reply = _ask_creator(claude, "rewrite clues", articles,
-                         REWRITE.format(style=STYLE, clues="\n".join(lines)),
+                         REWRITE.format(style=STYLE, hard=HARD, clues="\n".join(lines)),
                          config.REWRITE_MAX_TOKENS)
     for clue in failed:
         new = _find(reply["clues"], clue["answer"], clue["type"])
         if new:  # otherwise it keeps its problems, so it stays dropped
             clue["first_version"] = {k: clue[k] for k in
-                                     ("clue", "quote", "problems", "ranks", "guesses", "fact_check")}
-            clue.update(clue=new["clue"].strip(), quote=new["quote"], rewritten=True)
+                                     ("clue", "quote", "hard", "problems", "ranks", "guesses", "fact_check")}
+            clue.update(clue=new["clue"].strip(), quote=new["quote"], rewritten=True,
+                        hard=clue["type"] == "detail" and new["hard"])
 
 
 def _describe(item, articles):
@@ -379,7 +397,8 @@ def print_table(result):
                 first = clue["first_version"]
                 why += f" [first version: {first['clue']} -> {'; '.join(first['problems'].values())}]"
             print(f"| {answer['answer']} | {answer['topic']} | {answer['story_id']} "
-                  f"| {'yes' if answer['in_headline'] else 'no'} | {clue['type']} | {clue['clue']} "
+                  f"| {'yes' if answer['in_headline'] else 'no'} "
+                  f"| {clue['type']}{', HARD' if clue.get('hard') else ''} | {clue['clue']} "
                   f"| {ranks} | {facts} | {'dropped' if clue['problems'] else 'kept'} | {why} |")
     print_rates(result["clues"])
     good = {c["answer"] for c in result["clues"] if not c["problems"]}

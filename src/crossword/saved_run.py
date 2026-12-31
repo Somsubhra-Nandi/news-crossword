@@ -9,8 +9,8 @@ from pathlib import Path
 
 from crossword import candidates, clues, learn, player
 
-PROMPTS = [candidates.SYSTEM, candidates.PICK, candidates.MORE, clues.STYLE, clues.WRITE,
-           clues.REWRITE, clues.CHECK_SYSTEM, clues.FACT_SYSTEM, player.SYSTEM, learn.SYSTEM]
+PROMPTS = [candidates.SYSTEM, candidates.PICK, candidates.MORE, clues.STYLE, clues.HARD,
+           clues.WRITE, clues.REWRITE, clues.CHECK_SYSTEM, clues.FACT_SYSTEM, player.SYSTEM, learn.SYSTEM]
 KEYS = re.compile(r"sk-ant-|api[_-]key|bearer ", re.IGNORECASE)
 # C:\ or C:/ (but not https://), or a home folder on Mac and Linux (but not inside a web address)
 PATHS = re.compile(r"\b[A-Za-z]:(\\|/(?!/))|(?<![\w.])/(Users|home)/")

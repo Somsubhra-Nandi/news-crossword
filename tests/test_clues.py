@@ -265,8 +265,8 @@ class Checker:
         return sum(call.label == label for call in self.calls)
 
 
-def written(answer, kind, text, quote):
-    return {"answer": answer, "type": kind, "clue": text, "quote": quote}
+def written(answer, kind, text, quote, hard=False):
+    return {"answer": answer, "type": kind, "clue": text, "quote": quote, "hard": hard}
 
 
 HERO = written("ROHIT", "familiar", "He raised the cup at Wankhede", ROHIT["quote"])
@@ -321,6 +321,26 @@ def test_all_problems_and_the_other_clue_are_sent_for_the_rewrite():
 def test_a_clue_that_is_not_rewritten_stays_dropped():
     _, by_id, _ = run(unsupported=[PINK["clue"]])
     assert by_id["JAIPUR-familiar"]["problems"] and not by_id["JAIPUR-familiar"]["rewritten"]
+
+
+def test_hard_clues_are_marked_and_shown(capsys):
+    hard = {**NINETY, "hard": True}
+    fake, by_id, result = run(written=[{**HERO, "hard": True}, NIGHT, PINK, hard])
+    assert [name for name, c in by_id.items() if c["hard"]] == ["JAIPUR-detail"]  # never a familiar one
+    clues.print_table(result)
+    assert "detail, HARD | Long shoot happened here" in capsys.readouterr().out
+    request = next(c for c in fake.calls if c.label == "write clues").everything
+    assert "Never force it" in request and "not an obscure name" in request
+    # The checker is not told which clues are meant to be hard.
+    assert not any("hard" in c.everything.lower() for c in fake.calls if c.label.startswith("check"))
+
+
+def test_a_rewrite_may_give_up_on_a_hard_clue():
+    new = written("JAIPUR", "detail", "Film crews spent three months here", "over ninety days")
+    fake, by_id, _ = run(written=[HERO, NIGHT, PINK, {**NINETY, "hard": True}], wrong=[NINETY["clue"]],
+                         rewritten=[new])
+    assert "- detail, hard | JAIPUR" in next(c for c in fake.calls if c.label == "rewrite clues").everything
+    assert by_id["JAIPUR-detail"]["first_version"]["hard"] and not by_id["JAIPUR-detail"]["hard"]
 
 
 def test_a_clue_set_is_made_once_then_reused(tmp_path):
