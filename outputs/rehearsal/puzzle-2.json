@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "rehearsal-2-2026-12-21",
+  "news_date": "2026-12-21",
+  "grid": [
+    "##MUSK###",
+    "K#O#T####",
+    "A#N#O#F##",
+    "SHANKAR#W",
+    "H#C#E#I#I",
+    "V#O#S#D#R",
+    "I#####G#I",
+    "###ZAREEN",
+    "########G"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "MUSK",
+      "clue": "Surname of the X boss who pushed view counts after buying Twitter",
+      "topic": "current_affairs",
+      "source": {
+        "title": "X may remove Likes, Replies and Reposts from main feed as Elon Musk plans interface overhaul - India TV News",
+        "url": "https://www.indiatvnews.com/technology/news/x-may-remove-likes-replies-and-reposts-from-main-feed-as-elon-musk-plans-interface-overhaul-2026-12-21-1062447",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "MONACO",
+      "clue": "Glamorous spot featured alongside Greece in 'Emily in Paris'",
+      "topic": "entertainment",
+      "source": {
+        "title": "New OTT releases this week include Harry Potter and Emily in Paris",
+        "url": "https://news24online.com/entertainment/ott-releases-week-harry-potter-emily-paris/964765/",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "STOKES",
+      "clue": "Former England captain who will now lead Kolkata Knight Riders",
+      "topic": "sports",
+      "source": {
+        "title": "'Expectations Are High': Ben Stokes Appointed Kolkata Knight Riders Captain For IPL 2027",
+        "url": "https://www.rediff.com/cricket/report/expectations-are-high-ben-stokes-appointed-kolkata-knight-riders-kkr-captain-for-ipl-2027/20261221.htm",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "KASHVI",
+      "clue": "Sixteen not out from four balls, then two wickets: whose final?",
+      "topic": "sports",
+      "source": {
+        "title": "India retain Women’s U-19 Asia Cup crown",
+        "url": "https://www.thehansindia.com/sports/india-retain-womens-u-19-asia-cup-crown-1153845",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "FRIDGE",
+      "clue": "\"Kaha pe lagayega ye?\" What did the new Bigg Boss champion answer?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Yung DSA, 22, Is Youngest To Win Bigg Boss",
+        "url": "https://www.rediff.com/movies/report/yung-dsa-22-youngest-to-win-bigg-boss/20261221.htm",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "SHANKAR",
+      "clue": "Famous composer-singer who is father to Shivam",
+      "topic": "entertainment",
+      "source": {
+        "title": "Shankar Mahadevan's son Siddharth gets engaged to Aahana Khanna; shares pictures of romantic proposal - India TV News",
+        "url": "https://www.indiatvnews.com/entertainment/news/shankar-mahadevan-s-son-siddharth-gets-engaged-to-aahana-khanna-shares-pictures-of-romantic-proposal-2026-12-21-1062465",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "WIRING",
+      "clue": "Not chips: what cryogenic product is Amaravati set to ship to America?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Made in Amaravati: India's first quantum chip to be unveiled in Andhra Pradesh",
+        "url": "https://www.cnbctv18.com/technology/made-in-amaravati-india-first-quantum-chip-to-be-unveiled-in-andhra-pradesh-20057921.htm",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 4,
+      "answer": "ZAREEN",
+      "clue": "Boxer who moved up from the 51kg category to 54kg",
+      "topic": "sports",
+      "source": {
+        "title": "‘I didn’t lose to a boxer, I lost to 6 people’: ’Heartbroken’ Preeti Pawar says loss to Nikhat Zareen was ‘pre-decided’",
+        "url": "https://www.hindustantimes.com/sports/others/i-didn-t-lose-to-a-boxer-i-lost-to-6-people-heartbroken-preeti-pawar-says-loss-to-nikhat-zareen-was-predecided-101797831930532-amp.html",
+        "published_date": "2026-12-21"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "STOKES"
+        },
+        {
+          "word": "1A",
+          "guess": "MUSK"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": "SHANKAR"
+        },
+        {
+          "word": "7A",
+          "guess": "NIKHAT"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "FRIDGE"
+        },
+        {
+          "word": "5A",
+          "guess": "SHANKAR"
+        },
+        {
+          "word": "1A",
+          "guess": "MUSK"
+        },
+        {
+          "word": "2D",
+          "guess": "STOKES"
+        },
+        {
+          "word": "7A",
+          "guess": "ZAREEN"
+        },
+        {
+          "word": "1D",
+          "guess": "MONACO"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "MUSK"
+        },
+        {
+          "word": "2D",
+          "guess": "STOKES"
+        },
+        {
+          "word": "6D",
+          "guess": "WIRING"
+        },
+        {
+          "word": "7A",
+          "guess": "ZAREEN"
+        },
+        {
+          "word": "5A",
+          "guess": "SHANKAR"
+        },
+        {
+          "word": "1D",
+          "guess": "MONACO"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": "BRIEFE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

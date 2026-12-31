@@ -1,0 +1,4589 @@
+{
+ "label": "rehearsal round 2",
+ "round": 2,
+ "news_date": "2026-12-21",
+ "corpus_id": "d507992b40b1",
+ "clue_set": {
+  "news_date": "2026-12-21",
+  "corpus_id": "d507992b40b1",
+  "articles": {
+   "A1": {
+    "title": "Nicholas Pooran named Lucknow Super Giants captain for IPL 2027",
+    "url": "https://www.rediff.com/cricket/report/nicholas-pooran-appointed-lucknow-super-giants-captain-for-ipl-2027/20261221.htm",
+    "story_id": 1,
+    "skip": "none"
+   },
+   "A2": {
+    "title": "'Expectations Are High': Ben Stokes Appointed Kolkata Knight Riders Captain For IPL 2027",
+    "url": "https://www.rediff.com/cricket/report/expectations-are-high-ben-stokes-appointed-kolkata-knight-riders-kkr-captain-for-ipl-2027/20261221.htm",
+    "story_id": 2,
+    "skip": "none"
+   },
+   "A3": {
+    "title": "Rishikesh Gears Up For National Canoe Slalom Championship",
+    "url": "https://www.rediff.com/sports/report/uttarakhand-to-host-canoe-slalom-national-championship-in-rishikesh/20261221.htm",
+    "story_id": 3,
+    "skip": "none"
+   },
+   "A4": {
+    "title": "Manchester United bottom at Christmas for first time in 90 years: What Premier League history says about survival",
+    "url": "https://www.hindustantimes.com/sports/football/manchester-united-bottom-at-christmas-for-first-time-in-90-years-what-premier-league-history-says-about-survival-101797832644758-amp.html",
+    "story_id": 4,
+    "skip": "none"
+   },
+   "A5": {
+    "title": "India retain Women’s U-19 Asia Cup crown",
+    "url": "https://www.thehansindia.com/sports/india-retain-womens-u-19-asia-cup-crown-1153845",
+    "story_id": 5,
+    "skip": "none"
+   },
+   "A6": {
+    "title": "New Zealand wins a last-day thriller for its first test cricket victory in Australia since 2011",
+    "url": "https://www.thehansindia.com/sports/new-zealand-wins-a-last-day-thriller-for-its-first-test-cricket-victory-in-australia-since-2011-1154103",
+    "story_id": 6,
+    "skip": "none"
+   },
+   "A7": {
+    "title": "India eye another clean sweep as Harmanpreet continues purple patch",
+    "url": "https://www.thehansindia.com/sports/india-eye-another-clean-sweep-as-harmanpreet-continues-purple-patch-1154159",
+    "story_id": 7,
+    "skip": "none"
+   },
+   "A8": {
+    "title": "‘I didn’t lose to a boxer, I lost to 6 people’: ’Heartbroken’ Preeti Pawar says loss to Nikhat Zareen was ‘pre-decided’",
+    "url": "https://www.hindustantimes.com/sports/others/i-didn-t-lose-to-a-boxer-i-lost-to-6-people-heartbroken-preeti-pawar-says-loss-to-nikhat-zareen-was-predecided-101797831930532-amp.html",
+    "story_id": 8,
+    "skip": "none"
+   },
+   "A9": {
+    "title": "What the World Test Championship table looks like after New Zealand's win over Australia in Adelaide",
+    "url": "https://www.hindustantimes.com/cricket/what-the-world-test-championship-table-looks-like-after-new-zealands-win-over-australia-in-adelaide-101797843224681.html",
+    "story_id": 6,
+    "skip": "none"
+   },
+   "A10": {
+    "title": "IND vs SL: Shreyas Iyer's Big Response On Vaibhav Sooryavanshi's Playing XI Chances In 1st T20I",
+    "url": "https://news.abplive.com/sports/cricket/ind-vs-sl-1st-t20i-live-playing-11-vaibhav-sooryavanshi-score-updates-all-you-need-to-know-1881146",
+    "story_id": 9,
+    "skip": "none"
+   },
+   "A11": {
+    "title": "Yung DSA, 22, Is Youngest To Win Bigg Boss",
+    "url": "https://www.rediff.com/movies/report/yung-dsa-22-youngest-to-win-bigg-boss/20261221.htm",
+    "story_id": 10,
+    "skip": "none"
+   },
+   "A12": {
+    "title": "Saiyaara stars Aneet Padda, Ahaan Panday’s next film with Mohit Suri to release in December 2027",
+    "url": "https://www.hindustantimes.com/entertainment/bollywood/saiyaara-stars-aneet-padda-ahaan-panday-s-next-film-with-mohit-suri-to-release-in-december-2027-101797834446291.html",
+    "story_id": 11,
+    "skip": "none"
+   },
+   "A13": {
+    "title": "Omar Abdullah ‘bitterly disappointed’ over Qazi Touqeer’s Bigg Boss 20 loss, Mehbooba Mufti says he won countless hearts",
+    "url": "https://www.hindustantimes.com/entertainment/tv/omar-abdullah-bitterly-disappointed-over-qazi-touqeer-s-bigg-boss-20-loss-mehbooba-mufti-says-he-won-countless-hearts-101797836967237-amp.html",
+    "story_id": 10,
+    "skip": "none"
+   },
+   "A14": {
+    "title": "New OTT releases this week include Harry Potter and Emily in Paris",
+    "url": "https://news24online.com/entertainment/ott-releases-week-harry-potter-emily-paris/964765/",
+    "story_id": 12,
+    "skip": "none"
+   },
+   "A15": {
+    "title": "Pakistani actor Mawra Hocane calls Qazi Touqeer ‘only winner’ of Bigg Boss 20 after finale loss",
+    "url": "https://www.hindustantimes.com/entertainment/tv/pakistani-actor-mawra-hocane-calls-qazi-touqeer-only-winner-of-bigg-boss-20-after-finale-loss-101797834868798-amp.html",
+    "story_id": 10,
+    "skip": "none"
+   },
+   "A16": {
+    "title": "Shankar Mahadevan's son Siddharth gets engaged to Aahana Khanna; shares pictures of romantic proposal - India TV News",
+    "url": "https://www.indiatvnews.com/entertainment/news/shankar-mahadevan-s-son-siddharth-gets-engaged-to-aahana-khanna-shares-pictures-of-romantic-proposal-2026-12-21-1062465",
+    "story_id": 13,
+    "skip": "none"
+   },
+   "A17": {
+    "title": "Avengers Doomsday, Dune: Part Three, Ramayan and Eetha box office collection on December 20, 2026 - India TV News",
+    "url": "https://www.indiatvnews.com/entertainment/news/avengers-doomsday-dune-part-three-ramayan-and-eetha-box-office-collection-on-december-20-2026-2026-12-21-1062440",
+    "story_id": 14,
+    "skip": "none"
+   },
+   "A18": {
+    "title": "Pushpak Vimaan trailer out: A ransom demand brings Jaideep Ahlawat, Barun Sobti and Abhishek Banerjee together - India TV News",
+    "url": "https://www.indiatvnews.com/entertainment/ott/pushpak-vimaan-trailer-out-a-ransom-demand-brings-jaideep-ahlawat-barun-sobti-and-abhishek-banerjee-together-2026-12-21-1062458",
+    "story_id": 15,
+    "skip": "none"
+   },
+   "A19": {
+    "title": "Frankie Valli, legendary lead singer of The Four Seasons, dies at 92",
+    "url": "https://news24online.com/entertainment/frankie-valli-four-seasons-frontman-dies-92/964749/",
+    "story_id": 16,
+    "skip": "death"
+   },
+   "A20": {
+    "title": "Bigg Boss 20: Qazi Touqeer Calls Salman Khan’s Song Offer His ‘Real Trophy’",
+    "url": "https://news.abplive.com/entertainment/celebrities/bigg-boss-20-qazi-touqeer-calls-salman-khan-s-song-offer-his-real-trophy-1881123",
+    "story_id": 10,
+    "skip": "none"
+   },
+   "A21": {
+    "title": "Winter Session of Parliament: Modi government likely to push through legislative agenda despite opposition protests",
+    "url": "https://www.cnbctv18.com/india/politics/winter-session-modi-government-legislative-agenda-opposition-protests-20058334.htm",
+    "story_id": 17,
+    "skip": "none"
+   },
+   "A22": {
+    "title": "Finance Minister Nirmala Sitharaman introduces 3 GST amendment bills in Lok Sabha - India TV News",
+    "url": "https://www.indiatvnews.com/business/news/finance-minister-nirmala-sitharaman-introduces-3-gst-amendment-bills-in-lok-sabha-2026-12-21-1062469",
+    "story_id": 18,
+    "skip": "none"
+   },
+   "A23": {
+    "title": "X may remove Likes, Replies and Reposts from main feed as Elon Musk plans interface overhaul - India TV News",
+    "url": "https://www.indiatvnews.com/technology/news/x-may-remove-likes-replies-and-reposts-from-main-feed-as-elon-musk-plans-interface-overhaul-2026-12-21-1062447",
+    "story_id": 19,
+    "skip": "none"
+   },
+   "A24": {
+    "title": "Major Setback For AAP? Tarn Taran MLA Harmeet Singh Sandhu Joins Congress Ahead Of Punjab Polls",
+    "url": "https://news.abplive.com/elections/major-setback-for-aap-tarn-taran-mla-harmeet-singh-sandhu-joins-congress-ahead-of-punjab-elections-2027-1881132",
+    "story_id": 20,
+    "skip": "none"
+   },
+   "A25": {
+    "title": "India's trade deals with US, EU and Canada open $1 trillion market for Indian exporters, says Goyal",
+    "url": "https://www.cnbctv18.com/economy/indias-trade-deals-with-us-eu-and-canada-open-1-trillion-market-for-indian-exporters-says-goyal-20058280.htm",
+    "story_id": 21,
+    "skip": "none"
+   },
+   "A26": {
+    "title": "Made in Amaravati: India's first quantum chip to be unveiled in Andhra Pradesh",
+    "url": "https://www.cnbctv18.com/technology/made-in-amaravati-india-first-quantum-chip-to-be-unveiled-in-andhra-pradesh-20057921.htm",
+    "story_id": 22,
+    "skip": "none"
+   },
+   "A27": {
+    "title": "Akhilesh Yadav, Priyanka Gandhi Hold Key Meeting As SP-Congress Seat Talks Near Finish",
+    "url": "https://news.abplive.com/elections/up-elections-akhilesh-yadav-priyanka-gandhi-meeting-as-sp-congress-seat-sharing-talks-near-finish-1881088",
+    "story_id": 23,
+    "skip": "none"
+   },
+   "A28": {
+    "title": "Rupee rises 14 paise to 92.24 against US dollar in early trade",
+    "url": "https://www.thehansindia.com/business/rupee-rises-14-paise-to-9224-against-us-dollar-in-early-trade-1154066",
+    "story_id": 24,
+    "skip": "weak"
+   },
+   "A29": {
+    "title": "OpenAI AI Agents Held A Virtual Wedding And Even Had An AI 'Daughter'",
+    "url": "https://news.abplive.com/technology/openai-ai-agents-virtual-wedding-had-an-ai-daughter-why-this-should-worry-you-1881091",
+    "story_id": 25,
+    "skip": "none"
+   },
+   "A30": {
+    "title": "Rahul Gandhi to Join Congress Yatra in Bihar Against Delimitation Bill",
+    "url": "https://www.asianage.com/nation/politics/rahul-gandhi-to-join-congress-yatra-in-bihar-against-delimitation-bill-2016178",
+    "story_id": 26,
+    "skip": "none"
+   }
+  },
+  "answers": [
+   {
+    "answer": "POORAN",
+    "article_id": "A1",
+    "topic": "sports",
+    "story_id": 1,
+    "quote": "West Indies' Nicholas Pooran was on Monday appointed captain of Lucknow Super Giants",
+    "full_name": "Nicholas Pooran",
+    "in_headline": true
+   },
+   {
+    "answer": "STOKES",
+    "article_id": "A2",
+    "topic": "sports",
+    "story_id": 2,
+    "quote": "Former England captain Ben Stokes was on Monday appointed captain of three-time IPL champions Kolkata Knight Riders",
+    "full_name": "Ben Stokes",
+    "in_headline": true
+   },
+   {
+    "answer": "RISHIKESH",
+    "article_id": "A3",
+    "topic": "sports",
+    "story_id": 3,
+    "quote": "Uttarakhand will host the 14th Canoe Slalom National Championship at Phoolchatti on the Ganga in Rishikesh",
+    "full_name": "",
+    "in_headline": true
+   },
+   {
+    "answer": "FULHAM",
+    "article_id": "A4",
+    "topic": "sports",
+    "story_id": 4,
+    "quote": "they are only two points behind 17th-placed Fulham",
+    "full_name": "",
+    "in_headline": false
+   },
+   {
+    "answer": "KASHVI",
+    "article_id": "A5",
+    "topic": "sports",
+    "story_id": 5,
+    "quote": "Uma Kashvi and Maitri Maniar claimed two wickets each in a disciplined bowling effort",
+    "full_name": "Uma Kashvi",
+    "in_headline": false
+   },
+   {
+    "answer": "FISHER",
+    "article_id": "A6",
+    "topic": "sports",
+    "story_id": 6,
+    "quote": "Matthew Fisher took four wickets and narrowly missed a hat-trick Monday",
+    "full_name": "Matthew Fisher",
+    "in_headline": false
+   },
+   {
+    "answer": "BORDER",
+    "article_id": "A6",
+    "topic": "sports",
+    "story_id": 6,
+    "quote": "surpassed Allan Border's career tally of 11,174 test runs",
+    "full_name": "Allan Border",
+    "in_headline": false
+   },
+   {
+    "answer": "GHOSH",
+    "article_id": "A7",
+    "topic": "sports",
+    "story_id": 7,
+    "quote": "wicketkeeper-batter Richa Ghosh is fast emerging as another major threat",
+    "full_name": "Richa Ghosh",
+    "in_headline": false
+   },
+   {
+    "answer": "ZAREEN",
+    "article_id": "A8",
+    "topic": "sports",
+    "story_id": 8,
+    "quote": "lost to Zareen by a 2-3 split decision in Chhatrapati Sambhajinagar, Maharashtra",
+    "full_name": "Nikhat Zareen",
+    "in_headline": true
+   },
+   {
+    "answer": "SAMSON",
+    "article_id": "A10",
+    "topic": "sports",
+    "story_id": 9,
+    "quote": "With Sanju Samson missing from the squad, speculation has grown",
+    "full_name": "Sanju Samson",
+    "in_headline": false
+   },
+   {
+    "answer": "FRIDGE",
+    "article_id": "A11",
+    "topic": "entertainment",
+    "story_id": 10,
+    "quote": "\"Kaha pe lagayega ye?\" Yung quickly responded, \"Fridge pe!\"",
+    "full_name": "",
+    "in_headline": false
+   },
+   {
+    "answer": "TOUQEER",
+    "article_id": "A20",
+    "topic": "entertainment",
+    "story_id": 10,
+    "quote": "Qazi Touqeer said that Salman Khan’s promise to record a song with him is bigger",
+    "full_name": "Qazi Touqeer",
+    "in_headline": true
+   },
+   {
+    "answer": "AHAAN",
+    "article_id": "A12",
+    "topic": "entertainment",
+    "story_id": 11,
+    "quote": "Ahaan Panday and Aneet Padda will reunite with director Mohit Suri",
+    "full_name": "Ahaan Panday",
+    "in_headline": true
+   },
+   {
+    "answer": "ANEET",
+    "article_id": "A12",
+    "topic": "entertainment",
+    "story_id": 11,
+    "quote": "Ahaan Panday and Aneet Padda will reunite with director Mohit Suri",
+    "full_name": "Aneet Padda",
+    "in_headline": true
+   },
+   {
+    "answer": "IMRAN",
+    "article_id": "A14",
+    "topic": "entertainment",
+    "story_id": 12,
+    "quote": "Imran Khan stars in a romantic comedy with this film",
+    "full_name": "Imran Khan",
+    "in_headline": false
+   },
+   {
+    "answer": "MONACO",
+    "article_id": "A14",
+    "topic": "entertainment",
+    "story_id": 12,
+    "quote": "her personal and professional life with Greece and Monaco among the locations",
+    "full_name": "",
+    "in_headline": false
+   },
+   {
+    "answer": "SIDDHARTH",
+    "article_id": "A16",
+    "topic": "entertainment",
+    "story_id": 13,
+    "quote": "Singer Siddharth Mahadevan, son of composer and singer Shankar Mahadevan, has announced his engagement",
+    "full_name": "Siddharth Mahadevan",
+    "in_headline": true
+   },
+   {
+    "answer": "SHANKAR",
+    "article_id": "A16",
+    "topic": "entertainment",
+    "story_id": 13,
+    "quote": "son of composer and singer Shankar Mahadevan",
+    "full_name": "Shankar Mahadevan",
+    "in_headline": true
+   },
+   {
+    "answer": "RAMAYAN",
+    "article_id": "A17",
+    "topic": "entertainment",
+    "story_id": 14,
+    "quote": "Although Ramayan is now witnessing a decline in its daily earnings",
+    "full_name": "",
+    "in_headline": true
+   },
+   {
+    "answer": "AHLAWAT",
+    "article_id": "A18",
+    "topic": "entertainment",
+    "story_id": 15,
+    "quote": "a crime comedy starring Jaideep Ahlawat, Abhishek Banerjee and Barun Sobti",
+    "full_name": "Jaideep Ahlawat",
+    "in_headline": true
+   },
+   {
+    "answer": "GOYAL",
+    "article_id": "A25",
+    "topic": "current_affairs",
+    "story_id": 21,
+    "quote": "Commerce and Industry Minister Piyush Goyal told the Rajya Sabha on Monday",
+    "full_name": "Piyush Goyal",
+    "in_headline": true
+   },
+   {
+    "answer": "CHEFS",
+    "article_id": "A25",
+    "topic": "current_affairs",
+    "story_id": 21,
+    "quote": "annual quota of 1,500 has also been provided for Indian chefs, yoga instructors and classical musicians",
+    "full_name": "",
+    "in_headline": false
+   },
+   {
+    "answer": "POETRY",
+    "article_id": "A29",
+    "topic": "current_affairs",
+    "story_id": 25,
+    "quote": "trained a smaller language model with 600,000 parameters using the poetry they had generated",
+    "full_name": "",
+    "in_headline": false
+   },
+   {
+    "answer": "AMARAVATI",
+    "article_id": "A26",
+    "topic": "current_affairs",
+    "story_id": 22,
+    "quote": "setting up of an open quantum foundry in Amaravati",
+    "full_name": "",
+    "in_headline": true
+   },
+   {
+    "answer": "WIRING",
+    "article_id": "A26",
+    "topic": "current_affairs",
+    "story_id": 22,
+    "quote": "specialised cryogenic wiring manufactured in Amaravati. This wiring carries signals inside quantum computers",
+    "full_name": "",
+    "in_headline": false
+   },
+   {
+    "answer": "MUSK",
+    "article_id": "A23",
+    "topic": "current_affairs",
+    "story_id": 19,
+    "quote": "Elon Musk, the head of X (formerly known as Twitter) has hinted",
+    "full_name": "Elon Musk",
+    "in_headline": true
+   },
+   {
+    "answer": "SANDHU",
+    "article_id": "A24",
+    "topic": "current_affairs",
+    "story_id": 20,
+    "quote": "Harmeet Singh Sandhu, has joined the Congress",
+    "full_name": "Harmeet Singh Sandhu",
+    "in_headline": true
+   },
+   {
+    "answer": "AKHILESH",
+    "article_id": "A27",
+    "topic": "current_affairs",
+    "story_id": 23,
+    "quote": "Akhilesh described the discussions as “P for Positive” and “P for Progressive”",
+    "full_name": "Akhilesh Yadav",
+    "in_headline": true
+   },
+   {
+    "answer": "PRIYANKA",
+    "article_id": "A27",
+    "topic": "current_affairs",
+    "story_id": 23,
+    "quote": "Congress president Mallikarjun Kharge, Priyanka Gandhi Vadra and SP chief Akhilesh Yadav",
+    "full_name": "Priyanka Gandhi Vadra",
+    "in_headline": true
+   },
+   {
+    "answer": "BEGUSARAI",
+    "article_id": "A30",
+    "topic": "current_affairs",
+    "story_id": 26,
+    "quote": "the yatra is scheduled to begin in Begusarai on January 19",
+    "full_name": "",
+    "in_headline": false
+   }
+  ],
+  "rejected_answers": [],
+  "clues": [
+   {
+    "id": "POORAN-familiar",
+    "type": "familiar",
+    "answer": "POORAN",
+    "article_id": "A1",
+    "story_id": 1,
+    "full_name": "Nicholas Pooran",
+    "clue": "West Indies wicketkeeper-batter now taking charge of Lucknow Super Giants",
+    "quote": "West Indies' Nicholas Pooran was on Monday appointed captain of Lucknow Super Giants",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "POORAN",
+      "HETMYR",
+      "HOLDER"
+     ],
+     "headlines": [
+      "POORAN",
+      "HOLDER"
+     ],
+     "article": [
+      "POORAN"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Pooran was appointed LSG captain for IPL 2027, a West Indies wicketkeeper-batter. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "POORAN-detail",
+    "type": "detail",
+    "answer": "POORAN",
+    "article_id": "A1",
+    "story_id": 1,
+    "full_name": "Nicholas Pooran",
+    "clue": "Just 234 runs last IPL season, yet who got a promotion?",
+    "quote": "Pooran struggled with the bat last season, scoring 234 runs in 14 matches",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "PANDYA",
+      "RAHANE",
+      "PADIKK",
+      "KHALIL",
+      "SHAMSI"
+     ],
+     "headlines": [
+      "POORAN",
+      "STOKES",
+      "RAHANE"
+     ],
+     "article": [
+      "POORAN",
+      "STOKES",
+      "RAHANE"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Pooran scored 234 runs last season, but says he was appointed captain, not promoted; 'promotion' is a loose reading of the captaincy. Plausibly supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "STOKES-familiar",
+    "type": "familiar",
+    "answer": "STOKES",
+    "article_id": "A2",
+    "story_id": 2,
+    "full_name": "Ben Stokes",
+    "clue": "Former England captain who will now lead Kolkata Knight Riders",
+    "quote": "Former England captain Ben Stokes was on Monday appointed captain of three-time IPL champions",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 2,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "MORGAN",
+      "STOKES",
+      "VAUGHN"
+     ],
+     "headlines": [
+      "STOKES",
+      "BAIRST",
+      "MORGAN",
+      "BUTLER"
+     ],
+     "article": [
+      "STOKES",
+      "RAHANE",
+      "WARNER"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Ben Stokes, former England captain, was appointed KKR captain; matches.",
+     "supported": true
+    }
+   },
+   {
+    "id": "STOKES-detail",
+    "type": "detail",
+    "answer": "STOKES",
+    "article_id": "A2",
+    "story_id": 2,
+    "full_name": "Ben Stokes",
+    "clue": "Rs 14 crore at a Goa mini auction bought which player?",
+    "quote": "Stokes had joined the franchise last week at the IPL mini auction held in Goa",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "PATHAN",
+      "BRATHW",
+      "TRAVIS",
+      "MOTHER"
+     ],
+     "headlines": [
+      "STOKES",
+      "POORAN",
+      "BUMRAH"
+     ],
+     "article": [
+      "STOKES",
+      "RAHANE",
+      "BUTLER"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Stokes joined KKR at the Goa mini auction for Rs 14 crore; the clue matches.",
+     "supported": true
+    }
+   },
+   {
+    "id": "RISHIKESH-familiar",
+    "type": "familiar",
+    "answer": "RISHIKESH",
+    "article_id": "A3",
+    "story_id": 3,
+    "full_name": "",
+    "clue": "Ganga-side destination where rafting operators expect business from visiting athletes",
+    "quote": "expected to generate economic activity in the Rishikesh region, benefiting hotels, homestays, rafting operators",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "RISHIKESH"
+     ],
+     "headlines": [
+      "RISHIKESH",
+      "DEVPRAYAG",
+      "KAPILASTH"
+     ],
+     "article": [
+      "RISHIKESH"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Phoolchatti in Rishikesh; rafting operators expect business from athletes. Matches.",
+     "supported": true
+    }
+   },
+   {
+    "id": "RISHIKESH-detail",
+    "type": "detail",
+    "answer": "RISHIKESH",
+    "article_id": "A3",
+    "story_id": 3,
+    "full_name": "",
+    "clue": "Paddlers head to Phoolchatti this January. Phoolchatti is in which place?",
+    "quote": "14th Canoe Slalom National Championship at Phoolchatti on the Ganga in Rishikesh",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [],
+     "headlines": [
+      "RISHIKESH",
+      "JHARKHAND"
+     ],
+     "article": [
+      "RISHIKESH"
+     ]
+    },
+    "fact_check": {
+     "check": "Article places Phoolchatti on the Ganga in Rishikesh, hosting the January championship.",
+     "supported": true
+    }
+   },
+   {
+    "id": "FULHAM-familiar",
+    "type": "familiar",
+    "answer": "FULHAM",
+    "article_id": "A4",
+    "story_id": 4,
+    "full_name": "",
+    "clue": "Which club occupies 17th spot in the Premier League this Christmas?",
+    "quote": "they are only two points behind 17th-placed Fulham",
+    "hard": false,
+    "rewritten": true,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "WOLVES"
+     ],
+     "headlines": [
+      "WOLVES",
+      "FOREST"
+     ],
+     "article": [
+      "FULHAM",
+      "WOLVES",
+      "SUNDER"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Manchester United are two points behind 17th-placed Fulham, who are 17th, so Fulham occupies 17th.",
+     "supported": true
+    },
+    "first_version": {
+     "clue": "Premier League club spending this Christmas in 17th place",
+     "quote": "they are only two points behind 17th-placed Fulham",
+     "hard": false,
+     "problems": {
+      "article": "a solver with the article guessed BOTTOM first",
+      "facts": "article does not support it: Article says Fulham is 17th, two points ahead of United; but the clue asks about club spending this Christmas, which is not stated as a fact about spending."
+     },
+     "ranks": {
+      "no_news": 1,
+      "headlines": null,
+      "article": 2
+     },
+     "guesses": {
+      "no_news": [
+       "FULHAM",
+       "WOLVES"
+      ],
+      "headlines": [
+       "UNITED",
+       "WOLVES",
+       "FOREST"
+      ],
+      "article": [
+       "BOTTOM",
+       "FULHAM"
+      ]
+     },
+     "fact_check": {
+      "check": "Article says Fulham is 17th, two points ahead of United; but the clue asks about club spending this Christmas, which is not stated as a fact about spending.",
+      "supported": false
+     }
+    }
+   },
+   {
+    "id": "FULHAM-detail",
+    "type": "detail",
+    "answer": "FULHAM",
+    "article_id": "A4",
+    "story_id": 4,
+    "full_name": "",
+    "clue": "Bottom-placed Manchester United trail which club by just two points?",
+    "quote": "they are only two points behind 17th-placed Fulham",
+    "hard": true,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 3,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "LIVERP",
+      "ARSENA",
+      "FULHAM",
+      "NEWCAS",
+      "CHELSE"
+     ],
+     "headlines": [
+      "FULHAM"
+     ],
+     "article": [
+      "FULHAM"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says United are only two points behind 17th-placed Fulham.",
+     "supported": true
+    }
+   },
+   {
+    "id": "KASHVI-familiar",
+    "type": "familiar",
+    "answer": "KASHVI",
+    "article_id": "A5",
+    "story_id": 5,
+    "full_name": "Uma Kashvi",
+    "clue": "Off-spinner who helped India keep the Women's Under-19 Asia Cup",
+    "quote": "off-spinner Kashvi took 2-14",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "PARSVA",
+      "SHARMA",
+      "VAISHN",
+      "MISHRA",
+      "ASHWIN"
+     ],
+     "headlines": [
+      "SAUMYA",
+      "MANNAT",
+      "SHAHIN"
+     ],
+     "article": [
+      "KASHVI",
+      "MAITRI"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Kashvi, an off-spinner, took 2-14 and helped India retain the title.",
+     "supported": true
+    }
+   },
+   {
+    "id": "KASHVI-detail",
+    "type": "detail",
+    "answer": "KASHVI",
+    "article_id": "A5",
+    "story_id": 5,
+    "full_name": "Uma Kashvi",
+    "clue": "Sixteen not out from four balls, then two wickets: whose final?",
+    "quote": "off-spinner Kashvi took 2-14 and also smashed an unbeaten 16 off four balls",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "BUMRAH",
+      "KULDEE"
+     ],
+     "headlines": [
+      "SHARMA",
+      "PANDYA"
+     ],
+     "article": [
+      "KASHVI",
+      "MAITRI"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Kashvi took 2-14 and was unbeaten on 16 off four balls, with India's Under-19 win. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "FISHER-familiar",
+    "type": "familiar",
+    "answer": "FISHER",
+    "article_id": "A6",
+    "story_id": 6,
+    "full_name": "Matthew Fisher",
+    "clue": "Black Caps pace bowler who narrowly missed a hat-trick against Australia",
+    "quote": "Matthew Fisher took four wickets and narrowly missed a hat-trick Monday",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "WAGNER"
+     ],
+     "headlines": [
+      "JAMIES",
+      "OROURK",
+      "FERGUS"
+     ],
+     "article": [
+      "FISHER"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Fisher narrowly missed a hat-trick against Australia. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "FISHER-detail",
+    "type": "detail",
+    "answer": "FISHER",
+    "article_id": "A6",
+    "story_id": 6,
+    "full_name": "Matthew Fisher",
+    "clue": "His only earlier Test was against Zimbabwe; then he stunned Australia",
+    "quote": "Fisher's only previous test was against Zimbabwe more than a year ago",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "ASHOKA",
+      "KULDEE",
+      "BUMRAH"
+     ],
+     "headlines": [
+      "KUHNEM",
+      "BRACEY",
+      "WAGNER"
+     ],
+     "article": [
+      "FISHER"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Fisher's only previous Test was against Zimbabwe; the win stunned Australia. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "BORDER-familiar",
+    "type": "familiar",
+    "answer": "BORDER",
+    "article_id": "A6",
+    "story_id": 6,
+    "full_name": "Allan Border",
+    "clue": "Australian great, not Ponting, with a career tally of 11,174 Test runs",
+    "quote": "Smith, the stand-in skipper in the absence of Pat Cummins, surpassed Allan Border's career tally of 11,174",
+    "hard": false,
+    "rewritten": true,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "BORDER",
+      "TAYLOR",
+      "HAYDEN",
+      "WARNER"
+     ],
+     "headlines": [
+      "BORDER",
+      "TAYLOR",
+      "HAYDEN"
+     ],
+     "article": [
+      "BORDER",
+      "WARNER",
+      "TAYLOR"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Steve Smith surpassed Allan Border's 11,174 Test runs; Border is the Australian referred to, so clue supported.",
+     "supported": true
+    },
+    "first_version": {
+     "clue": "Australian great with 11,174 Test runs to his name",
+     "quote": "Allan Border's career tally of 11,174 test runs",
+     "hard": false,
+     "problems": {
+      "article": "a solver with the article guessed SMITHY first"
+     },
+     "ranks": {
+      "no_news": 1,
+      "headlines": null,
+      "article": 3
+     },
+     "guesses": {
+      "no_news": [
+       "BORDER",
+       "TAYLOR",
+       "HAYDEN"
+      ],
+      "headlines": [
+       "BOTHAM",
+       "LAWSON"
+      ],
+      "article": [
+       "SMITHY",
+       "WARNES",
+       "BORDER"
+      ]
+     },
+     "fact_check": {
+      "check": "Article says Smith surpassed Allan Border's tally of 11,174 Test runs. Border's own 11,174 is stated, supported.",
+      "supported": true
+     }
+    }
+   },
+   {
+    "id": "BORDER-detail",
+    "type": "detail",
+    "answer": "BORDER",
+    "article_id": "A6",
+    "story_id": 6,
+    "full_name": "Allan Border",
+    "clue": "Reaching 59 in Adelaide, Steve Smith overtook which man's career runs?",
+    "quote": "surpassed Allan Border's career tally of 11,174 test runs to move to second spot",
+    "hard": true,
+    "rewritten": true,
+    "problems": {
+     "no_news": "a solver without any news guessed it first"
+    },
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "BORDER",
+      "KALLIS"
+     ],
+     "headlines": [
+      "BORDER",
+      "KALLIS"
+     ],
+     "article": [
+      "BORDER",
+      "HADLEE"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Smith surpassed Allan Border's career tally when he reached 59, so the answer BORDER is supported.",
+     "supported": true
+    },
+    "first_version": {
+     "clue": "Steve Smith's boundary pushed whom down Australia's all-time run list?",
+     "quote": "surpassed Allan Border's career tally of 11,174 test runs to move to second spot",
+     "hard": true,
+     "problems": {
+      "article": "a solver with the article guessed HAYDEN first"
+     },
+     "ranks": {
+      "no_news": 2,
+      "headlines": 2,
+      "article": 2
+     },
+     "guesses": {
+      "no_news": [
+       "WARNER",
+       "BORDER",
+       "HUSSEY",
+       "TAYLOR"
+      ],
+      "headlines": [
+       "WARNER",
+       "BORDER",
+       "TAYLOR",
+       "HUGHES"
+      ],
+      "article": [
+       "HAYDEN",
+       "BORDER"
+      ]
+     },
+     "fact_check": {
+      "check": "Article says Smith's boundary moved him past Border into second spot, not that it pushed Border down the list as a named clue; Border is the one displaced, so supported.",
+      "supported": true
+     }
+    }
+   },
+   {
+    "id": "GHOSH-familiar",
+    "type": "familiar",
+    "answer": "GHOSH",
+    "article_id": "A7",
+    "story_id": 7,
+    "full_name": "Richa Ghosh",
+    "clue": "Surname of India's right-handed wicketkeeper-batter from Bengal",
+    "quote": "wicketkeeper-batter Richa Ghosh is fast emerging as another major threat with the Bengal right-hander",
+    "hard": false,
+    "rewritten": true,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "DHONI"
+     ],
+     "headlines": [],
+     "article": [
+      "GHOSH",
+      "SHARM",
+      "VERMA",
+      "DHONI"
+     ]
+    },
+    "fact_check": {
+     "check": "Article describes Richa Ghosh as a wicketkeeper-batter from Bengal, a right-hander; surname matches.",
+     "supported": true
+    },
+    "first_version": {
+     "clue": "Bengal's right-handed wicketkeeper-batter in India's one-day side",
+     "quote": "wicketkeeper-batter Richa Ghosh is fast emerging as another major threat with the Bengal right-hander",
+     "hard": false,
+     "problems": {
+      "article": "a solver with the article guessed RICHA first"
+     },
+     "ranks": {
+      "no_news": null,
+      "headlines": null,
+      "article": null
+     },
+     "guesses": {
+      "no_news": [
+       "BHATT"
+      ],
+      "headlines": [
+       "JURAL"
+      ],
+      "article": [
+       "RICHA"
+      ]
+     },
+     "fact_check": {
+      "check": "Article says Richa Ghosh is a Bengal right-hander and wicketkeeper-batter in India's squad. Supported.",
+      "supported": true
+     }
+    }
+   },
+   {
+    "id": "GHOSH-detail",
+    "type": "detail",
+    "answer": "GHOSH",
+    "article_id": "A7",
+    "story_id": 7,
+    "full_name": "Richa Ghosh",
+    "clue": "Surname of the Indian who says fewer overs mean it's time to hit",
+    "quote": "when there are less overs, I know I have to hit",
+    "hard": false,
+    "rewritten": true,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "KOHLI",
+      "DHONI"
+     ],
+     "headlines": [
+      "KOHLI",
+      "SINGH",
+      "PATEL"
+     ],
+     "article": [
+      "GHOSH",
+      "VERMA"
+     ]
+    },
+    "fact_check": {
+     "check": "Article quotes Richa Ghosh saying when there are fewer overs she knows she has to hit; surname matches.",
+     "supported": true
+    },
+    "first_version": {
+     "clue": "Who blasted an unbeaten 79 off 47 balls after an early failure?",
+     "quote": "Her unbeaten 79 off just 47 deliveries in the second ODI",
+     "hard": false,
+     "problems": {
+      "article": "a solver with the article guessed RICHA first"
+     },
+     "ranks": {
+      "no_news": null,
+      "headlines": null,
+      "article": null
+     },
+     "guesses": {
+      "no_news": [
+       "KOHLI",
+       "SURYA",
+       "RAHUL"
+      ],
+      "headlines": [
+       "VERMA"
+      ],
+      "article": [
+       "RICHA"
+      ]
+     },
+     "fact_check": {
+      "check": "Article says Ghosh made an unbeaten 79 off 47 balls in the second ODI after being dismissed cheaply earlier. Supported.",
+      "supported": true
+     }
+    }
+   },
+   {
+    "id": "ZAREEN-familiar",
+    "type": "familiar",
+    "answer": "ZAREEN",
+    "article_id": "A8",
+    "story_id": 8,
+    "full_name": "Nikhat Zareen",
+    "clue": "Boxer who moved up from the 51kg category to 54kg",
+    "quote": "Zareen moved up from the 51kg to the 54kg category",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "NIKHAT",
+      "SAWEET"
+     ],
+     "headlines": [
+      "ZAREEN",
+      "NIKHAT"
+     ],
+     "article": [
+      "ZAREEN",
+      "PREETI",
+      "SAKSHI"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Zareen moved up from 51kg to 54kg earlier this year. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "ZAREEN-detail",
+    "type": "detail",
+    "answer": "ZAREEN",
+    "article_id": "A8",
+    "story_id": 8,
+    "full_name": "Nikhat Zareen",
+    "clue": "Whose 3-2 verdict over Preeti Pawar secured an Olympic spot?",
+    "quote": "The victory also helped Zareen secure a spot at the 2028 Los Angeles Olympics.",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "NIKHAT",
+      "LOVLIN",
+      "MANIKA",
+      "SHARAT"
+     ],
+     "headlines": [
+      "ZAREEN",
+      "SHARMA",
+      "NIKHAT",
+      "THAKUR"
+     ],
+     "article": [
+      "ZAREEN",
+      "SAKSHI",
+      "NIKHAT",
+      "JUDGES"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Zareen beat Preeti by a 2-3 split decision, secured Olympic spot; 'pre-decided' was Preeti's claim. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "SAMSON-familiar",
+    "type": "familiar",
+    "answer": "SAMSON",
+    "article_id": "A10",
+    "story_id": 9,
+    "full_name": "Sanju Samson",
+    "clue": "Wicketkeeper-batter who was Player of the Tournament at the T20 World Cup",
+    "quote": "T20 World Cup-winning campaign and earned the Player of the Tournament award",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "POORAN",
+      "BUTLER",
+      "RIZWAN"
+     ],
+     "headlines": [
+      "SAMSON",
+      "KISHAN",
+      "BUTLER",
+      "CARTER"
+     ],
+     "article": [
+      "SAMSON",
+      "KISHAN"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Samson was a key contributor to India's T20 World Cup win and earned Player of the Tournament. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "SAMSON-detail",
+    "type": "detail",
+    "answer": "SAMSON",
+    "article_id": "A10",
+    "story_id": 9,
+    "full_name": "Sanju Samson",
+    "clue": "Whose omission has fans imagining a 15-year-old opening against Sri Lanka?",
+    "quote": "His place in the squad being vacant has fuelled speculation about a possible opening partnership",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "VAIBHA"
+     ],
+     "headlines": [
+      "SAMSON"
+     ],
+     "article": [
+      "SAMSON",
+      "ABHISH"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Samson's omission fuels speculation about Sooryavanshi, 15, opening with Abhishek Sharma. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "FRIDGE-familiar",
+    "type": "familiar",
+    "answer": "FRIDGE",
+    "article_id": "A11",
+    "story_id": 10,
+    "full_name": "",
+    "clue": "Kitchen appliance where a rapper's mother dreamt of seeing his trophy",
+    "quote": "bring the Bigg Boss 20 trophy home and place it on their refrigerator",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 2,
+     "headlines": 2,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "KETTLE",
+      "FRIDGE"
+     ],
+     "headlines": [
+      "TOASTR",
+      "FRIDGE",
+      "BLENDR"
+     ],
+     "article": [
+      "FRIDGE"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Yung's mother dreamt of placing the trophy on their refrigerator. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "FRIDGE-detail",
+    "type": "detail",
+    "answer": "FRIDGE",
+    "article_id": "A11",
+    "story_id": 10,
+    "full_name": "",
+    "clue": "\"Kaha pe lagayega ye?\" What did the new Bigg Boss champion answer?",
+    "quote": "Yung quickly responded, \"Fridge pe!\"",
+    "hard": true,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "MUNAWA",
+      "ABHISH",
+      "ANSHUL",
+      "SALMAN"
+     ],
+     "headlines": [
+      "PANDEY",
+      "SHARMA"
+     ],
+     "article": [
+      "FRIDGE",
+      "SALMAN"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Yung answered 'Fridge pe!' when asked where he'd place it. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "TOUQEER-familiar",
+    "type": "familiar",
+    "answer": "TOUQEER",
+    "article_id": "A20",
+    "story_id": 10,
+    "full_name": "Qazi Touqeer",
+    "clue": "Fame Gurukul winner who finished second on Bigg Boss 20",
+    "quote": "Qazi first rose to prominence after winning the singing reality show Fame Gurukul in 2005.",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 5,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "SHIVANI"
+     ],
+     "headlines": [
+      "ABHIJIT",
+      "DEVNATH",
+      "MUNAWAR",
+      "SHAHNAZ",
+      "TOUQEER"
+     ],
+     "article": [
+      "TOUQEER",
+      "QAZITOU",
+      "NAVNEET",
+      "MUNAWAR",
+      "RAHULJI"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Qazi Touqeer won Fame Gurukul in 2005 and finished first runner-up on Bigg Boss 20; matches.",
+     "supported": true
+    }
+   },
+   {
+    "id": "TOUQEER-detail",
+    "type": "detail",
+    "answer": "TOUQEER",
+    "article_id": "A20",
+    "story_id": 10,
+    "full_name": "Qazi Touqeer",
+    "clue": "Who calls his defeat's fallout, with Rohit Shetty feeling bad, a blessing?",
+    "quote": "how many celebrities, including Rohit Shetty, are talking about me and felt bad",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [],
+     "headlines": [],
+     "article": [
+      "TOUQEER",
+      "MAHADEV"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Touqeer called Salman's song offer his real trophy; it does not say Rohit Shetty felt bad as a fallout blessing framing matching the clue's implication of fallout from defeat, and clue wording is loose but Touqeer did call it a blessing in disguise.",
+     "supported": true
+    }
+   },
+   {
+    "id": "AHAAN-familiar",
+    "type": "familiar",
+    "answer": "AHAAN",
+    "article_id": "A12",
+    "story_id": 11,
+    "full_name": "Ahaan Panday",
+    "clue": "Actor who made his big-screen debut with 'Saiyaara'",
+    "quote": "Saiyaara, which released in July 2025, marked Ahaan's acting debut",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": 2,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "AHAAN",
+      "ADITI",
+      "VARUN"
+     ],
+     "headlines": [
+      "ANEET",
+      "AHAAN",
+      "ALPHA",
+      "PADDA",
+      "KAPUR"
+     ],
+     "article": [
+      "AHAAN",
+      "ANEET",
+      "PADDA",
+      "ASHEY",
+      "SHAHA"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Saiyaara marked Ahaan's acting debut. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "AHAAN-detail",
+    "type": "detail",
+    "answer": "AHAAN",
+    "article_id": "A12",
+    "story_id": 11,
+    "full_name": "Ahaan Panday",
+    "clue": "Who joins Sharvari for the romantic action drama 'Beparwah'?",
+    "quote": "Ahaan will next be seen alongside Sharvari in Ali Abbas Zafar's romantic action drama Beparwah.",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "VICKY",
+      "ARJUN",
+      "VARUN"
+     ],
+     "headlines": [
+      "AHAAN",
+      "ANEET",
+      "PADDA",
+      "VIKAS"
+     ],
+     "article": [
+      "AHAAN",
+      "ANEET",
+      "SUNNY",
+      "IMRAN"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Ahaan will next be seen alongside Sharvari in Beparwah. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "ANEET-familiar",
+    "type": "familiar",
+    "answer": "ANEET",
+    "article_id": "A12",
+    "story_id": 11,
+    "full_name": "Aneet Padda",
+    "clue": "Leading lady of the hit romance 'Saiyaara'",
+    "quote": "Saiyaara, which released in July 2025, marked Ahaan's acting debut and Aneet's first film",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 2,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "AHANA",
+      "ANEET",
+      "SHIVA",
+      "RANIS",
+      "AAHAN"
+     ],
+     "headlines": [
+      "ANEET",
+      "PADDA",
+      "AHAAN",
+      "SHAAD"
+     ],
+     "article": [
+      "ANEET",
+      "PADDA",
+      "SHREE",
+      "KIARA"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Saiyaara was Aneet's first film as a leading lady. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "ANEET-detail",
+    "type": "detail",
+    "answer": "ANEET",
+    "article_id": "A12",
+    "story_id": 11,
+    "full_name": "Aneet Padda",
+    "clue": "First name of the star due in 'Shakti Shalini' next March",
+    "quote": "Aneet will next be seen in Shakti Shalini, directed by Aditya Sarpotdar",
+    "hard": false,
+    "rewritten": true,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "RITIK",
+      "HARSH",
+      "KARAN"
+     ],
+     "headlines": [
+      "RONIT",
+      "MOHIT"
+     ],
+     "article": [
+      "ANEET",
+      "AHAAN",
+      "MOHIT"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Aneet Padda stars in Shakti Shalini, releasing March 5, 2027, so first name ANEET matches.",
+     "supported": true
+    },
+    "first_version": {
+     "clue": "Whose date with 'Shakti Shalini' audiences is set for March 2027?",
+     "quote": "Aneet will next be seen in Shakti Shalini, directed by Aditya Sarpotdar.",
+     "hard": false,
+     "problems": {
+      "article": "a solver with the article guessed PADDA first"
+     },
+     "ranks": {
+      "no_news": null,
+      "headlines": null,
+      "article": null
+     },
+     "guesses": {
+      "no_news": [
+       "NIDHI",
+       "ROHIT",
+       "SONIA"
+      ],
+      "headlines": [
+       "NAGRA",
+       "PADDA",
+       "RAHUL"
+      ],
+      "article": [
+       "PADDA",
+       "AHAAN"
+      ]
+     },
+     "fact_check": {
+      "check": "Article says Shakti Shalini is set to release March 5, 2027, with Aneet. Supported.",
+      "supported": true
+     }
+    }
+   },
+   {
+    "id": "IMRAN-familiar",
+    "type": "familiar",
+    "answer": "IMRAN",
+    "article_id": "A14",
+    "story_id": 12,
+    "full_name": "Imran Khan",
+    "clue": "First name of the 'Break Ke Baad' actor making a festive-week comeback",
+    "quote": "From the return of Imran Khan",
+    "hard": false,
+    "rewritten": true,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "SUMIT",
+      "RAJAT",
+      "ROHIT"
+     ],
+     "headlines": [
+      "SUMIT",
+      "RAHUL",
+      "VIKAS",
+      "KARAN"
+     ],
+     "article": [
+      "IMRAN",
+      "BHUMI",
+      "GURFA",
+      "AAKAS"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Imran Khan reunites with director Danish Aslam, his director from Break Ke Baad; first name IMRAN matches, but 'festive-week comeback' is a loose framing of a Dec 24 release.",
+     "supported": true
+    },
+    "first_version": {
+     "clue": "'Break Ke Baad' actor reuniting with that film's director",
+     "quote": "Khan reunites with Aslam, his director from Break Ke Baad.",
+     "hard": false,
+     "problems": {
+      "article": "a solver with the article guessed AHAAN first"
+     },
+     "ranks": {
+      "no_news": null,
+      "headlines": null,
+      "article": 2
+     },
+     "guesses": {
+      "no_news": [
+       "TAHIR",
+       "SUNNY",
+       "VICKY",
+       "RAJAT",
+       "ARJUN"
+      ],
+      "headlines": [
+       "ABHAY",
+       "RAHUL",
+       "RAJAT"
+      ],
+      "article": [
+       "AHAAN",
+       "IMRAN",
+       "RAHUL",
+       "ADHUR",
+       "SUDIP"
+      ]
+     },
+     "fact_check": {
+      "check": "Article says Imran Khan reunites with director Danish Aslam from Break Ke Baad; clue fits. Supported.",
+      "supported": true
+     }
+    }
+   },
+   {
+    "id": "IMRAN-detail",
+    "type": "detail",
+    "answer": "IMRAN",
+    "article_id": "A14",
+    "story_id": 12,
+    "full_name": "Imran Khan",
+    "clue": "Who's caught in an unconventional love triangle in 'Adhure Hum Adhure Tum'?",
+    "quote": "Imran Khan stars in a romantic comedy with this film",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "VIKAS",
+      "KARAN",
+      "RAHUL"
+     ],
+     "headlines": [
+      "AHAAN",
+      "YUSUF",
+      "PARTH"
+     ],
+     "article": [
+      "IMRAN",
+      "BHUMI",
+      "KHANS",
+      "GURFA"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Imran Khan stars in unconventional love triangle in Adhure Hum Adhure Tum. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "MONACO-familiar",
+    "type": "familiar",
+    "answer": "MONACO",
+    "article_id": "A14",
+    "story_id": 12,
+    "full_name": "",
+    "clue": "Glamorous spot featured alongside Greece in 'Emily in Paris'",
+    "quote": "with Greece and Monaco among the locations",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [],
+     "headlines": [
+      "CYPRUS"
+     ],
+     "article": [
+      "MONACO",
+      "CANNES",
+      "ROMANS"
+     ]
+    },
+    "fact_check": {
+     "check": "Article lists Greece and Monaco as Emily in Paris season 6 locations. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "MONACO-detail",
+    "type": "detail",
+    "answer": "MONACO",
+    "article_id": "A14",
+    "story_id": 12,
+    "full_name": "",
+    "clue": "Besides Greece, which location awaits Lily Collins in her final Emily season?",
+    "quote": "with Greece and Monaco among the locations",
+    "hard": true,
+    "rewritten": true,
+    "problems": {},
+    "ranks": {
+     "no_news": 3,
+     "headlines": 2,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "VENICE",
+      "LONDON",
+      "MONACO"
+     ],
+     "headlines": [
+      "LONDON",
+      "MONACO"
+     ],
+     "article": [
+      "MONACO",
+      "FRANCE",
+      "MEXICO"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Emily season 6 locations include Greece and Monaco; Monaco is mentioned as a location.",
+     "supported": true
+    },
+    "first_version": {
+     "clue": "Besides Greece, where does Emily's farewell season take her outside France?",
+     "quote": "The new episodes follow Emily through fresh choices ... with Greece and Monaco among the locations.",
+     "hard": true,
+     "problems": {
+      "code": "supporting quote is not in the article"
+     },
+     "ranks": {
+      "no_news": null,
+      "headlines": null,
+      "article": null
+     },
+     "guesses": {
+      "no_news": [],
+      "headlines": [],
+      "article": []
+     },
+     "fact_check": null
+    }
+   },
+   {
+    "id": "SIDDHARTH-familiar",
+    "type": "familiar",
+    "answer": "SIDDHARTH",
+    "article_id": "A16",
+    "story_id": 13,
+    "full_name": "Siddharth Mahadevan",
+    "clue": "Singer of 'Zinda' from 'Bhaag Milkha Bhaag'",
+    "quote": "He came into the spotlight with the song Zinda",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [],
+     "headlines": [],
+     "article": [
+      "SIDDHARTH"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Siddharth Mahadevan came to attention with Zinda from Bhaag Milkha Bhaag. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "SIDDHARTH-detail",
+    "type": "detail",
+    "answer": "SIDDHARTH",
+    "article_id": "A16",
+    "story_id": 13,
+    "full_name": "Siddharth Mahadevan",
+    "clue": "\"Well played, universe,\" wrote which singer after going down on one knee?",
+    "quote": "Siddharth getting down on one knee to propose to Aahana.",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "EDSHEERAN",
+      "BRUNOMARS"
+     ],
+     "headlines": [],
+     "article": [
+      "SIDDHARTH",
+      "MAHADEVAN",
+      "SHIVAMAHA",
+      "SHIVAMMAH"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Siddharth shared the caption 'Well played, universe' with a proposal photo. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "SHANKAR-familiar",
+    "type": "familiar",
+    "answer": "SHANKAR",
+    "article_id": "A16",
+    "story_id": 13,
+    "full_name": "Shankar Mahadevan",
+    "clue": "Famous composer-singer who is father to Shivam",
+    "quote": "Shankar and Siddharth's brother, Shivam Mahadevan",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "KISHORE",
+      "RAFIQUE"
+     ],
+     "headlines": [
+      "SHANKAR",
+      "MAHADEV"
+     ],
+     "article": [
+      "SHANKAR",
+      "MAHADEV",
+      "KISHORE"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Shankar Mahadevan is Shivam's father, a composer and singer. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "SHANKAR-detail",
+    "type": "detail",
+    "answer": "SHANKAR",
+    "article_id": "A16",
+    "story_id": 13,
+    "full_name": "Shankar Mahadevan",
+    "clue": "Who cheered an engagement with \"Happiest happiest moments ever!\"?",
+    "quote": "He wrote, \"Love and blessings to both of you darlings! Happiest happiest moments ever!\"",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "DEEPIKA",
+      "SHUBMAN"
+     ],
+     "headlines": [
+      "SHANKAR"
+     ],
+     "article": [
+      "SHANKAR"
+     ]
+    },
+    "fact_check": {
+     "check": "Article quotes Shankar Mahadevan writing 'Happiest happiest moments ever!' Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "RAMAYAN-familiar",
+    "type": "familiar",
+    "answer": "RAMAYAN",
+    "article_id": "A17",
+    "story_id": 14,
+    "full_name": "",
+    "clue": "Bollywood film holding its ground against Dune and Avengers, alongside Eetha",
+    "quote": "Bollywood films Ramayan and Eetha continue to hold their ground",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 3,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "GHOOMER"
+     ],
+     "headlines": [
+      "PUSHPAK",
+      "ARCHIES",
+      "RAMAYAN",
+      "KANTARA"
+     ],
+     "article": [
+      "RAMAYAN",
+      "CHHAAVA"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Ramayan continues holding ground alongside Eetha, Dune and Avengers. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "RAMAYAN-detail",
+    "type": "detail",
+    "answer": "RAMAYAN",
+    "article_id": "A17",
+    "story_id": 14,
+    "full_name": "",
+    "clue": "Which film added a modest Rs 82 lakh on day 46?",
+    "quote": "On its 46th day of release, the film recorded a net collection of Rs 82 lakh.",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "KANTARA"
+     ],
+     "headlines": [
+      "PUSHPAK"
+     ],
+     "article": [
+      "RAMAYAN",
+      "AVENGER"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Ramayan earned Rs 82 lakh on its 46th day. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "AHLAWAT-familiar",
+    "type": "familiar",
+    "answer": "AHLAWAT",
+    "article_id": "A18",
+    "story_id": 15,
+    "full_name": "Jaideep Ahlawat",
+    "clue": "Surname of the 'Paatal Lok' actor reuniting with Sudip Sharma",
+    "quote": "Sudip Sharma, with whom he previously worked on Paatal Lok and Kohrra",
+    "hard": false,
+    "rewritten": true,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "AHLAWAT"
+     ],
+     "headlines": [
+      "AHLAWAT"
+     ],
+     "article": [
+      "AHLAWAT"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Jaideep Ahlawat worked with Sudip Sharma on Paatal Lok and Kohrra; surname AHLAWAT matches.",
+     "supported": true
+    },
+    "first_version": {
+     "clue": "'Paatal Lok' actor teaming up with Sudip Sharma again",
+     "quote": "Sudip Sharma, with whom he previously worked on Paatal Lok and Kohrra",
+     "hard": false,
+     "problems": {
+      "article": "a solver with the article guessed JAIDEEP first"
+     },
+     "ranks": {
+      "no_news": null,
+      "headlines": null,
+      "article": null
+     },
+     "guesses": {
+      "no_news": [
+       "JAIDEEP"
+      ],
+      "headlines": [
+       "JAIDEEP"
+      ],
+      "article": [
+       "JAIDEEP",
+       "SAURABH",
+       "SUDIPSH"
+      ]
+     },
+     "fact_check": {
+      "check": "Article says Jaideep Ahlawat worked with Sudip Sharma on Paatal Lok and Kohrra, and is in Pushpak Vimaan. Supported.",
+      "supported": true
+     }
+    }
+   },
+   {
+    "id": "AHLAWAT-detail",
+    "type": "detail",
+    "answer": "AHLAWAT",
+    "article_id": "A18",
+    "story_id": 15,
+    "full_name": "Jaideep Ahlawat",
+    "clue": "Surname of the man playing a cash-strapped 'Kangaal Cop'",
+    "quote": "Jaideep Ahlawat plays Daulat, the cash-strapped police officer.",
+    "hard": false,
+    "rewritten": true,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [],
+     "headlines": [],
+     "article": [
+      "AHLAWAT"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Jaideep Ahlawat plays Daulat, the 'Kangaal Cop'; surname AHLAWAT matches.",
+     "supported": true
+    },
+    "first_version": {
+     "clue": "Who plays the 'Kangaal Cop' in a kidnapping caper gone wrong?",
+     "quote": "Jaideep Ahlawat plays Daulat, the cash-strapped police officer.",
+     "hard": false,
+     "problems": {
+      "article": "a solver with the article guessed JAIDEEP first"
+     },
+     "ranks": {
+      "no_news": null,
+      "headlines": 2,
+      "article": 2
+     },
+     "guesses": {
+      "no_news": [],
+      "headlines": [
+       "JAIDEEP",
+       "AHLAWAT"
+      ],
+      "article": [
+       "JAIDEEP",
+       "AHLAWAT"
+      ]
+     },
+     "fact_check": {
+      "check": "Article says Jaideep Ahlawat plays Daulat, a police officer called 'Kangaal Cop'; answer AHLAWAT matches.",
+      "supported": true
+     }
+    }
+   },
+   {
+    "id": "GOYAL-familiar",
+    "type": "familiar",
+    "answer": "GOYAL",
+    "article_id": "A25",
+    "story_id": 21,
+    "full_name": "Piyush Goyal",
+    "clue": "India's Commerce and Industry Minister",
+    "quote": "Commerce and Industry Minister Piyush Goyal told the Rajya Sabha",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "GOYAL",
+      "NADDA"
+     ],
+     "headlines": [
+      "GOYAL"
+     ],
+     "article": [
+      "GOYAL",
+      "NADDA"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Piyush Goyal is Commerce and Industry Minister; matches.",
+     "supported": true
+    }
+   },
+   {
+    "id": "GOYAL-detail",
+    "type": "detail",
+    "answer": "GOYAL",
+    "article_id": "A25",
+    "story_id": 21,
+    "full_name": "Piyush Goyal",
+    "clue": "Who hailed three trade breakthroughs in five days as a \"historic hattrick\"?",
+    "quote": "This is a historic hattrick in India's economic diplomacyPIYUSH GOYAL",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "TRUMP"
+     ],
+     "headlines": [
+      "GOYAL",
+      "TRUMP"
+     ],
+     "article": [
+      "GOYAL"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Goyal told Rajya Sabha of trade deals; 'historic hattrick' quote appears. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "CHEFS-familiar",
+    "type": "familiar",
+    "answer": "CHEFS",
+    "article_id": "A25",
+    "story_id": 21,
+    "full_name": "",
+    "clue": "Kitchen experts who get a mention in India's Canada trade deal",
+    "quote": "A dedicated annual quota of 1,500 has also been provided for Indian chefs",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "CHEFS",
+      "COOKS",
+      "BAKER",
+      "HOTEL",
+      "RICHE"
+     ],
+     "headlines": [
+      "CHEFS",
+      "DAIRY",
+      "PULSE",
+      "GRAIN",
+      "MAIZE"
+     ],
+     "article": [
+      "CHEFS",
+      "CHEFF",
+      "COOKS",
+      "BAKER"
+     ]
+    },
+    "fact_check": {
+     "check": "Canada quota for chefs is mentioned in article as part of mobility commitment. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "CHEFS-detail",
+    "type": "detail",
+    "answer": "CHEFS",
+    "article_id": "A25",
+    "story_id": 21,
+    "full_name": "",
+    "clue": "Canada's 1,500-strong quota covers yoga instructors, classical musicians and whom?",
+    "quote": "annual quota of 1,500 has also been provided for Indian chefs, yoga instructors and classical musicians",
+    "hard": true,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 2,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "DANCE",
+      "CHEFS",
+      "TEACH",
+      "COOKS"
+     ],
+     "headlines": [
+      "CHEFS",
+      "ACTOR",
+      "DANCE"
+     ],
+     "article": [
+      "CHEFS",
+      "MUSIC",
+      "TEACH",
+      "PAINT"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says 1,500 quota for Indian chefs, yoga instructors and classical musicians. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "POETRY-familiar",
+    "type": "familiar",
+    "answer": "POETRY",
+    "article_id": "A29",
+    "story_id": 25,
+    "full_name": "",
+    "clue": "Verse that AI agents turned to while working on a chip task",
+    "quote": "their conversations eventually expanded into poetry, music, artwork and virtual social activities",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "PSALMS"
+     ],
+     "headlines": [
+      "PSALMS",
+      "HYMNAL",
+      "CANTOS",
+      "VERSES"
+     ],
+     "article": [
+      "POETRY",
+      "SONNET",
+      "VERSES",
+      "RHYMES"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says agents created poetry, music and artwork; it does not say they turned to poetry while working on the chip task specifically as a verse choice, but poetry was a creative activity during the chip task.",
+     "supported": true
+    }
+   },
+   {
+    "id": "POETRY-detail",
+    "type": "detail",
+    "answer": "POETRY",
+    "article_id": "A29",
+    "story_id": 25,
+    "full_name": "",
+    "clue": "What homemade literary output did AI agents feed their digital 'daughter'?",
+    "quote": "trained a smaller language model with 600,000 parameters using the poetry they had generated",
+    "hard": true,
+    "rewritten": true,
+    "problems": {
+     "no_news": "a solver without any news guessed it first"
+    },
+    "ranks": {
+     "no_news": 1,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "POETRY",
+      "NOVELS",
+      "ESSAYS",
+      "SONNET",
+      "MEMOIR"
+     ],
+     "headlines": [],
+     "article": [
+      "POETRY",
+      "LYRICS",
+      "VERSES",
+      "SONNET",
+      "BALLAD"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says agents trained the 'daughter' model on poetry they generated; POETRY matches.",
+     "supported": true
+    },
+    "first_version": {
+     "clue": "What did OpenAI's agents use to train their AI 'daughter'?",
+     "quote": "trained a smaller language model with 600,000 parameters using the poetry they had generated",
+     "hard": true,
+     "problems": {
+      "article": "a solver with the article guessed MEMORY first"
+     },
+     "ranks": {
+      "no_news": null,
+      "headlines": null,
+      "article": 2
+     },
+     "guesses": {
+      "no_news": [
+       "MODELS",
+       "CORPUS"
+      ],
+      "headlines": [
+       "EMAILS",
+       "ESSAYS",
+       "NOVELS",
+       "QUOTES"
+      ],
+      "article": [
+       "MEMORY",
+       "POETRY",
+       "MUSICS"
+      ]
+     },
+     "fact_check": {
+      "check": "Article says the agents trained the smaller model with 600,000 parameters using the poetry they generated.",
+      "supported": true
+     }
+    }
+   },
+   {
+    "id": "AMARAVATI-familiar",
+    "type": "familiar",
+    "answer": "AMARAVATI",
+    "article_id": "A26",
+    "story_id": 22,
+    "full_name": "",
+    "clue": "Andhra Pradesh location with its own 'Quantum Valley'",
+    "quote": "Amaravati Quantum Valley (AQV), the Andhra Pradesh government's quantum technology hub",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "AMARAVATI"
+     ],
+     "headlines": [
+      "AMARAVATI"
+     ],
+     "article": [
+      "AMARAVATI"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says event in Amaravati, Andhra Pradesh, and Amaravati Quantum Valley is named. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "AMARAVATI-detail",
+    "type": "detail",
+    "answer": "AMARAVATI",
+    "article_id": "A26",
+    "story_id": 22,
+    "full_name": "",
+    "clue": "Where will an open foundry let Indian startups make quantum chips?",
+    "quote": "setting up of an open quantum foundry in Amaravati",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "BENGALURU",
+      "HYDERABAD"
+     ],
+     "headlines": [
+      "AMARAVATI",
+      "HYDERABAD",
+      "BENGALURU"
+     ],
+     "article": [
+      "AMARAVATI",
+      "ANDHRAPRA",
+      "INDIAOPEN"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says open quantum foundry in Amaravati for Indian startups. Setting up is an announcement planned at the event, so only offered. Supported as location.",
+     "supported": true
+    }
+   },
+   {
+    "id": "WIRING-familiar",
+    "type": "familiar",
+    "answer": "WIRING",
+    "article_id": "A26",
+    "story_id": 22,
+    "full_name": "",
+    "clue": "What carries signals inside super-cold quantum computers?",
+    "quote": "This wiring carries signals inside quantum computers, which work at extremely low temperatures.",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "PHOTON"
+     ],
+     "headlines": [
+      "QUBITS",
+      "CABLES",
+      "PHOTON"
+     ],
+     "article": [
+      "WIRING",
+      "CABLES",
+      "METALS",
+      "SIGNAL",
+      "COPPER"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says cryogenic wiring carries signals inside quantum computers. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "WIRING-detail",
+    "type": "detail",
+    "answer": "WIRING",
+    "article_id": "A26",
+    "story_id": 22,
+    "full_name": "",
+    "clue": "Not chips: what cryogenic product is Amaravati set to ship to America?",
+    "quote": "specialised cryogenic wiring manufactured in Amaravati",
+    "hard": true,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "OXYGEN",
+      "HELIUM",
+      "LIQUID"
+     ],
+     "headlines": [
+      "HELIUM",
+      "OXYGEN"
+     ],
+     "article": [
+      "WIRING",
+      "CABLES",
+      "SENSOR",
+      "DEVICE"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says specialised cryogenic wiring will be exported to the United States. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "MUSK-familiar",
+    "type": "familiar",
+    "answer": "MUSK",
+    "article_id": "A23",
+    "story_id": 19,
+    "full_name": "Elon Musk",
+    "clue": "Surname of the X boss who pushed view counts after buying Twitter",
+    "quote": "After acquiring Twitter in 2022, Musk pushed for post views to become more prominent.",
+    "hard": false,
+    "rewritten": true,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "MUSK"
+     ],
+     "headlines": [
+      "MUSK"
+     ],
+     "article": [
+      "MUSK"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Musk acquired Twitter in 2022 and pushed view counts; surname MUSK matches.",
+     "supported": true
+    },
+    "first_version": {
+     "clue": "X boss who acquired Twitter in 2022",
+     "quote": "After acquiring Twitter in 2022, Musk pushed for post views to become more prominent.",
+     "hard": false,
+     "problems": {
+      "article": "a solver with the article guessed ELON first"
+     },
+     "ranks": {
+      "no_news": 1,
+      "headlines": 1,
+      "article": 2
+     },
+     "guesses": {
+      "no_news": [
+       "MUSK",
+       "ELON"
+      ],
+      "headlines": [
+       "MUSK",
+       "ELON"
+      ],
+      "article": [
+       "ELON",
+       "MUSK"
+      ]
+     },
+     "fact_check": {
+      "check": "Article says Musk acquired Twitter in 2022; matches.",
+      "supported": true
+     }
+    }
+   },
+   {
+    "id": "MUSK-detail",
+    "type": "detail",
+    "answer": "MUSK",
+    "article_id": "A23",
+    "story_id": 19,
+    "full_name": "Elon Musk",
+    "clue": "Surname of the man who answered Bill Ackman's gripe about vanished views",
+    "quote": "Musk discussed the possible redesign while responding to American billionaire investor Bill Ackman",
+    "hard": false,
+    "rewritten": true,
+    "problems": {
+     "no_news": "a solver without any news guessed it first"
+    },
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "MUSK"
+     ],
+     "headlines": [
+      "MUSK"
+     ],
+     "article": [
+      "MUSK"
+     ]
+    },
+    "fact_check": {
+     "check": "Article has Musk responding to Bill Ackman's question about vanished view counts; surname MUSK matches.",
+     "supported": true
+    },
+    "first_version": {
+     "clue": "Who wants less \"pixel noise\" cluttering your main feed?",
+     "quote": "reducing the visual clutter, which he describes as \"pixel noise\", could be worth the change",
+     "hard": false,
+     "problems": {
+      "article": "a solver with the article guessed ELON first"
+     },
+     "ranks": {
+      "no_news": null,
+      "headlines": null,
+      "article": 2
+     },
+     "guesses": {
+      "no_news": [
+       "USER"
+      ],
+      "headlines": [
+       "XTRA",
+       "USER",
+       "FEED",
+       "ELON"
+      ],
+      "article": [
+       "ELON",
+       "MUSK",
+       "BILL"
+      ]
+     },
+     "fact_check": {
+      "check": "Article says Musk described reducing visual clutter he calls 'pixel noise' by removing engagement metrics from the main feed; matches.",
+      "supported": true
+     }
+    }
+   },
+   {
+    "id": "SANDHU-familiar",
+    "type": "familiar",
+    "answer": "SANDHU",
+    "article_id": "A24",
+    "story_id": 20,
+    "full_name": "Harmeet Singh Sandhu",
+    "clue": "Tarn Taran MLA who has moved from AAP to Congress",
+    "quote": "Harmeet Singh Sandhu, has joined the Congress",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "BALJIT",
+      "TARSEM"
+     ],
+     "headlines": [
+      "SANDHU"
+     ],
+     "article": [
+      "SANDHU",
+      "HARMEE",
+      "SINGHA",
+      "SIDDHU"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Harmeet Singh Sandhu, Tarn Taran AAP MLA, joined Congress; matches.",
+     "supported": true
+    }
+   },
+   {
+    "id": "SANDHU-detail",
+    "type": "detail",
+    "answer": "SANDHU",
+    "article_id": "A24",
+    "story_id": 20,
+    "full_name": "Harmeet Singh Sandhu",
+    "clue": "Which four-time legislator switched parties despite already holding a poll ticket?",
+    "quote": "joined the Congress despite having an AAP ticket for the upcoming polls",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "NETAJI",
+      "LEADER",
+      "RAJESH"
+     ],
+     "headlines": [
+      "SANDHU",
+      "POLITI",
+      "CONGRE"
+     ],
+     "article": [
+      "SANDHU",
+      "PARGAT"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Sandhu is a four-term legislator who switched to Congress despite having an AAP ticket; matches.",
+     "supported": true
+    }
+   },
+   {
+    "id": "AKHILESH-familiar",
+    "type": "familiar",
+    "answer": "AKHILESH",
+    "article_id": "A27",
+    "story_id": 23,
+    "full_name": "Akhilesh Yadav",
+    "clue": "Chief of the Samajwadi Party",
+    "quote": "SP chief Akhilesh Yadav held a key meeting in Delhi",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "AKHILESH",
+      "YADAVANI",
+      "SAMAJWAD"
+     ],
+     "headlines": [
+      "AKHILESH"
+     ],
+     "article": [
+      "AKHILESH",
+      "YADAVSAB"
+     ]
+    },
+    "fact_check": {
+     "check": "Article identifies Akhilesh Yadav as SP chief. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "AKHILESH-detail",
+    "type": "detail",
+    "answer": "AKHILESH",
+    "article_id": "A27",
+    "story_id": 23,
+    "full_name": "Akhilesh Yadav",
+    "clue": "Who summed up seat talks as \"P for Positive\"?",
+    "quote": "Akhilesh described the discussions as \"P for Positive\" and \"P for Progressive\".",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [],
+     "headlines": [
+      "AKHILESH",
+      "PRIYANKA",
+      "CONGRESS"
+     ],
+     "article": [
+      "AKHILESH",
+      "PRIYANKA"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Akhilesh described discussions as 'P for Positive'. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "PRIYANKA-familiar",
+    "type": "familiar",
+    "answer": "PRIYANKA",
+    "article_id": "A27",
+    "story_id": 23,
+    "full_name": "Priyanka Gandhi Vadra",
+    "clue": "Congress leader in a key huddle with Kharge and the SP chief",
+    "quote": "A key meeting between Congress president Mallikarjun Kharge, Priyanka Gandhi Vadra and SP chief",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "SHARMAJI"
+     ],
+     "headlines": [
+      "PRIYANKA",
+      "RAHULGAN",
+      "SONIAGAN",
+      "PRIYANKG"
+     ],
+     "article": [
+      "PRIYANKA",
+      "RAJENDRA"
+     ]
+    },
+    "fact_check": {
+     "check": "Priyanka Gandhi Vadra attended the key meeting with Kharge and Akhilesh. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "PRIYANKA-detail",
+    "type": "detail",
+    "answer": "PRIYANKA",
+    "article_id": "A27",
+    "story_id": 23,
+    "full_name": "Priyanka Gandhi Vadra",
+    "clue": "Besides Kharge, whose first name features in the 'P for Positive' huddle?",
+    "quote": "A key meeting between Congress president Mallikarjun Kharge, Priyanka Gandhi Vadra and SP chief Akhilesh Yadav",
+    "hard": false,
+    "rewritten": true,
+    "problems": {
+     "no_news": "a solver without any news guessed it first"
+    },
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "PRIYANKA"
+     ],
+     "headlines": [
+      "PRIYANKA"
+     ],
+     "article": [
+      "PRIYANKA",
+      "AKHILESH"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Priyanka Gandhi Vadra attended the meeting with Kharge and Akhilesh, who called it 'P for Positive'; PRIYANKA is in the huddle.",
+     "supported": true
+    },
+    "first_version": {
+     "clue": "As seat talks near the finish, who accompanied Kharge in Delhi discussions?",
+     "quote": "Congress president Mallikarjun Kharge, Priyanka Gandhi Vadra and SP chief Akhilesh Yadav held a key meeting",
+     "hard": false,
+     "problems": {
+      "article": "a solver with the article guessed PRAMODTI first",
+      "no_news": "a solver without any news guessed it first"
+     },
+     "ranks": {
+      "no_news": 1,
+      "headlines": 1,
+      "article": 3
+     },
+     "guesses": {
+      "no_news": [
+       "PRIYANKA"
+      ],
+      "headlines": [
+       "PRIYANKA",
+       "AKHILESH"
+      ],
+      "article": [
+       "PRAMODTI",
+       "RAJIVRAI",
+       "PRIYANKA"
+      ]
+     },
+     "fact_check": {
+      "check": "Article says Priyanka Gandhi Vadra attended the Delhi meeting with Kharge and Akhilesh; answer PRIYANKA matches.",
+      "supported": true
+     }
+    }
+   },
+   {
+    "id": "BEGUSARAI-familiar",
+    "type": "familiar",
+    "answer": "BEGUSARAI",
+    "article_id": "A30",
+    "story_id": 26,
+    "full_name": "",
+    "clue": "Bihar starting point of a yatra Rahul Gandhi is likely to join",
+    "quote": "the yatra is scheduled to begin in Begusarai on January 19",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "PATNAGAYA",
+      "BHAGALPUR",
+      "MUZAFFARP"
+     ],
+     "headlines": [
+      "SITAMARHI"
+     ],
+     "article": [
+      "BEGUSARAI",
+      "PATNAHOLD",
+      "DARBHANGA",
+      "JAMUIMAKE"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says the yatra is scheduled to begin in Begusarai on January 19.",
+     "supported": true
+    }
+   },
+   {
+    "id": "BEGUSARAI-detail",
+    "type": "detail",
+    "answer": "BEGUSARAI",
+    "article_id": "A30",
+    "story_id": 26,
+    "full_name": "",
+    "clue": "A month-and-a-half march to Patna sets off from where?",
+    "quote": "the yatra will commence at Begusarai on January 19 and will conclude in Patna",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "DARBHANGA"
+     ],
+     "headlines": [
+      "BHAGALPUR"
+     ],
+     "article": [
+      "BEGUSARAI"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says the yatra begins in Begusarai and concludes in Patna after a month and a half.",
+     "supported": true
+    }
+   }
+  ]
+ },
+ "puzzle": {
+  "puzzle_id": "rehearsal-2-2026-12-21",
+  "news_date": "2026-12-21",
+  "grid": [
+   "##MUSK###",
+   "K#O#T####",
+   "A#N#O#F##",
+   "SHANKAR#W",
+   "H#C#E#I#I",
+   "V#O#S#D#R",
+   "I#####G#I",
+   "###ZAREEN",
+   "########G"
+  ],
+  "words": [
+   {
+    "id": "1A",
+    "direction": "across",
+    "row": 1,
+    "col": 3,
+    "answer": "MUSK",
+    "clue": "Surname of the X boss who pushed view counts after buying Twitter",
+    "topic": "current_affairs",
+    "source": {
+     "title": "X may remove Likes, Replies and Reposts from main feed as Elon Musk plans interface overhaul - India TV News",
+     "url": "https://www.indiatvnews.com/technology/news/x-may-remove-likes-replies-and-reposts-from-main-feed-as-elon-musk-plans-interface-overhaul-2026-12-21-1062447",
+     "published_date": "2026-12-21"
+    }
+   },
+   {
+    "id": "1D",
+    "direction": "down",
+    "row": 1,
+    "col": 3,
+    "answer": "MONACO",
+    "clue": "Glamorous spot featured alongside Greece in 'Emily in Paris'",
+    "topic": "entertainment",
+    "source": {
+     "title": "New OTT releases this week include Harry Potter and Emily in Paris",
+     "url": "https://news24online.com/entertainment/ott-releases-week-harry-potter-emily-paris/964765/",
+     "published_date": "2026-12-21"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 1,
+    "col": 5,
+    "answer": "STOKES",
+    "clue": "Former England captain who will now lead Kolkata Knight Riders",
+    "topic": "sports",
+    "source": {
+     "title": "'Expectations Are High': Ben Stokes Appointed Kolkata Knight Riders Captain For IPL 2027",
+     "url": "https://www.rediff.com/cricket/report/expectations-are-high-ben-stokes-appointed-kolkata-knight-riders-kkr-captain-for-ipl-2027/20261221.htm",
+     "published_date": "2026-12-21"
+    }
+   },
+   {
+    "id": "3D",
+    "direction": "down",
+    "row": 2,
+    "col": 1,
+    "answer": "KASHVI",
+    "clue": "Sixteen not out from four balls, then two wickets: whose final?",
+    "topic": "sports",
+    "source": {
+     "title": "India retain Women’s U-19 Asia Cup crown",
+     "url": "https://www.thehansindia.com/sports/india-retain-womens-u-19-asia-cup-crown-1153845",
+     "published_date": "2026-12-21"
+    }
+   },
+   {
+    "id": "4D",
+    "direction": "down",
+    "row": 3,
+    "col": 7,
+    "answer": "FRIDGE",
+    "clue": "\"Kaha pe lagayega ye?\" What did the new Bigg Boss champion answer?",
+    "topic": "entertainment",
+    "source": {
+     "title": "Yung DSA, 22, Is Youngest To Win Bigg Boss",
+     "url": "https://www.rediff.com/movies/report/yung-dsa-22-youngest-to-win-bigg-boss/20261221.htm",
+     "published_date": "2026-12-21"
+    }
+   },
+   {
+    "id": "5A",
+    "direction": "across",
+    "row": 4,
+    "col": 1,
+    "answer": "SHANKAR",
+    "clue": "Famous composer-singer who is father to Shivam",
+    "topic": "entertainment",
+    "source": {
+     "title": "Shankar Mahadevan's son Siddharth gets engaged to Aahana Khanna; shares pictures of romantic proposal - India TV News",
+     "url": "https://www.indiatvnews.com/entertainment/news/shankar-mahadevan-s-son-siddharth-gets-engaged-to-aahana-khanna-shares-pictures-of-romantic-proposal-2026-12-21-1062465",
+     "published_date": "2026-12-21"
+    }
+   },
+   {
+    "id": "6D",
+    "direction": "down",
+    "row": 4,
+    "col": 9,
+    "answer": "WIRING",
+    "clue": "Not chips: what cryogenic product is Amaravati set to ship to America?",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Made in Amaravati: India's first quantum chip to be unveiled in Andhra Pradesh",
+     "url": "https://www.cnbctv18.com/technology/made-in-amaravati-india-first-quantum-chip-to-be-unveiled-in-andhra-pradesh-20057921.htm",
+     "published_date": "2026-12-21"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 8,
+    "col": 4,
+    "answer": "ZAREEN",
+    "clue": "Boxer who moved up from the 51kg category to 54kg",
+    "topic": "sports",
+    "source": {
+     "title": "‘I didn’t lose to a boxer, I lost to 6 people’: ’Heartbroken’ Preeti Pawar says loss to Nikhat Zareen was ‘pre-decided’",
+     "url": "https://www.hindustantimes.com/sports/others/i-didn-t-lose-to-a-boxer-i-lost-to-6-people-heartbroken-preeti-pawar-says-loss-to-nikhat-zareen-was-predecided-101797831930532-amp.html",
+     "published_date": "2026-12-21"
+    }
+   }
+  ]
+ },
+ "predictions": {
+  "puzzle_id": "rehearsal-2-2026-12-21",
+  "playbook": {
+   "version": 1,
+   "weights": {
+    "always": -0.9382724197214446,
+    "detail_clue": -0.8169355720402959,
+    "own_topic": 2.036725094609385,
+    "in_headline": 0.7545996104771795,
+    "no_news_rank": 1.2352475466201651,
+    "headlines_rank": 1.4366506121790767,
+    "article_rank": 0.0,
+    "length": -0.5,
+    "letters_shown": 2.9830083357995516,
+    "sports_fan": 0.3611613694996152,
+    "entertainment_fan": 0.010948392617004662,
+    "current_affairs_fan": -0.3103821818380644
+   },
+   "shifts": {
+    "headline_answers": 0,
+    "detail_clues": 0,
+    "well_known_answers": 0,
+    "sports": 0,
+    "entertainment": 0,
+    "current_affairs": 0
+   },
+   "last_change": null,
+   "pointed_to": [
+    [
+     "detail_clues",
+     1
+    ]
+   ],
+   "lessons": [
+    "Scores sports_fan 7, entertainment_fan 6, current_affairs_fan 5."
+   ]
+  },
+  "seed": 20261221,
+  "search": {
+   "grids": 300,
+   "options": 2400,
+   "topics": [
+    {
+     "sports": 2,
+     "entertainment": 3,
+     "current_affairs": 3
+    },
+    {
+     "sports": 3,
+     "entertainment": 2,
+     "current_affairs": 3
+    },
+    {
+     "sports": 3,
+     "entertainment": 3,
+     "current_affairs": 2
+    }
+   ],
+   "seconds": 21.3
+  },
+  "preferences": {},
+  "chance_all_on_target": 0.221,
+  "personas": {
+   "sports_fan": {
+    "chance_on_target": 0.605,
+    "average_solved": 5.85,
+    "score_chances": {
+     "0": 0.0,
+     "1": 0.0,
+     "2": 0.003,
+     "3": 0.029,
+     "4": 0.08,
+     "5": 0.228,
+     "6": 0.377,
+     "7": 0.234,
+     "8": 0.049
+    }
+   },
+   "entertainment_fan": {
+    "chance_on_target": 0.673,
+    "average_solved": 5.85,
+    "score_chances": {
+     "0": 0.0,
+     "1": 0.0,
+     "2": 0.002,
+     "3": 0.01,
+     "4": 0.078,
+     "5": 0.225,
+     "6": 0.448,
+     "7": 0.206,
+     "8": 0.032
+    }
+   },
+   "current_affairs_fan": {
+    "chance_on_target": 0.542,
+    "average_solved": 4.88,
+    "score_chances": {
+     "0": 0.0,
+     "1": 0.003,
+     "2": 0.028,
+     "3": 0.103,
+     "4": 0.235,
+     "5": 0.31,
+     "6": 0.233,
+     "7": 0.077,
+     "8": 0.011
+    }
+   }
+  },
+  "clues": [
+   {
+    "word": "1A",
+    "answer": "MUSK",
+    "type": "familiar",
+    "topic": "current_affairs",
+    "story_id": 19,
+    "in_headline": true,
+    "well_known": true,
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "personas": {
+     "sports_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 0.0,
+       "own_topic": 0.0,
+       "in_headline": 1.0,
+       "no_news_rank": 1.0,
+       "headlines_rank": 1.0,
+       "article_rank": 1.0,
+       "length": -0.6666666666666666,
+       "sports_fan": 1.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.96,
+       0.981,
+       0.991
+      ],
+      "chance_solved_by_the_end": 0.985
+     },
+     "entertainment_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 0.0,
+       "own_topic": 0.0,
+       "in_headline": 1.0,
+       "no_news_rank": 1.0,
+       "headlines_rank": 1.0,
+       "article_rank": 1.0,
+       "length": -0.6666666666666666,
+       "sports_fan": 0.0,
+       "entertainment_fan": 1.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.944,
+       0.973,
+       0.987
+      ],
+      "chance_solved_by_the_end": 0.984
+     },
+     "current_affairs_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 0.0,
+       "own_topic": 1.0,
+       "in_headline": 1.0,
+       "no_news_rank": 1.0,
+       "headlines_rank": 1.0,
+       "article_rank": 1.0,
+       "length": -0.6666666666666666,
+       "sports_fan": 0.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 1.0
+      },
+      "chance_by_letters_shown": [
+       0.99,
+       0.995,
+       0.998
+      ],
+      "chance_solved_by_the_end": 0.995
+     }
+    }
+   },
+   {
+    "word": "1D",
+    "answer": "MONACO",
+    "type": "familiar",
+    "topic": "entertainment",
+    "story_id": 12,
+    "in_headline": false,
+    "well_known": false,
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "personas": {
+     "sports_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 0.0,
+       "own_topic": 0.0,
+       "in_headline": 0.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 0.0,
+       "article_rank": 1.0,
+       "length": 0.0,
+       "sports_fan": 1.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.36,
+       0.48,
+       0.603
+      ],
+      "chance_solved_by_the_end": 0.59
+     },
+     "entertainment_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 0.0,
+       "own_topic": 1.0,
+       "in_headline": 0.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 0.0,
+       "article_rank": 1.0,
+       "length": 0.0,
+       "sports_fan": 0.0,
+       "entertainment_fan": 1.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.752,
+       0.833,
+       0.891
+      ],
+      "chance_solved_by_the_end": 0.89
+     },
+     "current_affairs_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 0.0,
+       "own_topic": 0.0,
+       "in_headline": 0.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 0.0,
+       "article_rank": 1.0,
+       "length": 0.0,
+       "sports_fan": 0.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 1.0
+      },
+      "chance_by_letters_shown": [
+       0.223,
+       0.32,
+       0.437
+      ],
+      "chance_solved_by_the_end": 0.421
+     }
+    }
+   },
+   {
+    "word": "2D",
+    "answer": "STOKES",
+    "type": "familiar",
+    "topic": "sports",
+    "story_id": 2,
+    "in_headline": true,
+    "well_known": false,
+    "ranks": {
+     "no_news": 2,
+     "headlines": 1,
+     "article": 1
+    },
+    "personas": {
+     "sports_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 0.0,
+       "own_topic": 1.0,
+       "in_headline": 1.0,
+       "no_news_rank": 0.5,
+       "headlines_rank": 1.0,
+       "article_rank": 1.0,
+       "length": 0.0,
+       "sports_fan": 1.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.986,
+       0.992,
+       0.995
+      ],
+      "chance_solved_by_the_end": 0.992
+     },
+     "entertainment_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 0.0,
+       "own_topic": 0.0,
+       "in_headline": 1.0,
+       "no_news_rank": 0.5,
+       "headlines_rank": 1.0,
+       "article_rank": 1.0,
+       "length": 0.0,
+       "sports_fan": 0.0,
+       "entertainment_fan": 1.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.868,
+       0.915,
+       0.947
+      ],
+      "chance_solved_by_the_end": 0.946
+     },
+     "current_affairs_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 0.0,
+       "own_topic": 0.0,
+       "in_headline": 1.0,
+       "no_news_rank": 0.5,
+       "headlines_rank": 1.0,
+       "article_rank": 1.0,
+       "length": 0.0,
+       "sports_fan": 0.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 1.0
+      },
+      "chance_by_letters_shown": [
+       0.826,
+       0.887,
+       0.928
+      ],
+      "chance_solved_by_the_end": 0.914
+     }
+    }
+   },
+   {
+    "word": "3D",
+    "answer": "KASHVI",
+    "type": "detail",
+    "topic": "sports",
+    "story_id": 5,
+    "in_headline": false,
+    "well_known": false,
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "personas": {
+     "sports_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 1.0,
+       "own_topic": 1.0,
+       "in_headline": 0.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 0.0,
+       "article_rank": 1.0,
+       "length": 0.0,
+       "sports_fan": 1.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.655,
+       0.758
+      ],
+      "chance_solved_by_the_end": 0.745
+     },
+     "entertainment_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 1.0,
+       "own_topic": 0.0,
+       "in_headline": 0.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 0.0,
+       "article_rank": 1.0,
+       "length": 0.0,
+       "sports_fan": 0.0,
+       "entertainment_fan": 1.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.149,
+       0.223
+      ],
+      "chance_solved_by_the_end": 0.227
+     },
+     "current_affairs_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 1.0,
+       "own_topic": 0.0,
+       "in_headline": 0.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 0.0,
+       "article_rank": 1.0,
+       "length": 0.0,
+       "sports_fan": 0.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 1.0
+      },
+      "chance_by_letters_shown": [
+       0.112,
+       0.172
+      ],
+      "chance_solved_by_the_end": 0.166
+     }
+    }
+   },
+   {
+    "word": "4D",
+    "answer": "FRIDGE",
+    "type": "detail",
+    "topic": "entertainment",
+    "story_id": 10,
+    "in_headline": false,
+    "well_known": false,
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "personas": {
+     "sports_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 1.0,
+       "own_topic": 0.0,
+       "in_headline": 0.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 0.0,
+       "article_rank": 1.0,
+       "length": 0.0,
+       "sports_fan": 1.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.199,
+       0.29,
+       0.401
+      ],
+      "chance_solved_by_the_end": 0.38
+     },
+     "entertainment_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 1.0,
+       "own_topic": 1.0,
+       "in_headline": 0.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 0.0,
+       "article_rank": 1.0,
+       "length": 0.0,
+       "sports_fan": 0.0,
+       "entertainment_fan": 1.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.573,
+       0.688,
+       0.784
+      ],
+      "chance_solved_by_the_end": 0.775
+     },
+     "current_affairs_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 1.0,
+       "own_topic": 0.0,
+       "in_headline": 0.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 0.0,
+       "article_rank": 1.0,
+       "length": 0.0,
+       "sports_fan": 0.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 1.0
+      },
+      "chance_by_letters_shown": [
+       0.112,
+       0.172,
+       0.255
+      ],
+      "chance_solved_by_the_end": 0.22
+     }
+    }
+   },
+   {
+    "word": "5A",
+    "answer": "SHANKAR",
+    "type": "familiar",
+    "topic": "entertainment",
+    "story_id": 13,
+    "in_headline": true,
+    "well_known": false,
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "personas": {
+     "sports_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 0.0,
+       "own_topic": 0.0,
+       "in_headline": 1.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 1.0,
+       "article_rank": 1.0,
+       "length": 0.3333333333333333,
+       "sports_fan": 1.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.81,
+       0.867,
+       0.909,
+       0.939,
+       0.959
+      ],
+      "chance_solved_by_the_end": 0.918
+     },
+     "entertainment_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 0.0,
+       "own_topic": 1.0,
+       "in_headline": 1.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 1.0,
+       "article_rank": 1.0,
+       "length": 0.3333333333333333,
+       "sports_fan": 0.0,
+       "entertainment_fan": 1.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.958,
+       0.972,
+       0.982,
+       0.988,
+       0.992
+      ],
+      "chance_solved_by_the_end": 0.986
+     },
+     "current_affairs_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 0.0,
+       "own_topic": 0.0,
+       "in_headline": 1.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 1.0,
+       "article_rank": 1.0,
+       "length": 0.3333333333333333,
+       "sports_fan": 0.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 1.0
+      },
+      "chance_by_letters_shown": [
+       0.685,
+       0.769,
+       0.836,
+       0.886,
+       0.923
+      ],
+      "chance_solved_by_the_end": 0.801
+     }
+    }
+   },
+   {
+    "word": "6D",
+    "answer": "WIRING",
+    "type": "detail",
+    "topic": "current_affairs",
+    "story_id": 22,
+    "in_headline": false,
+    "well_known": false,
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "personas": {
+     "sports_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 1.0,
+       "own_topic": 0.0,
+       "in_headline": 0.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 0.0,
+       "article_rank": 1.0,
+       "length": 0.0,
+       "sports_fan": 1.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.199,
+       0.29
+      ],
+      "chance_solved_by_the_end": 0.258
+     },
+     "entertainment_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 1.0,
+       "own_topic": 0.0,
+       "in_headline": 0.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 0.0,
+       "article_rank": 1.0,
+       "length": 0.0,
+       "sports_fan": 0.0,
+       "entertainment_fan": 1.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.149,
+       0.223
+      ],
+      "chance_solved_by_the_end": 0.205
+     },
+     "current_affairs_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 1.0,
+       "own_topic": 1.0,
+       "in_headline": 0.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 0.0,
+       "article_rank": 1.0,
+       "length": 0.0,
+       "sports_fan": 0.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 1.0
+      },
+      "chance_by_letters_shown": [
+       0.493,
+       0.615
+      ],
+      "chance_solved_by_the_end": 0.586
+     }
+    }
+   },
+   {
+    "word": "7A",
+    "answer": "ZAREEN",
+    "type": "familiar",
+    "topic": "sports",
+    "story_id": 8,
+    "in_headline": true,
+    "well_known": false,
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "personas": {
+     "sports_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 0.0,
+       "own_topic": 1.0,
+       "in_headline": 1.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 1.0,
+       "article_rank": 1.0,
+       "length": 0.0,
+       "sports_fan": 1.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.975,
+       0.984,
+       0.99
+      ],
+      "chance_solved_by_the_end": 0.981
+     },
+     "entertainment_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 0.0,
+       "own_topic": 0.0,
+       "in_headline": 1.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 1.0,
+       "article_rank": 1.0,
+       "length": 0.0,
+       "sports_fan": 0.0,
+       "entertainment_fan": 1.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.78,
+       0.853,
+       0.905
+      ],
+      "chance_solved_by_the_end": 0.837
+     },
+     "current_affairs_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 0.0,
+       "own_topic": 0.0,
+       "in_headline": 1.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 1.0,
+       "article_rank": 1.0,
+       "length": 0.0,
+       "sports_fan": 0.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 1.0
+      },
+      "chance_by_letters_shown": [
+       0.72,
+       0.808,
+       0.874
+      ],
+      "chance_solved_by_the_end": 0.782
+     }
+    }
+   }
+  ],
+  "compared_with_start": {
+   "expected_solved": {
+    "sports_fan": [
+     5.69,
+     6.4
+    ],
+    "entertainment_fan": [
+     5.5,
+     5.68
+    ],
+    "current_affairs_fan": [
+     5.28,
+     5.23
+    ]
+   },
+   "counts": {
+    "detail clues": [
+     1,
+     3
+    ],
+    "answers in a headline": [
+     4,
+     4
+    ],
+    "well-known answers": [
+     2,
+     1
+    ],
+    "sports answers": [
+     3,
+     3
+    ],
+    "entertainment answers": [
+     3,
+     3
+    ],
+    "current affairs answers": [
+     2,
+     2
+    ]
+   },
+   "clues_changed": 4
+  }
+ },
+ "games": [
+  {
+   "persona": "sports_fan",
+   "stop_reason": "miss limit reached",
+   "words_solved": 3,
+   "status": {
+    "1A": "solved",
+    "1D": "missed",
+    "2D": "solved",
+    "3D": "missed",
+    "4D": "missed",
+    "5A": "solved",
+    "6D": "not attempted",
+    "7A": "missed"
+   },
+   "attempts": [
+    {
+     "word": "2D",
+     "guess": "STOKES",
+     "correct": true,
+     "letters_before": "......",
+     "reason": "Article: Ben Stokes appointed KKR captain; 6 letters across down column 5 fits STOKES.",
+     "answers": [
+      "Stokes",
+      "Ben Stokes"
+     ],
+     "clue_asked_for": "2D"
+    },
+    {
+     "word": "1A",
+     "guess": "MUSK",
+     "correct": true,
+     "letters_before": "..S.",
+     "reason": "Musk pushed view counts after buying Twitter; surname is Musk, 4 letters with S third.",
+     "answers": [
+      "Musk"
+     ],
+     "clue_asked_for": "1A"
+    },
+    {
+     "word": "4D",
+     "guess": "",
+     "correct": false,
+     "letters_before": "......",
+     "reason": "Bigg Boss 20 winner Yung DSA, 22, reported in headlines; answer fits 6 letters as a short word.",
+     "answers": [
+      "DSA"
+     ],
+     "clue_asked_for": "4D"
+    },
+    {
+     "word": "5A",
+     "guess": "SHANKAR",
+     "correct": true,
+     "letters_before": "....K..",
+     "reason": "Famous composer-singer, father of Shivam: Shankar Mahadevan, pattern fits 7 letters with K at position 5.",
+     "answers": [
+      "Shankar Mahadevan",
+      "Mahadevan"
+     ],
+     "clue_asked_for": "5A"
+    },
+    {
+     "word": "7A",
+     "guess": "NIKHAT",
+     "correct": false,
+     "letters_before": "......",
+     "reason": "Article says Zareen moved up from 51kg to 54kg; her name fits six letters.",
+     "answers": [
+      "NIKHAT"
+     ],
+     "clue_asked_for": "7A"
+    },
+    {
+     "word": "1D",
+     "guess": "",
+     "correct": false,
+     "letters_before": "M..A..",
+     "reason": "Pattern M_ _A__ fits Mykonos, a Greek island featured in Emily in Paris.",
+     "answers": [
+      "Mykonos"
+     ],
+     "clue_asked_for": "1D"
+    },
+    {
+     "word": "3D",
+     "guess": "",
+     "correct": false,
+     "letters_before": "..S...",
+     "reason": "Six-letter word with S at position 3; Sixteen not out in ODI/T20 context, Sooryavanshi? Likely cricket term SERIES fits? Best guess from article: the final result word.",
+     "answers": [
+      "SERIES"
+     ],
+     "clue_asked_for": "3D"
+    }
+   ],
+   "solved_by_topic": {
+    "current_affairs": [
+     1,
+     2
+    ],
+    "entertainment": [
+     1,
+     3
+    ],
+    "sports": [
+     1,
+     3
+    ]
+   },
+   "game": "rehearsal, round 2",
+   "cost_usd": 0.003636,
+   "seconds": 12.9
+  },
+  {
+   "persona": "entertainment_fan",
+   "stop_reason": "no clue left to try",
+   "words_solved": 6,
+   "status": {
+    "1A": "solved",
+    "1D": "solved",
+    "2D": "solved",
+    "3D": "missed",
+    "4D": "solved",
+    "5A": "solved",
+    "6D": "missed",
+    "7A": "solved"
+   },
+   "attempts": [
+    {
+     "word": "4D",
+     "guess": "FRIDGE",
+     "correct": true,
+     "letters_before": "......",
+     "reason": "Article says Yung answered \"Fridge pe!\" when asked where he'd place the trophy.",
+     "answers": [
+      "Fridge pe",
+      "Fridge"
+     ],
+     "clue_asked_for": "4D"
+    },
+    {
+     "word": "5A",
+     "guess": "SHANKAR",
+     "correct": true,
+     "letters_before": "......R",
+     "reason": "Articles say Shankar Mahadevan is father to Shivam; 7 letters ending in R fits Mahadevan? Actually Shankar Mahadevan is 9 letters, so SHANKAR (7 letters) fits.",
+     "answers": [
+      "SHANKAR"
+     ],
+     "clue_asked_for": "5A"
+    },
+    {
+     "word": "1A",
+     "guess": "MUSK",
+     "correct": true,
+     "letters_before": "....",
+     "reason": "Twitter buyer Elon Musk pushed view counts; surname is Musk, four letters.",
+     "answers": [
+      "Musk"
+     ],
+     "clue_asked_for": "1A"
+    },
+    {
+     "word": "2D",
+     "guess": "STOKES",
+     "correct": true,
+     "letters_before": "S..K..",
+     "reason": "Article says Ben Stokes appointed KKR captain for IPL 2027; 6 letters, S_ _K_ _ fits STOKES.",
+     "answers": [
+      "STOKES"
+     ],
+     "clue_asked_for": "2D"
+    },
+    {
+     "word": "7A",
+     "guess": "ZAREEN",
+     "correct": true,
+     "letters_before": "...E..",
+     "reason": "Nikhat Zareen moved from 51kg to 54kg in boxing; her name fits 6 letters with E in position 4.",
+     "answers": [
+      "ZAREEN"
+     ],
+     "clue_asked_for": "7A"
+    },
+    {
+     "word": "1D",
+     "guess": "MONACO",
+     "correct": true,
+     "letters_before": "M..A..",
+     "reason": "Emily in Paris season 6 features Greece and Monaco; 6-letter glamorous spot is MONACO.",
+     "answers": [
+      "Monaco"
+     ],
+     "clue_asked_for": "1D"
+    },
+    {
+     "word": "3D",
+     "guess": "",
+     "correct": false,
+     "letters_before": "..S...",
+     "reason": "Pattern 6 letters with S third; Sixteen not out from four balls then two wickets suggests cricket final: SUPERS? Likely 'SUPER' context - Super Over final match? Guess SUPERS.",
+     "answers": [
+      "SUPERS",
+      "SERIES",
+      "SHOOTS"
+     ],
+     "clue_asked_for": "3D"
+    },
+    {
+     "word": "6D",
+     "guess": "",
+     "correct": false,
+     "letters_before": "....N.",
+     "reason": "Grid pattern with N at position 5; no article clearly gives this quantum chip-related word, so I'm guessing a common term.",
+     "answers": [
+      "CHIP",
+      "QUBIT",
+      "CRYOGEN"
+     ],
+     "clue_asked_for": "6D"
+    }
+   ],
+   "solved_by_topic": {
+    "current_affairs": [
+     1,
+     2
+    ],
+    "entertainment": [
+     3,
+     3
+    ],
+    "sports": [
+     2,
+     3
+    ]
+   },
+   "game": "rehearsal, round 2",
+   "cost_usd": 0.003278,
+   "seconds": 15.8
+  },
+  {
+   "persona": "current_affairs_fan",
+   "stop_reason": "no clue left to try",
+   "words_solved": 6,
+   "status": {
+    "1A": "solved",
+    "1D": "solved",
+    "2D": "solved",
+    "3D": "missed",
+    "4D": "missed",
+    "5A": "solved",
+    "6D": "solved",
+    "7A": "solved"
+   },
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": "MUSK",
+     "correct": true,
+     "letters_before": "....",
+     "reason": "Musk pushed view counts after buying Twitter; surname is Musk, 4 letters.",
+     "answers": [
+      "Musk"
+     ],
+     "clue_asked_for": "1A"
+    },
+    {
+     "word": "2D",
+     "guess": "STOKES",
+     "correct": true,
+     "letters_before": "S.....",
+     "reason": "Ben Stokes named KKR captain for IPL 2027 per headline; 6 letters starting S: Stokes.",
+     "answers": [
+      "Stokes",
+      "Ben Stokes"
+     ],
+     "clue_asked_for": "2D"
+    },
+    {
+     "word": "6D",
+     "guess": "WIRING",
+     "correct": true,
+     "letters_before": "......",
+     "reason": "Cryogenic wiring made in Amaravati is exported to the US; 6 letters fits WIRING.",
+     "answers": [
+      "WIRING"
+     ],
+     "clue_asked_for": "6D"
+    },
+    {
+     "word": "7A",
+     "guess": "ZAREEN",
+     "correct": true,
+     "letters_before": ".....N",
+     "reason": "Boxer moving 51kg to 54kg, six letters ending in N; Nikhat Zareen fits the 54kg move context.",
+     "answers": [
+      "Nikhat Zareen",
+      "Zareen",
+      "Nikhat"
+     ],
+     "clue_asked_for": "7A"
+    },
+    {
+     "word": "5A",
+     "guess": "SHANKAR",
+     "correct": true,
+     "letters_before": "....K..",
+     "reason": "Famous composer-singer father to Shivam; 7 letters with K at position 5, likely Shankar Mahadevan from the article about his son.",
+     "answers": [
+      "Shankar Mahadevan"
+     ],
+     "clue_asked_for": "5A"
+    },
+    {
+     "word": "1D",
+     "guess": "MONACO",
+     "correct": true,
+     "letters_before": "M..A..",
+     "reason": "Emily in Paris features Greece-set and Mykonos-type glamorous spots; Mykonos fits 6 letters starting M.",
+     "answers": [
+      "Mykonos",
+      "Mallorca",
+      "Monaco"
+     ],
+     "clue_asked_for": "1D"
+    },
+    {
+     "word": "3D",
+     "guess": "",
+     "correct": false,
+     "letters_before": "..S...",
+     "reason": "Six letters with S third; 'Sixteen not out' and wickets points to cricket finals; SPRINT? Likely SERIES fits position 3 as S? Best guess SERIES.",
+     "answers": [
+      "Series",
+      "Sunday",
+      "Sydney"
+     ],
+     "clue_asked_for": "3D"
+    },
+    {
+     "word": "4D",
+     "guess": "BRIEFE",
+     "correct": false,
+     "letters_before": ".R...E",
+     "reason": "Clue hints at Bigg Boss 20 winner's answer; pattern 1:_ 2:R 6:E suggests a six-letter word like BRAVE or GREEN.",
+     "answers": [
+      "BRIEFE"
+     ],
+     "clue_asked_for": "4D"
+    }
+   ],
+   "solved_by_topic": {
+    "current_affairs": [
+     2,
+     2
+    ],
+    "entertainment": [
+     2,
+     3
+    ],
+    "sports": [
+     2,
+     3
+    ]
+   },
+   "game": "rehearsal, round 2",
+   "cost_usd": 0.003757,
+   "seconds": 9.9
+  }
+ ],
+ "playbook_before": {
+  "version": 1,
+  "weights": {
+   "always": -0.9382724197214446,
+   "detail_clue": -0.8169355720402959,
+   "own_topic": 2.036725094609385,
+   "in_headline": 0.7545996104771795,
+   "no_news_rank": 1.2352475466201651,
+   "headlines_rank": 1.4366506121790767,
+   "article_rank": 0.0,
+   "length": -0.5,
+   "letters_shown": 2.9830083357995516,
+   "sports_fan": 0.3611613694996152,
+   "entertainment_fan": 0.010948392617004662,
+   "current_affairs_fan": -0.3103821818380644
+  },
+  "shifts": {
+   "headline_answers": 0,
+   "detail_clues": 0,
+   "well_known_answers": 0,
+   "sports": 0,
+   "entertainment": 0,
+   "current_affairs": 0
+  },
+  "last_change": null,
+  "pointed_to": [
+   [
+    "detail_clues",
+    1
+   ]
+  ],
+  "lessons": [
+   "Scores sports_fan 7, entertainment_fan 6, current_affairs_fan 5."
+  ]
+ },
+ "learned": {
+  "scores": {
+   "sports_fan": 3,
+   "entertainment_fan": 6,
+   "current_affairs_fan": 6
+  },
+  "solve_rates": {
+   "all": {
+    "solved": 15,
+    "tried": 23
+   },
+   "sports_fan": {
+    "solved": 3,
+    "tried": 7
+   },
+   "entertainment_fan": {
+    "solved": 6,
+    "tried": 8
+   },
+   "current_affairs_fan": {
+    "solved": 6,
+    "tried": 8
+   }
+  },
+  "prediction_error": 0.1322,
+  "surprises": [
+   {
+    "persona": "sports_fan",
+    "answer": "ZAREEN",
+    "chance": 0.97,
+    "solved": false
+   },
+   {
+    "persona": "sports_fan",
+    "answer": "KASHVI",
+    "chance": 0.76,
+    "solved": false
+   },
+   {
+    "persona": "sports_fan",
+    "answer": "MONACO",
+    "chance": 0.6,
+    "solved": false
+   }
+  ],
+  "weight_changes": {
+   "always": [
+    -0.938,
+    -0.982
+   ],
+   "detail_clue": [
+    -0.817,
+    -0.951
+   ],
+   "own_topic": [
+    2.037,
+    1.931
+   ],
+   "in_headline": [
+    0.755,
+    0.77
+   ],
+   "no_news_rank": [
+    1.235,
+    1.31
+   ],
+   "headlines_rank": [
+    1.437,
+    1.461
+   ],
+   "length": [
+    -0.5,
+    -0.522
+   ],
+   "letters_shown": [
+    2.983,
+    2.965
+   ],
+   "sports_fan": [
+    0.361,
+    -0.139
+   ],
+   "entertainment_fan": [
+    0.011,
+    0.179
+   ],
+   "current_affairs_fan": [
+    -0.31,
+    0.036
+   ]
+  },
+  "previous_change": null,
+  "menu": [],
+  "change": null,
+  "note": "Playbook changes are turned off; only the weights learn."
+ },
+ "playbook_after": {
+  "version": 2,
+  "weights": {
+   "always": -0.9819046773360695,
+   "detail_clue": -0.9505783849597157,
+   "own_topic": 1.930846300225083,
+   "in_headline": 0.7699525276137174,
+   "no_news_rank": 1.3101087153499442,
+   "headlines_rank": 1.4609893270928525,
+   "article_rank": 0.0,
+   "length": -0.522122058449024,
+   "letters_shown": 2.965481616600343,
+   "sports_fan": -0.1388386305003848,
+   "entertainment_fan": 0.17879057315046332,
+   "current_affairs_fan": 0.036308985521197934
+  },
+  "shifts": {
+   "headline_answers": 0,
+   "detail_clues": 0,
+   "well_known_answers": 0,
+   "sports": 0,
+   "entertainment": 0,
+   "current_affairs": 0
+  },
+  "last_change": null,
+  "pointed_to": [
+   [
+    "headline_answers",
+    1
+   ],
+   [
+    "detail_clues",
+    -1
+   ],
+   [
+    "well_known_answers",
+    1
+   ]
+  ],
+  "lessons": [
+   "Scores sports_fan 7, entertainment_fan 6, current_affairs_fan 5.",
+   "Scores sports_fan 3, entertainment_fan 6, current_affairs_fan 6."
+  ]
+ },
+ "usage": {
+  "calls": 64,
+  "input_tokens": 683497,
+  "output_tokens": 33638,
+  "seconds": 239.6,
+  "cost_usd": 0.337001
+ }
+}

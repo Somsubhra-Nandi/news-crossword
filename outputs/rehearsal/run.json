@@ -1,0 +1,32 @@
+{
+ "run": "rehearsal",
+ "code": "973dceb52ad9",
+ "starting_playbook": {
+  "version": 0,
+  "weights": {
+   "always": -1.0,
+   "detail_clue": -0.5,
+   "own_topic": 2.0,
+   "in_headline": 0.5,
+   "no_news_rank": 1.0,
+   "headlines_rank": 1.0,
+   "article_rank": 0.0,
+   "length": 0.0,
+   "letters_shown": 3.0,
+   "sports_fan": 0.0,
+   "entertainment_fan": 0.0,
+   "current_affairs_fan": 0.0
+  },
+  "shifts": {
+   "headline_answers": 0,
+   "detail_clues": 0,
+   "well_known_answers": 0,
+   "sports": 0,
+   "entertainment": 0,
+   "current_affairs": 0
+  },
+  "last_change": null,
+  "pointed_to": [],
+  "lessons": []
+ }
+}

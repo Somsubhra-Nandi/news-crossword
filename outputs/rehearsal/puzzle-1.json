@@ -1,0 +1,256 @@
+{
+  "puzzle_id": "rehearsal-1-2026-12-20",
+  "news_date": "2026-12-20",
+  "grid": [
+    "#DOOM####",
+    "####U###J",
+    "#I##L#A#A",
+    "#ROOT#R#W",
+    "#A##A#A#A",
+    "#N##NITIN",
+    "######T##",
+    "######A##",
+    "##KOHLI##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "DOOM",
+      "clue": "Supervillain Doctor played by Robert Downey Jr in the new Avengers film",
+      "topic": "entertainment",
+      "source": {
+        "title": "'Avengers: Doomsday' becomes fastest English film to hit ₹150 crore net in India, crosses ₹300 crore overall",
+        "url": "https://www.cnbctv18.com/entertainment/avengers-doomsday-becomes-fastest-english-film-to-hit-rs-150-crore-net-in-india-crosses-%e2%82%b9300-crore-overall-20057660.htm",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "MULTAN",
+      "clue": "Which franchise has dangled A$23.2 million before Travis Head?",
+      "topic": "sports",
+      "source": {
+        "title": "Australia's Head offered record PSL deal by Multan Sultans, reports say",
+        "url": "https://www.cnbctv18.com/sports/australias-head-offered-record-psl-deal-by-multan-sultans-reports-say-20057652.htm",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "JAWAN",
+      "clue": "Shah Rukh Khan's earlier blockbuster, now being compared with 'King'",
+      "topic": "entertainment",
+      "source": {
+        "title": "Shah Rukh Khan's 'King' Crosses Rs 9 Crore In Advance Booking, Sells 2.5 Lakh Tickets",
+        "url": "https://news.abplive.com/entertainment/celebrities/shah-rukh-khan-s-king-crosses-rs-9-crore-in-advance-booking-sells-2-5-lakh-tickets-ahead-of-release-1880933",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "IRAN",
+      "clue": "Where did some gamers reportedly pay around USD 100 per copy?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "GTA 6 faces ban in Iran over violence and adult content; here's what happened - India TV News",
+        "url": "https://www.indiatvnews.com/technology/news/gta-6-faces-ban-in-iran-over-violence-and-adult-content-here-s-what-happened-2026-12-20-1062380",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "ARATTAI",
+      "clue": "On the list of apps facing SIM rules, it follows Snapchat",
+      "topic": "current_affairs",
+      "source": {
+        "title": "WhatsApp starts testing SIM Binding in India ahead of January 1 deadline: What changes for users - India TV News",
+        "url": "https://www.indiatvnews.com/technology/news/whatsapp-starts-testing-sim-binding-in-india-ahead-of-january-1-deadline-what-changes-for-users-2026-12-18-1062227",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 4,
+      "col": 2,
+      "answer": "ROOT",
+      "clue": "England's Test captain, who has just overtaken Ricky Ponting's century tally",
+      "topic": "sports",
+      "source": {
+        "title": "Joe Root will ‘100 percent’ surpass Sachin Tendulkar's Test record: James Anderson says England captain can do it in ‘next 18 months’",
+        "url": "https://www.hindustantimes.com/cricket/joe-root-will-100-percent-surpass-sachin-tendulkars-test-record-james-anderson-says-england-captain-can-do-it-in-next-18-months-101797743541782-amp.html",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 5,
+      "answer": "NITIN",
+      "clue": "First name of the BJP's national president",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Service to Poor Should Define BJP's Identity Alongside Nationalism: Modi",
+        "url": "https://www.asianage.com/nation/politics/service-to-poor-should-define-bjps-identity-alongside-nationalism-modi-2015707",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "KOHLI",
+      "clue": "Who helped captain Gill add an unbroken 273 in Ahmedabad?",
+      "topic": "sports",
+      "source": {
+        "title": "Character, conviction: Gambhir breaks silence after ODI series win over Sri Lanka",
+        "url": "https://www.cnbctv18.com/sports/character-conviction-gambhir-breaks-silence-after-odi-series-win-over-sri-lanka-20057658.htm",
+        "published_date": "2026-12-20"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "ROOT"
+        },
+        {
+          "word": "1A",
+          "guess": "DOOM"
+        },
+        {
+          "word": "2D",
+          "guess": "MULTAN"
+        },
+        {
+          "word": "8A",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "7A",
+          "guess": "NITIN"
+        },
+        {
+          "word": "3D",
+          "guess": "JAWAN"
+        },
+        {
+          "word": "4D",
+          "guess": "IRAN"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "DOOM"
+        },
+        {
+          "word": "2D",
+          "guess": "MUMBAI"
+        },
+        {
+          "word": "3D",
+          "guess": "JAWAN"
+        },
+        {
+          "word": "4D",
+          "guess": "IRAN"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": "ROOT"
+        },
+        {
+          "word": "2D",
+          "guess": "MULTAN"
+        },
+        {
+          "word": "7A",
+          "guess": "NITIN"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": "RAHUL"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "NITIN"
+        },
+        {
+          "word": "1A",
+          "guess": "DOOM"
+        },
+        {
+          "word": "6A",
+          "guess": "ROOT"
+        },
+        {
+          "word": "2D",
+          "guess": "MULTAN"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": "IRAN"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

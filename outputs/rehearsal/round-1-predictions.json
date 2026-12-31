@@ -1,0 +1,853 @@
+{
+ "label": "rehearsal round 1: saved before play",
+ "puzzle": {
+  "puzzle_id": "rehearsal-1-2026-12-20",
+  "news_date": "2026-12-20",
+  "grid": [
+   "#DOOM####",
+   "####U###J",
+   "#I##L#A#A",
+   "#ROOT#R#W",
+   "#A##A#A#A",
+   "#N##NITIN",
+   "######T##",
+   "######A##",
+   "##KOHLI##"
+  ],
+  "words": [
+   {
+    "id": "1A",
+    "direction": "across",
+    "row": 1,
+    "col": 2,
+    "answer": "DOOM",
+    "clue": "Supervillain Doctor played by Robert Downey Jr in the new Avengers film",
+    "topic": "entertainment",
+    "source": {
+     "title": "'Avengers: Doomsday' becomes fastest English film to hit ₹150 crore net in India, crosses ₹300 crore overall",
+     "url": "https://www.cnbctv18.com/entertainment/avengers-doomsday-becomes-fastest-english-film-to-hit-rs-150-crore-net-in-india-crosses-%e2%82%b9300-crore-overall-20057660.htm",
+     "published_date": "2026-12-20"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 1,
+    "col": 5,
+    "answer": "MULTAN",
+    "clue": "Which franchise has dangled A$23.2 million before Travis Head?",
+    "topic": "sports",
+    "source": {
+     "title": "Australia's Head offered record PSL deal by Multan Sultans, reports say",
+     "url": "https://www.cnbctv18.com/sports/australias-head-offered-record-psl-deal-by-multan-sultans-reports-say-20057652.htm",
+     "published_date": "2026-12-20"
+    }
+   },
+   {
+    "id": "3D",
+    "direction": "down",
+    "row": 2,
+    "col": 9,
+    "answer": "JAWAN",
+    "clue": "Shah Rukh Khan's earlier blockbuster, now being compared with 'King'",
+    "topic": "entertainment",
+    "source": {
+     "title": "Shah Rukh Khan's 'King' Crosses Rs 9 Crore In Advance Booking, Sells 2.5 Lakh Tickets",
+     "url": "https://news.abplive.com/entertainment/celebrities/shah-rukh-khan-s-king-crosses-rs-9-crore-in-advance-booking-sells-2-5-lakh-tickets-ahead-of-release-1880933",
+     "published_date": "2026-12-20"
+    }
+   },
+   {
+    "id": "4D",
+    "direction": "down",
+    "row": 3,
+    "col": 2,
+    "answer": "IRAN",
+    "clue": "Where did some gamers reportedly pay around USD 100 per copy?",
+    "topic": "current_affairs",
+    "source": {
+     "title": "GTA 6 faces ban in Iran over violence and adult content; here's what happened - India TV News",
+     "url": "https://www.indiatvnews.com/technology/news/gta-6-faces-ban-in-iran-over-violence-and-adult-content-here-s-what-happened-2026-12-20-1062380",
+     "published_date": "2026-12-20"
+    }
+   },
+   {
+    "id": "5D",
+    "direction": "down",
+    "row": 3,
+    "col": 7,
+    "answer": "ARATTAI",
+    "clue": "On the list of apps facing SIM rules, it follows Snapchat",
+    "topic": "current_affairs",
+    "source": {
+     "title": "WhatsApp starts testing SIM Binding in India ahead of January 1 deadline: What changes for users - India TV News",
+     "url": "https://www.indiatvnews.com/technology/news/whatsapp-starts-testing-sim-binding-in-india-ahead-of-january-1-deadline-what-changes-for-users-2026-12-18-1062227",
+     "published_date": "2026-12-20"
+    }
+   },
+   {
+    "id": "6A",
+    "direction": "across",
+    "row": 4,
+    "col": 2,
+    "answer": "ROOT",
+    "clue": "England's Test captain, who has just overtaken Ricky Ponting's century tally",
+    "topic": "sports",
+    "source": {
+     "title": "Joe Root will ‘100 percent’ surpass Sachin Tendulkar's Test record: James Anderson says England captain can do it in ‘next 18 months’",
+     "url": "https://www.hindustantimes.com/cricket/joe-root-will-100-percent-surpass-sachin-tendulkars-test-record-james-anderson-says-england-captain-can-do-it-in-next-18-months-101797743541782-amp.html",
+     "published_date": "2026-12-20"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 6,
+    "col": 5,
+    "answer": "NITIN",
+    "clue": "First name of the BJP's national president",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Service to Poor Should Define BJP's Identity Alongside Nationalism: Modi",
+     "url": "https://www.asianage.com/nation/politics/service-to-poor-should-define-bjps-identity-alongside-nationalism-modi-2015707",
+     "published_date": "2026-12-20"
+    }
+   },
+   {
+    "id": "8A",
+    "direction": "across",
+    "row": 9,
+    "col": 3,
+    "answer": "KOHLI",
+    "clue": "Who helped captain Gill add an unbroken 273 in Ahmedabad?",
+    "topic": "sports",
+    "source": {
+     "title": "Character, conviction: Gambhir breaks silence after ODI series win over Sri Lanka",
+     "url": "https://www.cnbctv18.com/sports/character-conviction-gambhir-breaks-silence-after-odi-series-win-over-sri-lanka-20057658.htm",
+     "published_date": "2026-12-20"
+    }
+   }
+  ]
+ },
+ "predictions": {
+  "puzzle_id": "rehearsal-1-2026-12-20",
+  "playbook": {
+   "version": 0,
+   "weights": {
+    "always": -1.0,
+    "detail_clue": -0.5,
+    "own_topic": 2.0,
+    "in_headline": 0.5,
+    "no_news_rank": 1.0,
+    "headlines_rank": 1.0,
+    "article_rank": 0.0,
+    "length": 0.0,
+    "letters_shown": 3.0,
+    "sports_fan": 0.0,
+    "entertainment_fan": 0.0,
+    "current_affairs_fan": 0.0
+   },
+   "shifts": {
+    "headline_answers": 0,
+    "detail_clues": 0,
+    "well_known_answers": 0,
+    "sports": 0,
+    "entertainment": 0,
+    "current_affairs": 0
+   },
+   "last_change": null,
+   "pointed_to": [],
+   "lessons": []
+  },
+  "seed": 20261220,
+  "search": {
+   "grids": 300,
+   "options": 2348,
+   "topics": [
+    {
+     "sports": 3,
+     "entertainment": 2,
+     "current_affairs": 3
+    }
+   ],
+   "seconds": 11.4
+  },
+  "preferences": {},
+  "chance_all_on_target": 0.207,
+  "personas": {
+   "sports_fan": {
+    "chance_on_target": 0.567,
+    "average_solved": 5.61,
+    "score_chances": {
+     "0": 0.001,
+     "1": 0.005,
+     "2": 0.011,
+     "3": 0.035,
+     "4": 0.13,
+     "5": 0.25,
+     "6": 0.317,
+     "7": 0.204,
+     "8": 0.048
+    }
+   },
+   "entertainment_fan": {
+    "chance_on_target": 0.626,
+    "average_solved": 5.47,
+    "score_chances": {
+     "0": 0.001,
+     "1": 0.005,
+     "2": 0.011,
+     "3": 0.048,
+     "4": 0.128,
+     "5": 0.277,
+     "6": 0.349,
+     "7": 0.144,
+     "8": 0.037
+    }
+   },
+   "current_affairs_fan": {
+    "chance_on_target": 0.583,
+    "average_solved": 5.83,
+    "score_chances": {
+     "0": 0.0,
+     "1": 0.0,
+     "2": 0.004,
+     "3": 0.031,
+     "4": 0.089,
+     "5": 0.228,
+     "6": 0.355,
+     "7": 0.235,
+     "8": 0.057
+    }
+   }
+  },
+  "clues": [
+   {
+    "word": "1A",
+    "answer": "DOOM",
+    "type": "familiar",
+    "topic": "entertainment",
+    "story_id": 12,
+    "in_headline": false,
+    "well_known": true,
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "personas": {
+     "sports_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 0.0,
+       "own_topic": 0.0,
+       "in_headline": 0.0,
+       "no_news_rank": 1.0,
+       "headlines_rank": 1.0,
+       "article_rank": 1.0,
+       "length": -0.6666666666666666,
+       "sports_fan": 1.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.731,
+       0.852
+      ],
+      "chance_solved_by_the_end": 0.846
+     },
+     "entertainment_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 0.0,
+       "own_topic": 1.0,
+       "in_headline": 0.0,
+       "no_news_rank": 1.0,
+       "headlines_rank": 1.0,
+       "article_rank": 1.0,
+       "length": -0.6666666666666666,
+       "sports_fan": 0.0,
+       "entertainment_fan": 1.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.953,
+       0.977
+      ],
+      "chance_solved_by_the_end": 0.973
+     },
+     "current_affairs_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 0.0,
+       "own_topic": 0.0,
+       "in_headline": 0.0,
+       "no_news_rank": 1.0,
+       "headlines_rank": 1.0,
+       "article_rank": 1.0,
+       "length": -0.6666666666666666,
+       "sports_fan": 0.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 1.0
+      },
+      "chance_by_letters_shown": [
+       0.731,
+       0.852
+      ],
+      "chance_solved_by_the_end": 0.805
+     }
+    }
+   },
+   {
+    "word": "2D",
+    "answer": "MULTAN",
+    "type": "detail",
+    "topic": "sports",
+    "story_id": 7,
+    "in_headline": true,
+    "well_known": false,
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "personas": {
+     "sports_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 1.0,
+       "own_topic": 1.0,
+       "in_headline": 1.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 1.0,
+       "article_rank": 1.0,
+       "length": 0.0,
+       "sports_fan": 1.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.881,
+       0.924,
+       0.953,
+       0.971
+      ],
+      "chance_solved_by_the_end": 0.958
+     },
+     "entertainment_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 1.0,
+       "own_topic": 0.0,
+       "in_headline": 1.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 1.0,
+       "article_rank": 1.0,
+       "length": 0.0,
+       "sports_fan": 0.0,
+       "entertainment_fan": 1.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.5,
+       0.622,
+       0.731,
+       0.818
+      ],
+      "chance_solved_by_the_end": 0.782
+     },
+     "current_affairs_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 1.0,
+       "own_topic": 0.0,
+       "in_headline": 1.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 1.0,
+       "article_rank": 1.0,
+       "length": 0.0,
+       "sports_fan": 0.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 1.0
+      },
+      "chance_by_letters_shown": [
+       0.5,
+       0.622,
+       0.731,
+       0.818
+      ],
+      "chance_solved_by_the_end": 0.784
+     }
+    }
+   },
+   {
+    "word": "3D",
+    "answer": "JAWAN",
+    "type": "familiar",
+    "topic": "entertainment",
+    "story_id": 9,
+    "in_headline": false,
+    "well_known": false,
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "personas": {
+     "sports_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 0.0,
+       "own_topic": 0.0,
+       "in_headline": 0.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 0.0,
+       "article_rank": 1.0,
+       "length": -0.3333333333333333,
+       "sports_fan": 1.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.269,
+       0.401
+      ],
+      "chance_solved_by_the_end": 0.369
+     },
+     "entertainment_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 0.0,
+       "own_topic": 1.0,
+       "in_headline": 0.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 0.0,
+       "article_rank": 1.0,
+       "length": -0.3333333333333333,
+       "sports_fan": 0.0,
+       "entertainment_fan": 1.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.731,
+       0.832
+      ],
+      "chance_solved_by_the_end": 0.826
+     },
+     "current_affairs_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 0.0,
+       "own_topic": 0.0,
+       "in_headline": 0.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 0.0,
+       "article_rank": 1.0,
+       "length": -0.3333333333333333,
+       "sports_fan": 0.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 1.0
+      },
+      "chance_by_letters_shown": [
+       0.269,
+       0.401
+      ],
+      "chance_solved_by_the_end": 0.397
+     }
+    }
+   },
+   {
+    "word": "4D",
+    "answer": "IRAN",
+    "type": "detail",
+    "topic": "current_affairs",
+    "story_id": 22,
+    "in_headline": true,
+    "well_known": true,
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "personas": {
+     "sports_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 1.0,
+       "own_topic": 0.0,
+       "in_headline": 1.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 1.0,
+       "article_rank": 1.0,
+       "length": -0.6666666666666666,
+       "sports_fan": 1.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.5,
+       0.679
+      ],
+      "chance_solved_by_the_end": 0.688
+     },
+     "entertainment_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 1.0,
+       "own_topic": 0.0,
+       "in_headline": 1.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 1.0,
+       "article_rank": 1.0,
+       "length": -0.6666666666666666,
+       "sports_fan": 0.0,
+       "entertainment_fan": 1.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.5,
+       0.679
+      ],
+      "chance_solved_by_the_end": 0.646
+     },
+     "current_affairs_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 1.0,
+       "own_topic": 1.0,
+       "in_headline": 1.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 1.0,
+       "article_rank": 1.0,
+       "length": -0.6666666666666666,
+       "sports_fan": 0.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 1.0
+      },
+      "chance_by_letters_shown": [
+       0.881,
+       0.94
+      ],
+      "chance_solved_by_the_end": 0.937
+     }
+    }
+   },
+   {
+    "word": "5D",
+    "answer": "ARATTAI",
+    "type": "detail",
+    "topic": "current_affairs",
+    "story_id": 19,
+    "in_headline": false,
+    "well_known": false,
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "personas": {
+     "sports_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 1.0,
+       "own_topic": 0.0,
+       "in_headline": 0.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 0.0,
+       "article_rank": 1.0,
+       "length": 0.3333333333333333,
+       "sports_fan": 1.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.182,
+       0.255,
+       0.345
+      ],
+      "chance_solved_by_the_end": 0.271
+     },
+     "entertainment_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 1.0,
+       "own_topic": 0.0,
+       "in_headline": 0.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 0.0,
+       "article_rank": 1.0,
+       "length": 0.3333333333333333,
+       "sports_fan": 0.0,
+       "entertainment_fan": 1.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.182,
+       0.255,
+       0.345
+      ],
+      "chance_solved_by_the_end": 0.265
+     },
+     "current_affairs_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 1.0,
+       "own_topic": 1.0,
+       "in_headline": 0.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 0.0,
+       "article_rank": 1.0,
+       "length": 0.3333333333333333,
+       "sports_fan": 0.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 1.0
+      },
+      "chance_by_letters_shown": [
+       0.622,
+       0.717,
+       0.795
+      ],
+      "chance_solved_by_the_end": 0.724
+     }
+    }
+   },
+   {
+    "word": "6A",
+    "answer": "ROOT",
+    "type": "familiar",
+    "topic": "sports",
+    "story_id": 5,
+    "in_headline": true,
+    "well_known": true,
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "personas": {
+     "sports_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 0.0,
+       "own_topic": 1.0,
+       "in_headline": 1.0,
+       "no_news_rank": 1.0,
+       "headlines_rank": 1.0,
+       "article_rank": 1.0,
+       "length": -0.6666666666666666,
+       "sports_fan": 1.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.971,
+       0.986,
+       0.993
+      ],
+      "chance_solved_by_the_end": 0.991
+     },
+     "entertainment_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 0.0,
+       "own_topic": 0.0,
+       "in_headline": 1.0,
+       "no_news_rank": 1.0,
+       "headlines_rank": 1.0,
+       "article_rank": 1.0,
+       "length": -0.6666666666666666,
+       "sports_fan": 0.0,
+       "entertainment_fan": 1.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.818,
+       0.905,
+       0.953
+      ],
+      "chance_solved_by_the_end": 0.905
+     },
+     "current_affairs_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 0.0,
+       "own_topic": 0.0,
+       "in_headline": 1.0,
+       "no_news_rank": 1.0,
+       "headlines_rank": 1.0,
+       "article_rank": 1.0,
+       "length": -0.6666666666666666,
+       "sports_fan": 0.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 1.0
+      },
+      "chance_by_letters_shown": [
+       0.818,
+       0.905,
+       0.953
+      ],
+      "chance_solved_by_the_end": 0.934
+     }
+    }
+   },
+   {
+    "word": "7A",
+    "answer": "NITIN",
+    "type": "familiar",
+    "topic": "current_affairs",
+    "story_id": 14,
+    "in_headline": false,
+    "well_known": true,
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "personas": {
+     "sports_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 0.0,
+       "own_topic": 0.0,
+       "in_headline": 0.0,
+       "no_news_rank": 1.0,
+       "headlines_rank": 1.0,
+       "article_rank": 1.0,
+       "length": -0.3333333333333333,
+       "sports_fan": 1.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.731,
+       0.832,
+       0.9,
+       0.943
+      ],
+      "chance_solved_by_the_end": 0.849
+     },
+     "entertainment_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 0.0,
+       "own_topic": 0.0,
+       "in_headline": 0.0,
+       "no_news_rank": 1.0,
+       "headlines_rank": 1.0,
+       "article_rank": 1.0,
+       "length": -0.3333333333333333,
+       "sports_fan": 0.0,
+       "entertainment_fan": 1.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.731,
+       0.832,
+       0.9,
+       0.943
+      ],
+      "chance_solved_by_the_end": 0.877
+     },
+     "current_affairs_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 0.0,
+       "own_topic": 1.0,
+       "in_headline": 0.0,
+       "no_news_rank": 1.0,
+       "headlines_rank": 1.0,
+       "article_rank": 1.0,
+       "length": -0.3333333333333333,
+       "sports_fan": 0.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 1.0
+      },
+      "chance_by_letters_shown": [
+       0.953,
+       0.973,
+       0.985,
+       0.992
+      ],
+      "chance_solved_by_the_end": 0.978
+     }
+    }
+   },
+   {
+    "word": "8A",
+    "answer": "KOHLI",
+    "type": "detail",
+    "topic": "sports",
+    "story_id": 6,
+    "in_headline": false,
+    "well_known": true,
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "personas": {
+     "sports_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 1.0,
+       "own_topic": 1.0,
+       "in_headline": 0.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 0.0,
+       "article_rank": 1.0,
+       "length": -0.3333333333333333,
+       "sports_fan": 1.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.622,
+       0.75
+      ],
+      "chance_solved_by_the_end": 0.64
+     },
+     "entertainment_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 1.0,
+       "own_topic": 0.0,
+       "in_headline": 0.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 0.0,
+       "article_rank": 1.0,
+       "length": -0.3333333333333333,
+       "sports_fan": 0.0,
+       "entertainment_fan": 1.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.182,
+       0.289
+      ],
+      "chance_solved_by_the_end": 0.193
+     },
+     "current_affairs_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 1.0,
+       "own_topic": 0.0,
+       "in_headline": 0.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 0.0,
+       "article_rank": 1.0,
+       "length": -0.3333333333333333,
+       "sports_fan": 0.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 1.0
+      },
+      "chance_by_letters_shown": [
+       0.182,
+       0.289
+      ],
+      "chance_solved_by_the_end": 0.273
+     }
+    }
+   }
+  ]
+ }
+}
