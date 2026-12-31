@@ -28,7 +28,10 @@ WORLDS = {
     "starting weights are already right": {},
 }
 SMALL_SEARCH = {"GRIDS_TO_BUILD": 12, "CLUE_CHOICES": 6, "QUICK_GAMES": 15, "SHORTLIST": 10,
-                "CAREFUL_GAMES": 80, "REPORT_GAMES": 100}
+                "CAREFUL_GAMES": 80, "REPORT_GAMES": 100, "COMPARE_WITH_START": False}
+# Playbook changes are off in official training. This test turns them on to compare them with
+# learning the weights only.
+
 TEST_DAYS, TEST_GAMES = 2, 60
 
 
@@ -110,7 +113,7 @@ def fake_clue_set(news_date, rng):
 def one_run(job):
     """Train on five fake days, then test the start and the trained creator on fresh days."""
     differences, seed = job
-    for name, value in SMALL_SEARCH.items():
+    for name, value in {**SMALL_SEARCH, "PLAYBOOK_CHANGES": True}.items():
         setattr(config, name, value)
     world = FakeWorld(differences, seed)
     dates = [date(2000, 1, 1) + timedelta(days=n) for n in range(5)]
@@ -138,7 +141,7 @@ def one_run(job):
         "hits_trained": statistics.mean(hits["trained"]),
         "hits_weights_only": statistics.mean(hits["weights_only"]),
         "changes": sum(r["learned"]["change"] is not None for r in rounds),
-        "worked": sum((r["learned"]["previous_change"] or {}).get("result") == "worked" for r in rounds),
+        "as_expected": sum((r["learned"]["previous_change"] or {}).get("result") == "went as expected" for r in rounds),
         "judged": sum(r["learned"]["previous_change"] is not None for r in rounds),
         "learned": {name: trained["weights"][name] - predict.START_WEIGHTS[name] for name in differences
                     if name != "noise"},
@@ -152,11 +155,13 @@ def main():
     print(f"FAKE PLAYERS: {seeds} separate five-round runs for each hidden behaviour.\n")
     print("| Hidden behaviour | Error fell in | Error: start | trained | perfect "
           "| On 5-6: start | trained | trained, no playbook changes | Changes per run "
-          "| Judged \"worked\" | Learned (true) |")
+          "| Judged \"went as expected\" | Learned (true) |")
     print("|---" * 11 + "|")
+    gains = []
     with ProcessPoolExecutor() as pool:
         for name, differences in WORLDS.items():
             runs = list(pool.map(one_run, [(differences, seed) for seed in range(seeds)]))
+            gains += [r["hits_trained"] - r["hits_weights_only"] for r in runs]
             fell = sum(r["error_trained"] < r["error_start"] for r in runs)
             mean = {k: statistics.mean(r[k] for r in runs) for k in runs[0] if k != "learned"}
             learned = ", ".join(
@@ -165,7 +170,10 @@ def main():
             print(f"| {name} | {fell} of {seeds} | {mean['error_start']:.4f} | {mean['error_trained']:.4f} "
                   f"| {mean['error_perfect']:.4f} | {mean['hits_start']:.0%} | {mean['hits_trained']:.0%} "
                   f"| {mean['hits_weights_only']:.0%} | {mean['changes']:.1f} "
-                  f"| {mean['worked'] / max(mean['judged'], 0.01):.0%} | {learned} |", flush=True)
+                  f"| {mean['as_expected'] / max(mean['judged'], 0.01):.0%} | {learned} |", flush=True)
+    spread = statistics.stdev(gains) / len(gains) ** 0.5
+    print(f"\nOverall, playbook changes moved the share on 5-6 by {100 * statistics.mean(gains):+.1f} points "
+          f"compared with weights only (standard error {100 * spread:.1f}).")
 
 
 if __name__ == "__main__":
