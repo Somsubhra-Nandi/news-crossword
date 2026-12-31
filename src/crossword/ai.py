@@ -25,10 +25,11 @@ class BudgetError(AiError):
 class Claude:
     """One run for one news day. It keeps count of what the run has spent."""
 
-    def __init__(self, news_date, data_dir=DATA, client=None, limit=None):
+    def __init__(self, news_date, data_dir=DATA, client=None, limit=None, tag=""):
         self.news_date = str(news_date)
         self.data_dir = data_dir
-        self.spent = 0.0  # dollars, this run only
+        self.tag = tag  # names a training round, so its cost survives a crash
+        self.spent = usage_of(tag, data_dir)["cost_usd"] if tag else 0.0  # dollars
         self.limit = limit or config.RUN_LIMIT
         self._client = client  # tests pass a fake one
 
@@ -107,6 +108,7 @@ class Claude:
             "time_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"),
             "news_date": self.news_date,
             "step": label,
+            "tag": self.tag,
             "model": model,
             "input_tokens": usage.input_tokens,
             "cache_write_tokens": usage.cache_creation_input_tokens or 0,
@@ -128,6 +130,21 @@ def cost_of(model, usage):
             + (usage.cache_creation_input_tokens or 0) * price["cache_write"]
             + (usage.cache_read_input_tokens or 0) * price["cache_read"]
             + usage.output_tokens * price["output"]) / 1_000_000
+
+
+def usage_of(tag, data_dir=DATA):
+    """Calls, tokens, seconds and dollars logged under one tag."""
+    log = data_dir / "ai_log.jsonl"
+    lines = log.read_text(encoding="utf-8").splitlines() if log.exists() else []
+    calls = [e for e in map(json.loads, lines) if e.get("tag") == tag]
+    return {
+        "calls": len(calls),
+        "input_tokens": sum(e["input_tokens"] + e["cache_write_tokens"] + e["cache_read_tokens"]
+                            for e in calls),
+        "output_tokens": sum(e["output_tokens"] for e in calls),
+        "seconds": round(sum(e["seconds"] for e in calls), 1),
+        "cost_usd": round(sum(e["cost_usd"] for e in calls), 6),
+    }
 
 
 def project_total(data_dir=DATA):
