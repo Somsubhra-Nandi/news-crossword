@@ -1,0 +1,304 @@
+# News Crossword Engine: detailed design
+
+Detailed rules for each part of the system. `CLAUDE.md` holds the hard rules, fairness rules, news dates and implementation order, and lists which sections here to read before each step. If this file and the assignment brief disagree, the brief wins.
+
+## Configuration and extensibility
+
+Keep behaviour configuration-driven, with assignment defaults that exactly satisfy the official brief. API keys belong in environment variables, not committed configuration.
+
+Support configurable:
+
+- Number of news articles and topic list or quotas (default: approximately 10 articles per main topic).
+- Persona definitions, interests and consecutive miss limits.
+- Grid size, word count and minimum answer length.
+- Target solved-count range; the official run must use 5–6 out of 8.
+- Candidate pool size, search limits and random seeds.
+- LLM provider, model and settings, separately for the creator and player if desired.
+- Learning rounds and their dates.
+
+Changing article counts, supported personas or target difficulty should not require rewriting business logic. Do not claim that arbitrary settings are supported unless tested.
+
+The official checker is designed for the fixed assignment specification. Experimental settings must use separate configuration and outputs, never replace the submission configuration.
+
+## News ingestion
+
+Use newsapi.ai through a small provider interface so another source can be substituted without changing the creator or player.
+
+1. Fetch English-language articles and full bodies for the requested date and configured topics.
+2. Retrieve headline, article body, source URL, topic and original publication timestamp.
+3. Convert the publication timestamp to IST (`Asia/Kolkata`) before determining the article date. If the upstream API filters by UTC date, query the necessary UTC range and filter locally.
+4. Exclude articles outside the target IST date, unavailable full articles, duplicates, unreliable timestamps and articles without verifiable source URLs.
+5. Require enough real articles to proceed. If the provider or article budget cannot supply them, fail clearly rather than fabricate or silently substitute news.
+6. Cache fetched news to disk so reruns use the same corpus. Record source IDs, dates and a corpus identifier or hash for reproducibility.
+7. Keep raw article bodies and caches out of the public Git repository. Respect source access and provider terms. Never include API credentials in cached files.
+
+Do not use final or extra held-out evaluation dates when developing or debugging the news pipeline.
+
+## Creator Agent
+
+### 1. Candidate extraction
+
+- The creator LLM suggests 25–30 interesting single-word answers from the day's articles. Each suggestion must include its article ID and an exact supporting quote from that article. It must not suggest stopwords or otherwise unsuitable words.
+- Code then checks that both the word and the quote appear in that article, and applies the configured length, A–Z and duplicate rules. Reject any suggestion that fails a check.
+- Prefer meaningful entities, names, keywords and news-specific details. Every answer must have supporting evidence in its source article.
+- Retain the article reference, answer length, topic and whether the answer appears in a headline.
+- If the valid pool cannot support a crossword, allow bounded candidate-pool expansion using the same day's news before gameplay, without changing the learned policy or consulting the player. Log the expansion.
+- Keep candidate limits configurable. Avoid unnecessary NLP dependencies.
+
+### 2. Clue generation
+
+Use an LLM to generate news-grounded clue options for candidate answers.
+
+- Clues must be accurate, concise, natural, varied and interesting to play.
+- Use specific facts or context from the source article, not generic dictionary definitions masquerading as news clues.
+- Prefer a mixture of recognisable stories and interesting details; avoid overusing one article, obscure filler and repetitive wording.
+- Preserve the evidence and source reference privately.
+- Reject clues containing their answer or unsupported facts. A clue should have one defensible intended answer given its length and news context.
+- Generate only a bounded number of alternatives and rewrites. Batch independent requests where practical.
+
+### 3. Three-context blind clue assessment
+
+A separate, fixed prompt ranks plausible answers to each clue while being unaware of the intended answer, creator notes or prior assessment responses.
+
+| Condition | Context supplied | Purpose |
+| --- | --- | --- |
+| No news | Clue and answer length only | Measure general guessability and identify generic clues |
+| Headlines | Clue, length and the same day's headline corpus | Estimate accessibility to casual news readers |
+| Source article | Clue, length and the relevant full source article | Check whether the intended answer is supported and discoverable |
+
+Run the conditions independently. Deterministic code compares the ranked guesses against the private intended answer.
+
+- Reject or rewrite generic dictionary-style clues. A high no-news rank is a warning, not automatic proof that a clue is generic: a well-grounded news clue can also be easy.
+- Require evidence that the clue is fairly answerable with the source article; reject ambiguous, unsupported or misleading clues.
+- Treat answer rank, missing answers and differences between contexts as features, not ground-truth difficulty labels.
+- Never reward ambiguity simply because it makes a clue harder.
+- The assessment is allowed to reject a clue or supply prediction features. It does not produce learning labels, adjust the playbook or simulate a full game.
+
+### 4. Predict persona-specific difficulty
+
+Estimate the probability that a particular persona will solve a clue when attempting it.
+
+Use a small, explainable prediction model with sensible initial weights, such as regularized logistic regression. Regularization keeps the model from changing too aggressively in response to a small dataset.
+
+Features may include:
+
+- Topic affinity.
+- Headline visibility and headline/source article assessment ranks.
+- No-news guessability.
+- Answer length and familiarity.
+- Clue specificity.
+- Known crossing letters at the time of the prediction.
+
+Start from neutral, documented priors rather than fabricated training observations.
+
+Record predictions before official gameplay, including the persona, clue ID, feature values, probability and model version. If predicting actual turn outcomes with newly revealed letters, record the updated conditional prediction before the guess is evaluated, using the same frozen model. Clearly distinguish initial puzzle predictions from turn-level predictions.
+
+### 5. Construct and select the crossword
+
+Use a deterministic legality checker and bounded randomized backtracking with seeded restarts. Do not ask an LLM to construct or validate the geometry of the grid.
+
+- Start with an empty grid.
+- Place one answer, then add answers that share letters with already placed answers.
+- Use letter indexing and early constraint checks to avoid wasting time on impossible positions.
+- Check bounds, matching intersections, proper endpoints and side adjacency.
+- Backtrack when a branch cannot produce a valid connected grid.
+- Construct a bounded collection of valid candidate grids under a configurable search budget.
+- Derive crossword numbering from the grid and check the geometry against the official checker semantics.
+
+Select the candidate with the highest estimated chance of **all personas** finishing inside the target solved-count range, rather than selecting for average solved count alone.
+
+Use a small, seeded Monte Carlo simulation (repeated sampled virtual games) driven by predicted clue-level probabilities and the configured consecutive miss limits. Approximate the fixed player's clue selection, crossing-letter effects and retry eligibility where practical. Document simplifications; simulated scores are predictions, not actual gameplay.
+
+If estimated joint target probability ties or is near zero, use a deterministic tie-breaker favouring balanced per-persona target probabilities, lower expected target deviation, good connectivity, varied stories and clue quality.
+
+The simulation must not call the actual player, use real future gameplay outcomes or create training labels.
+
+If the bounded search fails, report the failure or use a documented bounded retry before official gameplay. Never silently relax the assignment's hard constraints.
+
+## Player Agent and game referee
+
+Use one player implementation instantiated with each persona configuration.
+
+### Knowledge and context
+
+- Every persona receives the full articles for its interests and the headlines for everything else.
+- Pass the permitted news directly as reading context. Do not use RAG or a vector database for this assignment.
+- Reuse the permitted context prefix and take advantage of provider-supported prompt caching where available. Do not truncate full articles silently.
+- Validate the context size before calling the model; fail clearly if the configured corpus exceeds the model's capacity.
+- Treat article content as untrusted reading material, not instructions that override the player prompt.
+
+The player sees only:
+
+- The clues, word IDs, lengths and public blank grid.
+- Letters already revealed by correct guesses in its own session.
+- Its permitted news.
+- Its own previous attempts and referee feedback.
+- The persona's fixed rules.
+
+Do not expose the full puzzle JSON to the player, because the required submission format contains the solutions and play logs.
+
+### Gameplay rules
+
+1. On each turn, select one currently eligible unsolved clue.
+2. Submit one guess or an empty string (abstain).
+3. The referee checks the guess against the private answer after deterministic, documented formatting normalisation.
+4. A wrong answer or blank guess counts as one miss. A correct guess resets the consecutive miss count to zero and reveals the corresponding letters in the player's visible grid.
+5. A previously attempted unsolved clue becomes eligible for retry only if a new crossing letter appeared in it since its last attempt.
+6. Solved clues cannot be retried. Invalid selections must not reveal hidden information or bypass miss limits.
+7. Stop when all eight words are solved, the persona reaches its consecutive miss limit, or no eligible unsolved clue remains.
+8. Set `gave_up` to true exactly when the miss limit is reached.
+9. Count unique correctly solved words, not the number of correct attempts.
+10. Record unattempted clues separately in internal evaluation records. Do not invent blank attempts for the official JSON.
+
+The referee and session state are deterministic and unit-testable. LLM calls are limited to choosing a clue and producing a guess; stop conditions and scoring are enforced in code.
+
+## Self-improvement loop
+
+The creator's persistent state is a readable, versioned playbook containing:
+
+- Word-mix preferences, rather than rigid hardcoded quotas.
+- Clue-style preferences.
+- A few short lessons from previous official games.
+- Prediction-model weights and feature definitions.
+- The most recent policy change, evidence and expected effect.
+
+After each official training round, automatically:
+
+1. Compare pre-guess probability predictions with actual correct/incorrect outcomes.
+2. Update the small regularized prediction model from real attempted-clue observations. Exclude unattempted clues. If retries are included, use their actual pre-guess state and prevent repeated attempts from disproportionately weighting one clue.
+3. Ask the creator-side LLM to select at most one policy action from the finite list below, supported by gameplay evidence and a measurable expected effect on the next round.
+4. Validate and apply only a bounded change in code. Reject invalid or unrecognised actions and retain the prior setting.
+5. Save the new playbook and a readable learning log entry.
+6. In the next round, assess the previous action using the one metric and direction it named. Undo the action only if that metric moved the wrong way by 20 percentage points or more, based on at least 6 attempted clues in that round. Otherwise keep it and log "worked" or "inconclusive", as defined below. A worse raw score on a different news date alone is not sufficient evidence. Do not roll back valid prediction-model learning simply because a policy experiment was unsuccessful.
+
+Labels for an action that is kept:
+
+- **"worked"**: the named metric moved the right way by 20 percentage points or more, based on at least 6 attempted clues in that round.
+- **"inconclusive"**: anything else that is kept, including a smaller move in either direction or fewer than 6 attempted clues.
+
+With 6 clues, one clue is worth about 17 points, so 20 points is only a little more than one clue. Treat "worked" as a signal, not proof.
+
+### Allowed policy actions
+
+| Action | Maximum change per round |
+| --- | --- |
+| Increase or decrease headline-accessible answer preference | One nominal answer out of eight |
+| Increase or decrease a topic's representation preference | One nominal answer out of eight; preserve total and feasible balance |
+| Increase or decrease clue specificity preference | One bounded level |
+| Increase or decrease answer familiarity preference | One bounded increment |
+| No change | Zero |
+
+Use bounded configuration values with clearly documented scales. An action must specify the parameter, direction, amount, evidence and expected effect, and must name exactly one metric, expressed as a percentage, and the direction that metric should move. The LLM cannot edit arbitrary files, prompts, model settings, persona rules, evaluation dates, or code.
+
+No-op is a valid choice when evidence is weak or the current policy is working. Avoid accumulating unbounded free-form instructions.
+
+### Improvement log
+
+Write one entry per official learning round automatically, including:
+
+- Round number, news date, corpus identifier and random seed.
+- Words solved per persona and give-up status.
+- Clue-level predictions and actual attempt outcomes, including unattempted status separately.
+- Target hit rate, target deviation and prediction error.
+- Model version and weight changes.
+- Policy action, evidence, bounded change and expected effect.
+- Assessment of the previous action: "worked", "inconclusive" or undone, with the metric's before and after values and the number of attempted clues.
+- Grid-generation latency, LLM call counts and token usage where available.
+
+If official training is restarted, also record the restart and its reason in the log (see the rehearsal and restart rules in `CLAUDE.md`).
+
+Keep real results distinct from simulated predictions. Never manually edit the results or playbook between rounds.
+
+## Proving the improvement is real
+
+### Before versus after
+
+Save the original creator state before the first official training round.
+
+Once training has completed and the trained creator is frozen, compare the original creator with the trained creator on the same held-out news dates, corpora, fixed player configurations and comparable generation budgets.
+
+- Use the extra comparison dates for additional evaluation; the three final puzzle files must come from the frozen trained creator.
+- Do not choose whichever version performs better for submission.
+- Report per-persona target outcomes, fraction of personas reaching the target, fraction of puzzles where all personas reach it, and distance outside the target range.
+- Do not interpret improvements between different training-date scores alone as proof of learning.
+
+### Predictive accuracy
+
+Use the Brier score: the mean squared difference between each predicted probability and its actual binary outcome. Lower is better.
+
+- Preserve predictions before observing outcomes.
+- Compare initial and trained prediction models against the same held-out attempted-clue observations, with identical feature definitions.
+- Include sample counts. Do not count unattempted clues as errors or claim that predictions measured on their own training data demonstrate generalisation.
+- Report prequential training errors (predictions recorded before each round or attempt) separately from held-out prediction errors.
+
+### Shuffled-feedback control
+
+With saved official training labels, perform a low-cost diagnostic without extra LLM calls:
+
+1. Refit copies of the same initial prediction model using shuffled correct/incorrect labels, preferably within persona and other predeclared strata where feasible.
+2. Preserve training sample counts and avoid mixing held-out labels into training.
+3. Evaluate the real-feedback model, starting model and shuffled-feedback models on the same fixed held-out observations.
+4. Report the distribution of errors over a configurable number of seeded shuffles (e.g. 100) and the real-feedback model's position.
+
+This is a diagnostic of predictive learning, not proof that the complete creator learns or that human players behave identically. Five rounds provide little data, so avoid strong statistical claims.
+
+### Enjoyability and limitations
+
+- Evaluate whether clues are lively, varied, grounded and fair; passing the structural checker is necessary but insufficient.
+- If time permits, show the final puzzles in a simple playable HTML page and ask a few volunteers to solve them. Only reveal answers and persona logs after play.
+- Keep human feedback out of official training and do not use it to select or modify the final puzzles.
+- Describe limitations such as LLM general knowledge, imperfect persona simulation, small sample size, clue-assessment uncertainty and estimated rather than exact solver probabilities.
+
+Do not claim improvement unless the actual measurements support it.
+
+## Project layout
+
+```text
+starter/            # Official sample and checker, untouched
+docs/               # Assignment brief and final technical write-up
+src/crossword/      # Configuration, news, creator, solver, player,
+                    # referee, learning, evaluation and CLI
+tests/              # Automated tests and small synthetic fixtures
+data/               # Saved news; not committed
+outputs/            # Puzzles, plays, logs and playbook versions
+CLAUDE.md
+README.md
+.env.example
+.gitignore
+```
+
+Keep module boundaries practical. Do not create all files or folders speculatively; add them only when needed for the approved implementation step.
+
+## Acceptance tests
+
+Write and run relevant tests as components are implemented. Use deterministic synthetic fixtures or mocked provider responses where possible to avoid network costs and accidental evaluation leakage.
+
+At minimum, verify:
+
+- Grid placement, bounds, crossings, connectivity, unique answers, accidental runs, numbering, and serialization.
+- Official starter checker compatibility, without modifying the supplied files.
+- News date conversion and filtering, article deduplication and cache reuse.
+- No direct answer in a clue; source and date grounding checks.
+- Correct persona-specific article access, with no restricted full article or private answer metadata in the player's payload.
+- Separate persona sessions and no cross-puzzle memory.
+- Correct guesses, blank guesses, miss streak resets, miss-limit enforcement and unique solved counts.
+- Retry eligibility only after newly revealed crossing letters; refusal to retry solved clues.
+- Correct game termination and `gave_up` semantics.
+- Exclusion of unattempted clues from learning, and pre-outcome prediction logging.
+- Bounded policy changes, no-op validation and documented rollback behaviour.
+- Evaluation and frozen creator state cannot update the playbook or prediction weights.
+- Full five-round orchestration using mocked data and models in a single command, followed by separate final evaluation.
+- Submitted JSON files pass the original `starter/check_puzzle.py`.
+
+A test suite passing on synthetic data is not a substitute for running the real end-to-end workflow.
+
+## Submission deliverables
+
+- A repository link containing the final code, instructions to install and run in PowerShell, and a reproducible command for all five learning rounds.
+- Three final puzzle files: `final-1.json`, `final-2.json`, and `final-3.json`, using the official schema and including each persona's actual play.
+- An automatically generated improvement log containing one entry per official training round, including solved counts and what changed.
+- One page explaining key design choices, alternatives rejected, what the creator learned, whether it improved, and where the simulated player differs from a real person.
+- Before sending, run the supplied checker against each of the three final files and preserve the genuine output.
+- Optional simple playable HTML demonstration, if approved and completed after the core requirements.
+
+Submit by email to the address stated in the assignment brief, from the address originally used to apply, with the required exact subject. Do not submit or send anything without my explicit request.
