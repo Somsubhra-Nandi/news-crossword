@@ -1,7 +1,7 @@
 import pytest
 
 from crossword.demo_data import TEST_CLUES
-from crossword.grid import GridError, _fits, _place, build_grids, number_words
+from crossword.grid import GridError, GridTimeout, _fits, _place, build_grids, number_words
 
 WORDS = list(TEST_CLUES)
 
@@ -32,9 +32,9 @@ def test_every_grid_has_eight_unique_candidate_words():
 
 def test_same_seed_gives_same_grids():
     # A long time limit, so a slow computer cannot cut one of the lists short.
-    first = build_grids(WORDS, seed=3, time_limit=60)
+    first = build_grids(WORDS, seed=3)
     assert len(first) == 20
-    assert first == build_grids(WORDS, seed=3, time_limit=60)
+    assert first == build_grids(WORDS, seed=3)
 
 
 @pytest.mark.parametrize("move, allowed", [
@@ -53,10 +53,15 @@ def test_placement_rules(move, allowed):
 def test_impossible_words_fail_clearly_within_the_time_limit():
     no_shared_letters = ["AAA", "BBB", "CCC", "DDD", "EEE", "FFF", "GGG", "HHH"]
     with pytest.raises(GridError):
-        build_grids(no_shared_letters, seed=1, time_limit=0.2)
+        build_grids(no_shared_letters, seed=1, max_attempts=20)
 
 
 @pytest.mark.parametrize("bad", ["AB", "TENLETTERS", "lower", "TWO WORDS", WORDS[0]])
 def test_unsuitable_or_duplicate_words_are_refused(bad):
     with pytest.raises(ValueError):
         build_grids(WORDS + [bad], seed=1)
+
+
+def test_running_out_of_time_is_an_error_not_a_shorter_list():
+    with pytest.raises(GridTimeout):
+        build_grids(WORDS, seed=1, max_grids=10_000, max_attempts=10_000, time_limit=0.05)

@@ -22,6 +22,10 @@ class GridError(Exception):
     """No valid grid could be built."""
 
 
+class GridTimeout(GridError):
+    """The safety stop was reached. Using what was found so far would depend on the computer."""
+
+
 @dataclass(frozen=True)
 class PlacedWord:
     id: str  # such as "3A": crossword number plus A (across) or D (down)
@@ -37,27 +41,32 @@ class Grid:
     words: tuple[PlacedWord, ...]
 
 
-def build_grids(candidates, seed, max_grids=20, time_limit=5.0,
+def build_grids(candidates, seed, max_grids=20, max_attempts=2000, time_limit=600.0,
                 size=GRID_SIZE, word_count=WORD_COUNT, allowed=None):
     """Return up to max_grids different valid grids.
 
-    The same seed gives the same grids in the same order. The time limit (in
-    seconds) can only cut that list short. Raises GridError if none are found.
+    It stops after max_grids grids or max_attempts random starts, never because of
+    time, so a seed gives the same grids on any computer. The time limit (in seconds)
+    is only a safety stop: it raises GridTimeout. Raises GridError if none are found.
     allowed(used words, next word) can refuse a word, for rules such as one per story.
     """
     _check_candidates(candidates, size, word_count)
     rng = random.Random(seed)
     deadline = time.monotonic() + time_limit
     found = {}  # rows -> Grid, so the same grid is never kept twice
-    while len(found) < max_grids and time.monotonic() < deadline:
-        cells = _build_one(candidates, rng, deadline, size, word_count, allowed)
+    for _ in range(max_attempts):
+        if len(found) == max_grids:
+            break
+        if time.monotonic() > deadline:
+            raise GridTimeout(f"grid building passed its {time_limit:.0f}-second safety stop")
+        cells = _build_one(candidates, rng, size, word_count, allowed)
         if cells is not None:
             rows = tuple(
                 "".join(cells.get((r, c), EMPTY) for c in range(size)) for r in range(size)
             )
             found[rows] = Grid(rows, tuple(number_words(rows)))
     if not found:
-        raise GridError(f"no valid grid found within {time_limit} seconds")
+        raise GridError(f"no valid grid found in {max_attempts} attempts")
     return list(found.values())
 
 
@@ -104,7 +113,7 @@ def _check_candidates(candidates, size, word_count):
         raise ValueError(f"need at least {word_count} candidate words")
 
 
-def _build_one(candidates, rng, deadline, size, word_count, allowed=None):
+def _build_one(candidates, rng, size, word_count, allowed=None):
     """Try one random start. Returns {(row, col): letter}, or None if it failed."""
     first = rng.choice(candidates)
     direction = rng.choice(list(STEP))
@@ -119,7 +128,7 @@ def _build_one(candidates, rng, deadline, size, word_count, allowed=None):
             return cells
         words = [w for w in candidates if allowed is None or allowed(used_words, w)]
         for move in _possible_moves(words, cells, used_directions, used_words, rng, size):
-            if tries_left == 0 or time.monotonic() > deadline:
+            if tries_left == 0:
                 return None
             tries_left -= 1
             # _place returns copies, so "undoing" a move is just not using them.

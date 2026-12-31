@@ -34,7 +34,7 @@ def build_test_puzzle(clue_set, seed=1):
     for _ in range(300):  # not every eight words can be fitted together
         chosen = choose_words(kept, topics, rng)
         try:
-            grid = build_grids(sorted(chosen), rng.random(), max_grids=1, time_limit=0.3)[0]
+            grid = build_grids(sorted(chosen), rng.randrange(2**32), max_grids=1, max_attempts=50)[0]
         except GridError:
             continue
         return puzzle_from(grid, chosen.values(), clue_set, f"TEST-DATA-{clue_set['news_date']}")
