@@ -63,6 +63,7 @@ Use an LLM to generate news-grounded clue options for candidate answers.
 - Write 2 clues per answer, each under 14 words, of different types and using different facts. For political claims, say who made them and stay neutral.
   - "familiar": a casual reader who knows the person or thing can get it.
   - "detail": depends on a specific fact from that day's article. It fails if the no-news check ranks the answer first.
+- Some detail clues are marked "hard": only someone who read the article should solve them. At least two per topic where the stories allow, fewer if no story suits. The answer is a familiar word, place or thing in no headline and not the obvious guess. The fact is what makes it hard, and it should be surprising or fun. Added on 31 December 2026, because on 20 December even a creator with perfect knowledge rarely got all three personas on 5-6: too few clues were ones that non-readers miss. The mark is only for reporting; the creator's choices do not use it.
 - Do not prefer either type. The creator learns that from real games.
 - The playbook never affects how clues are written, only which answers and clue types are chosen for the grid. So each date's clue set is made once, saved, and reused for training restarts and for the before/after test.
 - A clue asks for exactly what the answer is (a city, not a franchise named after it) and never about the order of a list. For people, use surnames unless the public knows the person by the first name.
