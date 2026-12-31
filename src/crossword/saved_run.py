@@ -3,13 +3,14 @@
 outputs/ is public. A file holding article text, prompts, keys or local paths is refused.
 """
 import json
+import os
 import re
 from pathlib import Path
 
-from crossword import candidates, clues, player
+from crossword import candidates, clues, learn, player
 
 PROMPTS = [candidates.SYSTEM, candidates.PICK, candidates.MORE, clues.STYLE, clues.WRITE,
-           clues.REWRITE, clues.CHECK_SYSTEM, clues.FACT_SYSTEM, player.SYSTEM]
+           clues.REWRITE, clues.CHECK_SYSTEM, clues.FACT_SYSTEM, player.SYSTEM, learn.SYSTEM]
 KEYS = re.compile(r"sk-ant-|api[_-]key|bearer ", re.IGNORECASE)
 # C:\ or C:/ (but not https://), or a home folder on Mac and Linux (but not inside a web address)
 PATHS = re.compile(r"\b[A-Za-z]:(\\|/(?!/))|(?<![\w.])/(Users|home)/")
@@ -24,7 +25,10 @@ def save_run(path, record, articles):
     if problem:
         raise PrivateDataError(f"not saved: the file contains {problem}")
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(record, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    # Write a temporary file and then rename it, so a crash never leaves half a file.
+    unfinished = path.with_suffix(".tmp")
+    unfinished.write_text(json.dumps(record, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    os.replace(unfinished, path)
 
 
 def private_problem(text, articles=()):
