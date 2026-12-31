@@ -39,7 +39,7 @@ def learn(playbook, predictions, games, past_tries, choose):
         menu = [item for item in pointers if (item["setting"], item["step"]) in last_time]
         note = "No change was supported by two rounds in a row."
         if not config.PLAYBOOK_CHANGES:
-            menu, note = [], "Playbook changes are turned off; only the weights learn."
+            menu, note = [], "Playbook settings stay the same, because playbook changes are turned off."
     if menu:
         number, why = choose(menu, {"scores": scores, "lessons": playbook["lessons"]})
         note = why
@@ -132,18 +132,17 @@ def updated_weights(now, tries):
     may move more than MAX_WEIGHT_STEP in one round.
     """
     start = predict.START_WEIGHTS
-    names = [name for name in start if name != "article_rank"]  # always 1, so nothing to learn
     pull = config.LEARNING_PULL
     size = sum(t["weight"] * sum(x * x for x in t["inputs"].values()) for t in tries)
     step = 1 / (pull + size / 4)  # small enough that the error always falls
     weights = dict(now)
     for _ in range(400):
-        slope = {name: pull * (weights[name] - start[name]) for name in names}
+        slope = {name: pull * (weights[name] - start[name]) for name in start}
         for t in tries:
             gap = t["weight"] * (predict.squash(weights, t["inputs"]) - t["correct"])
-            for name in names:
+            for name in start:
                 slope[name] += gap * t["inputs"][name]
-        for name in names:
+        for name in start:
             weights[name] -= step * slope[name]
     limit = config.MAX_WEIGHT_STEP
     return {name: now[name] + max(-limit, min(limit, weights[name] - now[name])) for name in start}

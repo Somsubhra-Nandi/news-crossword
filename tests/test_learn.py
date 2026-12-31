@@ -77,7 +77,6 @@ def test_weights_move_the_right_way_in_small_steps():
     assert new["current_affairs_fan"] > 0
     assert new["in_headline"] > W["in_headline"] and new["detail_clue"] < W["detail_clue"]
     assert all(abs(new[name] - W[name]) <= config.MAX_WEIGHT_STEP + 1e-9 for name in W)
-    assert new["article_rank"] == W["article_rank"]
 
 
 def test_learning_lowers_the_error_on_what_it_saw():

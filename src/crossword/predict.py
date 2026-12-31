@@ -17,8 +17,6 @@ START_WEIGHTS = {
     "in_headline": 0.5,
     "no_news_rank": 1.0,
     "headlines_rank": 1.0,
-    "article_rank": 0.0,
-    "length": 0.0,
     "letters_shown": 3.0,
     "sports_fan": 0.0,
     "entertainment_fan": 0.0,
@@ -31,8 +29,6 @@ REASONS = {
     "in_headline": "Every fan sees every headline, so the word itself is in view.",
     "no_news_rank": "If a solver with no news guesses it, general knowledge is enough for anyone.",
     "headlines_rank": "If a solver with only headlines guesses it, every fan has what is needed.",
-    "article_rank": "Zero: every clue we keep has rank 1 here, so it cannot separate clues.",
-    "length": "Zero: long words are harder to recall but have fewer alternatives. No clear direction.",
     "letters_shown": "Letters rule out wrong words. Half the letters turn a 50% clue into about 80%.",
     **dict.fromkeys(config.INTERESTS, "Zero: no persona is assumed stronger. Real games can change this."),
 }
@@ -47,8 +43,6 @@ def features(clue, answer, persona):
         "in_headline": float(answer["in_headline"]),
         "no_news_rank": closeness(clue["ranks"]["no_news"]),
         "headlines_rank": closeness(clue["ranks"]["headlines"]),
-        "article_rank": closeness(clue["ranks"]["article"]),
-        "length": (len(answer["answer"]) - 6) / 3,  # 3 letters is -1, 6 is 0, 9 is +1
         **{name: float(name == persona) for name in config.INTERESTS},  # 1 for this persona only
     }
 
