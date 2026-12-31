@@ -67,6 +67,7 @@ Use an LLM to generate news-grounded clue options for candidate answers.
 - Do not prefer either type. The creator learns that from real games.
 - The playbook never affects how clues are written, only which answers and clue types are chosen for the grid. So each date's clue set is made once, saved, and reused for training restarts and for the before/after test.
 - A clue asks for exactly what the answer is (a city, not a franchise named after it) and never about the order of a list. For people, use surnames unless the public knows the person by the first name.
+- If another part of the name has as many letters as the answer (NIKHAT and ZAREEN), the clue must say "surname" or "first name". Code checks this. Without it, a solver who knows the person can still be marked wrong.
 - Never give another part of the answer's name, and never write a fill-in-the-blank clue.
 - Fact check: `claude-haiku-5-5` compares each clue with its article. Every part must be supported, and something only offered, planned, reported or alleged must not be described as done or proven.
 - Allow at most one rewrite per clue across all the checks together, then drop it.
@@ -102,7 +103,7 @@ Features may include:
 - Topic affinity.
 - Headline visibility and headline/source article assessment ranks.
 - No-news guessability.
-- Answer length and familiarity.
+- Familiarity.
 - Clue type (familiar or detail).
 - Known crossing letters at the time of the prediction.
 
@@ -120,10 +121,10 @@ Starting weights (`src/crossword/predict.py`). They are round common-sense numbe
 | Answer in a headline | +0.5 | Every fan sees every headline, so the word itself is in view. |
 | No-news check rank | +1.0 | If a solver with no news guesses it, general knowledge is enough for anyone. |
 | Headlines check rank | +1.0 | If a solver with only headlines guesses it, every fan has what is needed. |
-| Article check rank | +0.0 | Zero: every clue we keep has rank 1 here, so it cannot separate clues. |
-| Answer length | +0.0 | Zero: long words are harder to recall but have fewer alternatives. No clear direction. |
 | Share of letters shown | +3.0 | Letters rule out wrong words. Half the letters turn a 50% clue into about 80%. |
 | Each persona, separately | +0.0 | No persona is assumed stronger. Real games can change this. |
+
+Removed before official training: article check rank, which is always 1 for a kept clue, and answer length, whose weight swung to -0.5 because of a single word (ARATTAI) in the rehearsal. Fewer inputs suit very little data: about 24 tries per round. Saved rehearsal files still contain both. The fake-player check gave the same result without them: prediction error fell in 117 of 120 five-round runs where there was something to learn. It rose slightly in all 30 runs where the starting weights were already right.
 
 For every clue and persona, the chance is saved before play for each possible number of crossing letters, so every turn's prediction exists before the guess.
 
