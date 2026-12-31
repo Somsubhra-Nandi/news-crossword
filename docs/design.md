@@ -109,7 +109,7 @@ Start from neutral, documented priors rather than fabricated training observatio
 
 Record predictions before official gameplay, including the persona, clue ID, feature values, probability and model version. If predicting actual turn outcomes with newly revealed letters, record the updated conditional prediction before the guess is evaluated, using the same frozen model. Clearly distinguish initial puzzle predictions from turn-level predictions.
 
-Starting weights (`src/crossword/predict.py`). They are round common-sense numbers, set before any official game and not fitted to the trial games. A total of 0 means a 50% chance, +1 is 73%, +2 is 88% and -1 is 27%. A first-guess rank counts as 1, a second as 0.5, and so on; not guessed is 0.
+Starting weights (`src/crossword/predict.py`). They are round common-sense numbers, set before any official game and not fitted to the trial games. However, they were chosen after seeing the results of the player trials on 20 December, so they are not completely blind. A total of 0 means a 50% chance, +1 is 73%, +2 is 88% and -1 is 27%. A first-guess rank counts as 1, a second as 0.5, and so on; not guessed is 0.
 
 | Input | Weight | Reason |
 | --- | --- | --- |
@@ -122,6 +122,7 @@ Starting weights (`src/crossword/predict.py`). They are round common-sense numbe
 | Article check rank | +0.0 | Zero: every clue we keep has rank 1 here, so it cannot separate clues. |
 | Answer length | +0.0 | Zero: long words are harder to recall but have fewer alternatives. No clear direction. |
 | Share of letters shown | +3.0 | Letters rule out wrong words. Half the letters turn a 50% clue into about 80%. |
+| Each persona, separately | +0.0 | No persona is assumed stronger. Real games can change this. |
 
 For every clue and persona, the chance is saved before play for each possible number of crossing letters, so every turn's prediction exists before the guess.
 
