@@ -224,14 +224,14 @@ After each official training round, automatically:
 3. Ask the creator-side LLM to select at most one policy action from the finite list below, supported by gameplay evidence and a measurable expected effect on the next round.
 4. Validate and apply only a bounded change in code. Reject invalid or unrecognised actions and retain the prior setting.
 5. Save the new playbook and a readable learning log entry.
-6. In the next round, assess the previous action using the one metric and direction it named. Undo the action only if that metric moved the wrong way by 20 percentage points or more, based on at least 6 attempted clues in that round. Otherwise keep it and log "worked" or "inconclusive", as defined below. A worse raw score on a different news date alone is not sufficient evidence. Do not roll back valid prediction-model learning simply because a policy experiment was unsuccessful.
+6. In the next round, assess the previous action using the one metric and direction it named. Undo the action only if that metric moved the wrong way by 20 percentage points or more, based on at least 6 attempted clues in that round. Otherwise keep it and log "went as expected" or "inconclusive", as defined below. A worse raw score on a different news date alone is not sufficient evidence. Do not roll back valid prediction-model learning simply because a policy experiment was unsuccessful.
 
 Labels for an action that is kept:
 
-- **"worked"**: the named metric moved the right way by 20 percentage points or more, based on at least 6 attempted clues in that round.
+- **"went as expected"**: the named metric moved the right way by 20 percentage points or more, based on at least 6 attempted clues in that round.
 - **"inconclusive"**: anything else that is kept, including a smaller move in either direction or fewer than 6 attempted clues.
 
-With 6 clues, one clue is worth about 17 points, so 20 points is only a little more than one clue. Treat "worked" as a signal, not proof.
+With 6 clues, one clue is worth about 17 points, so 20 points is only a little more than one clue. "Went as expected" is not proof: it can happen by chance, because an unusual round is often followed by a normal one. The log says so.
 
 ### Allowed policy actions
 
@@ -255,10 +255,24 @@ Code: `src/crossword/learn.py` and `src/crossword/train.py`.
 - **Retries.** A clue tried n times gives n rows of weight 1/n, so together they count as one try. Clues never tried have no row.
 - **Playbook settings.** Each is a shift, from -2 to +2, in the number of headline answers, detail clues, well-known answers, or answers from one topic. A shift of +1 asks for one more than the creator would have chosen for that day without it. If the day's stories do not allow it, the closest option is used, the log says so, and the change is judged "inconclusive".
 - **Well-known answer:** one that the no-news check guessed first from one of its clues. This is the "familiarity" setting.
-- **Choosing a change.** Code makes a menu of allowed changes, each with its evidence. `claude-haiku-5-5` picks one of them or none, so it cannot invent a change or a number. A change is offered only if a persona's latest score and its average so far both miss the target on the same side, and results with and without the setting differ by at least 20 points with at least 4 tried clues on each side.
+- **Choosing a change.** Code makes a menu of allowed changes, each with its evidence. `claude-haiku-5-5` picks one of them or none, so it cannot invent a change or a number. A round points to a change if a persona's score misses the target and results with and without the setting differ by at least 20 points, with at least 4 tried clues on each side. The change is made only if the round before pointed to the same one.
+- **Off in official training.** Playbook changes were tested and rejected; see below. Only the weights learn.
+- **What learning changed.** Before play, the log compares the puzzle with the one the untrained creator would have chosen that day, in plain words. This affects nothing.
+- **Same seed, same puzzle.** The search stops after a fixed number of grids or attempts, never because of time. A 10-minute safety stop raises an error.
 - **Undoing.** If the previous change is undone, that is the round's only change.
 - **Resuming.** `round-N.json` is written last and marks a round as finished. A finished round is only read. A round that was cut short continues from its saved predictions and AI replies.
 - **Integrity.** Official training refuses to continue if the code, prompts or settings changed after it began. A restart keeps the old run and its reason.
+
+### Tested and rejected: playbook changes
+
+Fake players, comparing the trained creator with the same weights but no playbook changes. The figure is the share of games on 5-6 solved words, averaged over five hidden behaviours.
+
+| Rule for making a change | Runs per behaviour | Effect of playbook changes |
+| --- | --- | --- |
+| One round, average also off target | 100 | about -2 points |
+| Two rounds in a row point the same way | 30 | -1.3 points (standard error 0.4) |
+
+They helped only when one persona was weaker (+1 point), and hurt most when detail clues were much harder (-3 points). Once the weights know what is hard, choosing a puzzle from them already does the job, and a fixed preference only limits that choice. The code and its tests stay, behind `PLAYBOOK_CHANGES` in `config.py`.
 
 ### Improvement log
 
@@ -270,7 +284,7 @@ Write one entry per official learning round automatically, including:
 - Target hit rate, target deviation and prediction error.
 - Model version and weight changes.
 - Policy action, evidence, bounded change and expected effect.
-- Assessment of the previous action: "worked", "inconclusive" or undone, with the metric's before and after values and the number of attempted clues.
+- Assessment of the previous action: "went as expected", "inconclusive" or undone, with the metric's before and after values and the number of attempted clues.
 - Grid-generation latency, LLM call counts and token usage where available.
 
 If official training is restarted, also record the restart and its reason in the log (see the rehearsal and restart rules in `CLAUDE.md`).
