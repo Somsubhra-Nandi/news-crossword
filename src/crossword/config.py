@@ -93,6 +93,7 @@ LOCKED_DATES = {
 CREATOR_MODEL = "claude-sonnet-5-6"  # only for picking answers and writing clues
 CHECKER_MODEL = "claude-haiku-5-5"  # the clue check and the fact check
 PLAYER_MODEL = "claude-haiku-5-5"  # fixed for every official game
+POLICY_MODEL = "claude-haiku-5-5"  # picks one playbook change from a menu made by code
 # Haiku's thinking is off. Sonnet 5.6 does not allow that, so it thinks at low effort.
 THINKING = {CREATOR_MODEL: "adaptive", CHECKER_MODEL: "disabled"}
 
@@ -113,6 +114,7 @@ WRITE_MAX_TOKENS = 12_000
 REWRITE_MAX_TOKENS = 7_000
 CHECK_MAX_TOKENS = 2_000
 PLAY_MAX_TOKENS = 400  # one move
+POLICY_MAX_TOKENS = 300
 
 # ----- Answers and clues -----
 
@@ -127,9 +129,22 @@ CLUES_PER_CHECK = 10  # clues sent together in one check
 # ----- Choosing the grid: the search budget, the same for every version of the creator -----
 
 GRIDS_TO_BUILD = 300
-GRID_SECONDS = 60  # only a safety stop; normally the number of grids ends the search
+GRID_SECONDS = 600  # only a safety stop: if it ends the search, a seed is not repeatable
 CLUE_CHOICES = 8  # ways to pick clue types that are tried for each grid
 QUICK_GAMES = 40  # pretend games per persona for every option
 SHORTLIST = 40  # the best options, which then get...
 CAREFUL_GAMES = 500  # ...this many pretend games per persona
 REPORT_GAMES = 5000  # fresh pretend games behind the saved predictions
+
+# ----- Learning -----
+
+REHEARSAL_DATES = ["2026-12-20", "2026-12-21"]
+TRAINING_DATES = ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"]
+LEARNING_PULL = 2.0  # how strongly weights are held near their start; chosen on fake players
+MAX_WEIGHT_STEP = 0.5  # the most one weight may move in one round
+MAX_SHIFT = 2  # the furthest a playbook setting may go, in answers out of eight
+CHANGE_POINTS = 20  # percentage points that count as a real difference
+MIN_TRIED = 6  # tried clues needed to judge the previous change
+MIN_GROUP = 4  # tried clues needed on each side to support a new change
+CLUE_SET_COST = 0.36  # dollars, from the real run on 20 December; only for estimates
+GAME_COST = 0.004  # dollars, from the real trial games; only for estimates
