@@ -109,6 +109,22 @@ Start from neutral, documented priors rather than fabricated training observatio
 
 Record predictions before official gameplay, including the persona, clue ID, feature values, probability and model version. If predicting actual turn outcomes with newly revealed letters, record the updated conditional prediction before the guess is evaluated, using the same frozen model. Clearly distinguish initial puzzle predictions from turn-level predictions.
 
+Starting weights (`src/crossword/predict.py`). They are round common-sense numbers, set before any official game and not fitted to the trial games. A total of 0 means a 50% chance, +1 is 73%, +2 is 88% and -1 is 27%. A first-guess rank counts as 1, a second as 0.5, and so on; not guessed is 0.
+
+| Input | Weight | Reason |
+| --- | --- | --- |
+| Starting point | -1.0 | With nothing in its favour, a clue is more likely missed than solved (27%). |
+| Detail clue | -0.5 | It asks for one fact from the day, so it is a little harder than a familiar one. |
+| Fan's own topic | +2.0 | The biggest help: this fan read the whole article. Not certain, as it read about ten. |
+| Answer in a headline | +0.5 | Every fan sees every headline, so the word itself is in view. |
+| No-news check rank | +1.0 | If a solver with no news guesses it, general knowledge is enough for anyone. |
+| Headlines check rank | +1.0 | If a solver with only headlines guesses it, every fan has what is needed. |
+| Article check rank | +0.0 | Zero: every clue we keep has rank 1 here, so it cannot separate clues. |
+| Answer length | +0.0 | Zero: long words are harder to recall but have fewer alternatives. No clear direction. |
+| Share of letters shown | +3.0 | Letters rule out wrong words. Half the letters turn a 50% clue into about 80%. |
+
+For every clue and persona, the chance is saved before play for each possible number of crossing letters, so every turn's prediction exists before the guess.
+
 ### 5. Construct and select the crossword
 
 Use a deterministic legality checker and bounded randomized backtracking with seeded restarts. Do not ask an LLM to construct or validate the geometry of the grid.
@@ -126,6 +142,14 @@ Select the candidate with the highest estimated chance of **all personas** finis
 Use a small, seeded Monte Carlo simulation (repeated sampled virtual games) driven by predicted clue-level probabilities and the configured consecutive miss limits. Approximate the fixed player's clue selection, crossing-letter effects and retry eligibility where practical. Document simplifications; simulated scores are predictions, not actual gameplay.
 
 If estimated joint target probability ties or is near zero, use a deterministic tie-breaker favouring balanced per-persona target probabilities, lower expected target deviation, good connectivity, varied stories and clue quality.
+
+How it works now (`src/crossword/choose_grid.py`): build 300 grids with one answer per story and the most even topic split the stories allow; try up to 8 random clue choices for each; play 40 pretend games per persona on every option, then 500 on the best 40. The winner's reported chances come from 5,000 fresh games, because its own winning score is partly luck.
+
+Simplifications in the pretend games:
+
+- The player always tries the clue with the highest predicted chance next.
+- How well it knows an answer is drawn once per game, so a retry succeeds only if the new letters make the difference.
+- The three personas' luck is separate, so the joint chance is the three chances multiplied. In real games a hard clue can catch all three.
 
 The simulation must not call the actual player, use real future gameplay outcomes or create training labels.
 
