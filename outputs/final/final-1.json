@@ -1,0 +1,252 @@
+{
+  "puzzle_id": "final-1-2026-12-28",
+  "news_date": "2026-12-28",
+  "grid": [
+    "######GST",
+    "DEEPIKA##",
+    "#N####N#T",
+    "#V####E#A",
+    "LEACH#S#A",
+    "#L###WHIP",
+    "#O######S",
+    "#P######E",
+    "BERLIN##E"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 7,
+      "answer": "GST",
+      "clue": "Tax whose amendment bills Nirmala Sitharaman introduced in Rajya Sabha",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Parliament Passes 3 GST Amendment Bills, Raises Criminal Prosecution Threshold To Rs 5 Crore",
+        "url": "https://news.abplive.com/business/parliament-winter-session-passes-3-gst-amendment-bills-raises-criminal-prosecution-threshold-to-rs-5-crore-1882076",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "GANESH",
+      "clue": "Besides Griha Pravesh rituals, Sara's new home hosted a pooja to whom?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Sara Ali Khan buys her first home; shares glimpses of Griha Pravesh with Amrita Singh",
+        "url": "https://www.bollywoodhungama.com/news/bollywood/sara-ali-khan-buys-her-first-home-shares-glimpses-of-griha-pravesh-with-amrita-singh/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "DEEPIKA",
+      "clue": "Besides Rani, which actress joins Jackie Shroff in the ₹183-crore earner?",
+      "topic": "entertainment",
+      "source": {
+        "title": "King box office collection day 5: Shah Rukh Khan-Suhana Khan actioner sees 62% Monday dip, collects ₹14 crore",
+        "url": "https://www.hindustantimes.com/entertainment/bollywood/king-box-office-collection-day-5-shah-rukh-khan-suhana-khan-actioner-sees-62-monday-dip-collects-14-crore-101798446787594-amp.html",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 2,
+      "answer": "ENVELOPE",
+      "clue": "Akhilesh Yadav confessed his side had made a mistake not opening what?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "'Send List With Candidate Names': Akhilesh Yadav On Seat-Sharing Talks With Congress",
+        "url": "https://news.abplive.com/elections/akhilesh-yadav-on-congress-seat-sharing-it-was-our-mistake-we-didn-t-open-the-envelope-1882060",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "TAAPSEE",
+      "clue": "Actress playing sub-inspector Durga opposite Sakshi Tanwar in 'Baawri'",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Baawri’ Trailer: Taapsee Pannu, Sakshi Tanwar Join Forces As Saas-Bahu Cop Duo",
+        "url": "https://news.abplive.com/entertainment/movies/baawri-trailer-taapsee-pannu-sakshi-tanwar-join-forces-as-saas-bahu-cop-duo-1882037",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "LEACH",
+      "clue": "Who flew home with England Lions, only to head straight back?",
+      "topic": "sports",
+      "source": {
+        "title": "Jack Leach gets added to England's squad ahead of third Test against South Africa - India TV News",
+        "url": "https://www.indiatvnews.com/sports/cricket/jack-leach-gets-added-to-england-s-squad-ahead-of-third-test-against-south-africa-2026-12-28-1063059",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 6,
+      "answer": "WHIP",
+      "clue": "Three-line order telling a party's MPs to show up and support",
+      "topic": "current_affairs",
+      "source": {
+        "title": "BJP likely to field only tribal MPs in Parliament debate on Adivasi issues; NDA allies to play bigger role",
+        "url": "https://www.cnbctv18.com/india/politics/bjp-likely-to-field-only-tribal-mps-in-parliament-debate-on-adivasi-issues-nda-allies-to-play-bigger-role-20061225.htm",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "BERLIN",
+      "clue": "Queens left by move 18 after Humpy chose which Open Defence?",
+      "topic": "sports",
+      "source": {
+        "title": "China's Lei Tingjie Wins Maiden World Rapid Chess Title",
+        "url": "https://www.rediff.com/sports/report/lei-tingjie-wins-world-rapid-title-humpy-misses-medal/20261228.htm",
+        "published_date": "2026-12-28"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "LEACH"
+        },
+        {
+          "word": "1A",
+          "guess": "GST"
+        },
+        {
+          "word": "7A",
+          "guess": "BERLIN"
+        },
+        {
+          "word": "6A",
+          "guess": "WHIP"
+        },
+        {
+          "word": "1D",
+          "guess": "GANESH"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": "TAAPSEE"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "GST"
+        },
+        {
+          "word": "4D",
+          "guess": "TAAPSEE"
+        },
+        {
+          "word": "1D",
+          "guess": "GANESH"
+        },
+        {
+          "word": "2A",
+          "guess": "DEEPIKA"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": "WHIP"
+        },
+        {
+          "word": "5A",
+          "guess": "LEACH"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "GST"
+        },
+        {
+          "word": "6A",
+          "guess": "WHIP"
+        },
+        {
+          "word": "3D",
+          "guess": "ENVELOPE"
+        },
+        {
+          "word": "1D",
+          "guess": "GANESH"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": "TAAPSEE"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

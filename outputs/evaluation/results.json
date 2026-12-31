@@ -1,0 +1,240 @@
+{
+ "dates": [
+  "2026-12-28",
+  "2026-12-29"
+ ],
+ "same_puzzle": [],
+ "prediction_error": {
+  "all": {
+   "tries": 509,
+   "before": 0.0979,
+   "after": 0.0743
+  },
+  "by_date": {
+   "2026-12-28": {
+    "tries": 254,
+    "before": 0.0899,
+    "after": 0.0634
+   },
+   "2026-12-29": {
+    "tries": 255,
+    "before": 0.1058,
+    "after": 0.0852
+   }
+  },
+  "by_puzzle": {
+   "before": {
+    "tries": 255,
+    "before": 0.094,
+    "after": 0.0745
+   },
+   "after": {
+    "tries": 254,
+    "before": 0.1018,
+    "after": 0.0741
+   }
+  }
+ },
+ "different_clues": 23,
+ "targets": {
+  "before": {
+   "sports_fan": {
+    "games": 10,
+    "on_target": 6,
+    "average_distance": 0.4,
+    "scores": [
+     7,
+     7,
+     7,
+     6,
+     6,
+     7,
+     6,
+     6,
+     6,
+     6
+    ]
+   },
+   "entertainment_fan": {
+    "games": 10,
+    "on_target": 6,
+    "average_distance": 0.6,
+    "scores": [
+     8,
+     7,
+     8,
+     6,
+     7,
+     5,
+     5,
+     5,
+     5,
+     6
+    ]
+   },
+   "current_affairs_fan": {
+    "games": 10,
+    "on_target": 3,
+    "average_distance": 0.7,
+    "scores": [
+     6,
+     6,
+     6,
+     7,
+     7,
+     7,
+     7,
+     7,
+     7,
+     7
+    ]
+   },
+   "all": {
+    "games": 30,
+    "on_target": 15,
+    "average_distance": 0.57,
+    "scores": [
+     7,
+     8,
+     6,
+     7,
+     7,
+     6,
+     7,
+     8,
+     6,
+     6,
+     6,
+     7,
+     6,
+     7,
+     7,
+     7,
+     5,
+     7,
+     6,
+     5,
+     7,
+     6,
+     5,
+     7,
+     6,
+     5,
+     7,
+     6,
+     6,
+     7
+    ]
+   }
+  },
+  "after": {
+   "sports_fan": {
+    "games": 10,
+    "on_target": 8,
+    "average_distance": 0.2,
+    "scores": [
+     6,
+     5,
+     5,
+     6,
+     6,
+     6,
+     6,
+     7,
+     6,
+     7
+    ]
+   },
+   "entertainment_fan": {
+    "games": 10,
+    "on_target": 8,
+    "average_distance": 0.2,
+    "scores": [
+     6,
+     7,
+     6,
+     6,
+     7,
+     5,
+     5,
+     6,
+     5,
+     5
+    ]
+   },
+   "current_affairs_fan": {
+    "games": 10,
+    "on_target": 4,
+    "average_distance": 0.7,
+    "scores": [
+     5,
+     6,
+     6,
+     7,
+     6,
+     7,
+     7,
+     7,
+     7,
+     8
+    ]
+   },
+   "all": {
+    "games": 30,
+    "on_target": 20,
+    "average_distance": 0.37,
+    "scores": [
+     6,
+     6,
+     5,
+     5,
+     7,
+     6,
+     5,
+     6,
+     6,
+     6,
+     6,
+     7,
+     6,
+     7,
+     6,
+     6,
+     5,
+     7,
+     6,
+     5,
+     7,
+     7,
+     6,
+     7,
+     6,
+     5,
+     7,
+     7,
+     5,
+     8
+    ]
+   }
+  }
+ },
+ "all_three": {
+  "before": {
+   "hits": 0,
+   "sets": 10
+  },
+  "after": {
+   "hits": 2,
+   "sets": 10
+  }
+ },
+ "fake_feedback": {
+  "shuffles": 200,
+  "real_training_rank": 1,
+  "start_rank": 1,
+  "best": 0.1172,
+  "middle": 0.1654,
+  "worst": 0.24
+ },
+ "verdict": "clearly better"
+}
