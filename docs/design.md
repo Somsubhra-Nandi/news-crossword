@@ -166,9 +166,19 @@ Do not expose the full puzzle JSON to the player, because the required submissio
 9. Count unique correctly solved words, not the number of correct attempts.
 10. Record unattempted clues separately in internal evaluation records. Do not invent blank attempts for the official JSON.
 
-A move that breaks the rules (wrong length, does not fit the letters showing, or a clue that cannot be played) is asked for once more. If the second reply is no better, it counts as a blank, so it costs a miss. The check uses only what the player can already see.
+On each turn the player picks a clue and lists up to three possible answers, best first, or none. It writes them as people say them and does not check the fit. Code uses the first one that fits the length and the letters showing. It tries each answer whole, then word by word from the last, since people are usually known by their surname ("Deve Gowda" gives DEVEGOWDA, GOWDA, DEVE). If none fits, or the clue cannot be played, it counts as a blank and costs a miss. There is no second request. This code uses only what the player can already see, never the answer.
 
 One fixed prompt serves all three personas. It asks the player to solve as many words as it can from its news and what an ordinary Indian fan would know, and to leave a blank otherwise. Nothing is tuned towards a score.
+
+**The player is frozen (31 December 2026).** Its prompt, model, settings and guess-picking code do not change again, whether scores are high or low. A test fails if any of them changes.
+
+Known weaknesses, from three trials of 10 games each on one test puzzle:
+
+- It is poor at counting letters. Code now checks the fit, which removed the letter mistakes seen in the last trial (0 of 15 misses), but its reasons still contain wrong letter counts.
+- It knows a lot without any news: 5, 4 and 6 of 8 solved in the three no-news games. Familiar clues mostly test this knowledge, not the day's reading. A real fan would know less.
+- It sometimes confuses facts, or guesses a likely name when it should leave a blank.
+- Identical games can differ by up to 2 solved words, so one game is a noisy measurement.
+- Its reasons often run past the 15-word limit. They are its own account, not proof of how it found an answer.
 
 The referee and session state are deterministic and unit-testable. LLM calls are limited to choosing a clue and producing a guess; stop conditions and scoring are enforced in code.
 
@@ -244,6 +254,7 @@ Save the original creator state before the first official training round.
 Once training has completed and the trained creator is frozen, compare the original creator with the trained creator on the same held-out news dates, corpora, the same saved clue sets, fixed player configurations and the same grid search budget. Only the playbook and prediction model differ, so any difference comes from what was chosen.
 
 - Compare on the three final dates only. Both versions must be frozen before any final-date news is seen, use identical news corpora, and never learn from their results. Both choose from one shared clue set per date, made after both are frozen. The three final puzzle files must come from the frozen trained creator.
+- Every persona plays each puzzle 5 times. The first game is always the official one that gets submitted. The repeats only measure the improvement, and nothing learns from them.
 - Do not choose whichever version performs better for submission.
 - Report per-persona target outcomes, fraction of personas reaching the target, fraction of puzzles where all personas reach it, and distance outside the target range.
 - Do not interpret improvements between different training-date scores alone as proof of learning.

@@ -101,7 +101,7 @@ PRICES = {
     CHECKER_MODEL: {"input": 0.10, "cache_write": 0.125, "cache_read": 0.01, "output": 0.50},
 }
 RUN_LIMIT = 0.50  # dollars for one day's creator run
-PLAYER_TRIAL_LIMIT = 0.15  # dollars for one trial of the player
+PLAYER_TRIAL_LIMIT = 0.05  # dollars for one trial of the player
 PROJECT_LIMIT = 5.00  # dollars for the whole project
 CHARACTERS_PER_TOKEN = 2.7  # a little below the 2.8 measured; used before a call is sent
 

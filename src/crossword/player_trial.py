@@ -18,7 +18,7 @@ from crossword.grid import GridError, build_grids
 from crossword.news import DATA, PROJECT, NewsError, load_day
 from crossword.player import play_ai_game
 from crossword.puzzle_writer import make_puzzle, save_puzzle
-from crossword.referee import PlayerError
+from crossword.referee import PlayerError, normalise
 from crossword.saved_run import save_run
 
 GAMES = 3  # for each persona, to see how much the scores vary
@@ -82,11 +82,20 @@ def print_moves(record):
     for a in record["attempts"]:
         print(f"  {a['word']:>3}  saw {a['letters_before']:<9}  {a['guess'] or '(blank)':<9}  "
               f"{'correct' if a['correct'] else 'miss':<7}  {a['reason']}")
-        if a["refused"]:
-            print(f"       asked again: {a['refused']['guess'] or '(empty)'} for "
-                  f"{a['refused']['clue_id']}, because {a['refused']['problem']}")
+        if [normalise(x) for x in a["answers"]] != [a["guess"]]:
+            print(f"       listed: {', '.join(a['answers']) or 'nothing'}")
     skipped = [w for w, status in record["status"].items() if status == "not attempted"]
     print(f"  not attempted: {', '.join(skipped) or 'none'}")
+
+
+def named_but_missed(records, puzzle):
+    """Misses where the player's own reason or list held the right answer."""
+    answers = {w["id"]: w["answer"] for w in puzzle["words"]}
+    misses = [(r["game"], answers[a["word"]], a) for r in records for a in r["attempts"]
+              if not a["correct"]]
+    in_reason = [m for m in misses if m[1] in m[2]["reason"].upper()]
+    in_list = [m for m in misses if m[1] in map(normalise, m[2]["answers"])]
+    return misses, in_reason, in_list
 
 
 def load_test_puzzle(clue_set, data_dir=DATA):
@@ -139,14 +148,21 @@ def main():
         claude = Claude(args.date, limit=config.PLAYER_TRIAL_LIMIT)
         records, plays = run_trial(claude, puzzle, day["articles"])
         folder = PROJECT / "outputs" / "test_data"
-        name = f"TEST-DATA-{args.date}"
-        save_run(folder / f"{name}-player-trial.json", {
+        number = next(n for n in range(1, 100)  # an earlier trial is never overwritten
+                      if not (folder / f"TEST-DATA-{args.date}-trial-{n}.json").exists())
+        name = f"TEST-DATA-{args.date}-trial-{number}"
+        save_run(folder / f"{name}.json", {
             "label": "TEST DATA: a trial of the player, not an official result",
             "news_date": day["news_date"], "corpus_id": day["corpus_id"],
             "player_model": config.PLAYER_MODEL, "clue_set": clue_set, "puzzle": puzzle,
             "games": records, "cost_usd": round(claude.spent, 6),
             "seconds": round(sum(r["seconds"] for r in records), 1)}, day["articles"])
         save_puzzle(puzzle, plays, folder / f"{name}-puzzle.json")
+        misses, in_reason, in_list = named_but_missed(records, puzzle)
+        print(f"\nMisses: {len(misses)}. Right answer in the reason: {len(in_reason)}. "
+              f"Right answer in the list, but not first to fit: {len(in_list)}.")
+        for game, answer, a in in_reason + in_list:
+            print(f"  {game}: {answer}, saw {a['letters_before']}, listed {a['answers']}: {a['reason']}")
         print("\nOfficial checker says:", flush=True)
         subprocess.run([sys.executable, "starter/check_puzzle.py",
                         f"outputs/test_data/{name}-puzzle.json"], cwd=PROJECT)

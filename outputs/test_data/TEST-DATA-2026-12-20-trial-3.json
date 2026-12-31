@@ -1,0 +1,4116 @@
+{
+ "label": "TEST DATA: a trial of the player, not an official result",
+ "news_date": "2026-12-20",
+ "corpus_id": "5321be63794f",
+ "player_model": "claude-haiku-5-5",
+ "clue_set": {
+  "news_date": "2026-12-20",
+  "corpus_id": "5321be63794f",
+  "articles": {
+   "A1": {
+    "title": "Mohsin Naqvi faces another snub as India U19 women refuse to accept Asia Cup trophy after beating Sri Lanka in final",
+    "url": "https://www.hindustantimes.com/cricket/mohsin-naqvi-faces-another-snub-as-india-u19-women-refuse-to-accept-asia-cup-trophy-after-beating-sri-lanka-in-final-101797773624613.html",
+    "story_id": 1,
+    "skip": "none"
+   },
+   "A2": {
+    "title": "BCCI's Rs 3.92 crore cyberattack: What happened?",
+    "url": "https://www.rediff.com/cricket/report/bccis-rs-392-crore-cyberattack-what-happened/20261220.htm",
+    "story_id": 2,
+    "skip": "none"
+   },
+   "A3": {
+    "title": "India U-19 win Asia Cup title but turn down trophy from Naqvi",
+    "url": "https://www.rediff.com/cricket/report/india-u-19-win-asia-cup-title-but-turn-down-trophy-from-naqvi/20261220.htm",
+    "story_id": 1,
+    "skip": "none"
+   },
+   "A4": {
+    "title": "AIFF has no money! Patel reveals Rs 51.8 crore gap",
+    "url": "https://www.rediff.com/sports/report/aiff-has-no-money-patel-reveals-rs-518-crore-gap/20261220.htm",
+    "story_id": 3,
+    "skip": "none"
+   },
+   "A5": {
+    "title": "Bank of Maharashtra reverses ₹3.92 crore debited from account during cyber attack: BCCI says its funds fully secure",
+    "url": "https://www.hindustantimes.com/cricket/bank-of-maharashtra-reverses-rs-3-92-crore-account-debited-during-cyber-attack-bcci-says-its-funds-fully-secure-101797753175143.html",
+    "story_id": 2,
+    "skip": "none"
+   },
+   "A6": {
+    "title": "India seal Women's ODI series with 130-run win over South Africa",
+    "url": "https://www.cnbctv18.com/sports/india-seal-womens-odi-series-with-130-run-win-over-south-africa-20057627.htm",
+    "story_id": 4,
+    "skip": "none"
+   },
+   "A7": {
+    "title": "BCCI Says Zero Financial Loss After Bank Of Maharashtra Cyberattack",
+    "url": "https://news.abplive.com/sports/cricket/bcci-breaks-silence-on-bank-of-maharashtra-breach-1880965",
+    "story_id": 2,
+    "skip": "none"
+   },
+   "A8": {
+    "title": "Joe Root will ‘100 percent’ surpass Sachin Tendulkar's Test record: James Anderson says England captain can do it in ‘next 18 months’",
+    "url": "https://www.hindustantimes.com/cricket/joe-root-will-100-percent-surpass-sachin-tendulkars-test-record-james-anderson-says-england-captain-can-do-it-in-next-18-months-101797743541782-amp.html",
+    "story_id": 5,
+    "skip": "none"
+   },
+   "A9": {
+    "title": "Character, conviction: Gambhir breaks silence after ODI series win over Sri Lanka",
+    "url": "https://www.cnbctv18.com/sports/character-conviction-gambhir-breaks-silence-after-odi-series-win-over-sri-lanka-20057658.htm",
+    "story_id": 6,
+    "skip": "none"
+   },
+   "A10": {
+    "title": "Australia's Head offered record PSL deal by Multan Sultans, reports say",
+    "url": "https://www.cnbctv18.com/sports/australias-head-offered-record-psl-deal-by-multan-sultans-reports-say-20057652.htm",
+    "story_id": 7,
+    "skip": "none"
+   },
+   "A11": {
+    "title": "Bigg Boss 20 finale prediction: Qazi Touqeer and ScoutOP set to beat Arishfa Khan, Gullu and Yung DSA to enter top 2",
+    "url": "https://www.hindustantimes.com/entertainment/tv/bigg-boss-20-finale-prediction-qazi-touqeer-and-scoutop-set-to-beat-arishfa-khan-gullu-and-yung-dsa-to-enter-top-2-101797743515436-amp.html",
+    "story_id": 8,
+    "skip": "weak"
+   },
+   "A12": {
+    "title": "Shah Rukh Khan's 'King' Crosses Rs 9 Crore In Advance Booking, Sells 2.5 Lakh Tickets",
+    "url": "https://news.abplive.com/entertainment/celebrities/shah-rukh-khan-s-king-crosses-rs-9-crore-in-advance-booking-sells-2-5-lakh-tickets-ahead-of-release-1880933",
+    "story_id": 9,
+    "skip": "none"
+   },
+   "A13": {
+    "title": "Dance India Dance 5 fame Kathak dancer Khushboo Panchal dies at 34 in Ujjain road accident",
+    "url": "https://www.hindustantimes.com/entertainment/tv/dance-india-dance-5-fame-kathak-dancer-khushboo-panchal-dies-at-34-in-ujjain-road-accident-101797762833303-amp.html",
+    "story_id": 10,
+    "skip": "death"
+   },
+   "A14": {
+    "title": "King trailer lights up Burj Khalifa as film's cast descends on Dubai, Shah Rukh Khan strikes his signature pose at world’s tallest building",
+    "url": "https://www.hindustantimes.com/entertainment/bollywood/king-trailer-lights-up-burj-khalifa-cast-descends-on-dubai-shah-rukh-khan-strikes-his-signature-pose-suhana-khan-abhishek-bachchan-jaideep-ahlawat-101797733644856-amp.html",
+    "story_id": 9,
+    "skip": "none"
+   },
+   "A15": {
+    "title": "Abhishek Bachchan warns fans against whistling for Suhana Khan, calls King co-stars her bodyguards - India TV News",
+    "url": "https://www.indiatvnews.com/entertainment/bollywood/don-t-whistle-at-suhana-abhishek-bachchan-names-shah-rukh-khan-jaideep-ahlawat-and-other-king-cast-her-bodyguards-2026-12-20-1062389",
+    "story_id": 9,
+    "skip": "none"
+   },
+   "A16": {
+    "title": "Bigg Boss Tamil 10 grand finale: When and where to watch, finalists, prize money and more - India TV News",
+    "url": "https://www.indiatvnews.com/entertainment/tv/bigg-boss-tamil-10-grand-finale-when-and-where-to-watch-finalists-prize-money-and-more-2026-12-20-1062209",
+    "story_id": 11,
+    "skip": "weak"
+   },
+   "A17": {
+    "title": "Dance India Dance participant Khushboo killed in Ujjain road accident, scooter crushed between two cars - India TV News",
+    "url": "https://www.indiatvnews.com/entertainment/news/dance-india-dance-participant-khushboo-killed-in-ujjain-road-accident-scooter-crushed-between-two-cars-2026-12-20-1062374",
+    "story_id": 10,
+    "skip": "accident"
+   },
+   "A18": {
+    "title": "'Avengers: Doomsday' becomes fastest English film to hit ₹150 crore net in India, crosses ₹300 crore overall",
+    "url": "https://www.cnbctv18.com/entertainment/avengers-doomsday-becomes-fastest-english-film-to-hit-rs-150-crore-net-in-india-crosses-%e2%82%b9300-crore-overall-20057660.htm",
+    "story_id": 12,
+    "skip": "none"
+   },
+   "A19": {
+    "title": "'Bigg Boss 20': ScoutOP Evicted From Salman Khan's Show",
+    "url": "https://news.abplive.com/entertainment/ott/bigg-boss-20-scoutop-tanmay-singh-evicted-from-salman-khan-s-show-1881010",
+    "story_id": 8,
+    "skip": "court_accusation"
+   },
+   "A20": {
+    "title": "Amitabh Bachchan's Juhu Bungalow Faces Legal Challenge As Ramola Questions 1993 Gift Deed To Ja",
+    "url": "https://news.abplive.com/entertainment/celebrities/amitabh-bachchan-s-juhu-bungalow-faces-legal-challenge-as-ramola-questions-1993-gift-deed-to-jaya-1880973",
+    "story_id": 13,
+    "skip": "court_accusation"
+   },
+   "A21": {
+    "title": "Service to Poor Should Define BJP's Identity Alongside Nationalism: Modi",
+    "url": "https://www.asianage.com/nation/politics/service-to-poor-should-define-bjps-identity-alongside-nationalism-modi-2015707",
+    "story_id": 14,
+    "skip": "none"
+   },
+   "A22": {
+    "title": "PSU banks' profit set to top Rs 2 lakh crore in FY27",
+    "url": "https://www.rediff.com/business/report/psu-banks-profit-fy27-public-sector-lenders-projected-to-cross-rs-2-lakh-crore-milestone/20261220.htm",
+    "story_id": 15,
+    "skip": "none"
+   },
+   "A23": {
+    "title": "Your next Samsung TV could be your GTA 6 gaming machine, without an Xbox or PS5",
+    "url": "https://www.hindustantimes.com/technology/your-next-samsung-tv-could-be-your-gta-6-gaming-machine-without-an-xbox-or-ps5-101797596506649.html",
+    "story_id": 16,
+    "skip": "weak"
+   },
+   "A24": {
+    "title": "JD(S) promises to field women in 90 constituencies during Karnataka Assembly polls",
+    "url": "https://www.cnbctv18.com/india/politics/jds-promises-to-field-women-in-90-constituencies-during-karnataka-assembly-polls-20057696.htm",
+    "story_id": 17,
+    "skip": "none"
+   },
+   "A25": {
+    "title": "Vedanta chairman announces ₹1 lakh crore investment plan for Bihar, bats for state's IPL team",
+    "url": "https://www.cnbctv18.com/business/vedanta-chairman-announces-rs-1-lakh-crore-investment-plan-for-bihar-bats-for-states-ipl-team-20057748.htm",
+    "story_id": 18,
+    "skip": "none"
+   },
+   "A26": {
+    "title": "WhatsApp starts testing SIM Binding in India ahead of January 1 deadline: What changes for users - India TV News",
+    "url": "https://www.indiatvnews.com/technology/news/whatsapp-starts-testing-sim-binding-in-india-ahead-of-january-1-deadline-what-changes-for-users-2026-12-18-1062227",
+    "story_id": 19,
+    "skip": "none"
+   },
+   "A27": {
+    "title": "Delhi Police yet to summon Sonia Gandhi in electoral roll case, seeks legal advice",
+    "url": "https://www.cnbctv18.com/india/politics/sonia-gandhi-electoral-roll-case-delhi-police-no-notice-summons-seeks-legal-advice-20057732.htm",
+    "story_id": 20,
+    "skip": "court_accusation"
+   },
+   "A28": {
+    "title": "Digital Loans, Insurance To Triple In India By FY31: Razorpay",
+    "url": "https://www.rediff.com/business/report/indias-digital-lending-and-insurance-to-triple-by-fy31/20261220.htm",
+    "story_id": 21,
+    "skip": "none"
+   },
+   "A29": {
+    "title": "GTA 6 faces ban in Iran over violence and adult content; here's what happened - India TV News",
+    "url": "https://www.indiatvnews.com/technology/news/gta-6-faces-ban-in-iran-over-violence-and-adult-content-here-s-what-happened-2026-12-20-1062380",
+    "story_id": 22,
+    "skip": "none"
+   },
+   "A30": {
+    "title": "Congress Announces Five Guarantees For Punjab, Promises Free Electricity And Interest-Free Loan",
+    "url": "https://news.abplive.com/elections/punjab-assembly-elections-2027-congress-announces-five-guarantees-for-punjab-promises-free-electricity-and-interest-free-loans-1880970",
+    "story_id": 23,
+    "skip": "none"
+   }
+  },
+  "answers": [
+   {
+    "answer": "DUBAI",
+    "article_id": "A1",
+    "topic": "sports",
+    "story_id": 1,
+    "quote": "India beat Lanka by 65 runs in Dubai to defend their Women’s U19 Asia Cup title",
+    "full_name": "",
+    "in_headline": true
+   },
+   {
+    "answer": "KASHVI",
+    "article_id": "A3",
+    "topic": "sports",
+    "story_id": 1,
+    "quote": "Nicely warmed up after her batting, Kashvi opened the Indian bowling with her off-breaks",
+    "full_name": "Uma Kashvi",
+    "in_headline": false
+   },
+   {
+    "answer": "PATEL",
+    "article_id": "A4",
+    "topic": "sports",
+    "story_id": 3,
+    "quote": "Praful Patel, newly elected AIFF president, will consult players and technical experts",
+    "full_name": "Praful Patel",
+    "in_headline": true
+   },
+   {
+    "answer": "JAMIL",
+    "article_id": "A4",
+    "topic": "sports",
+    "story_id": 3,
+    "quote": "before deciding on Indian men's national team head coach Khalid Jamil's future",
+    "full_name": "Khalid Jamil",
+    "in_headline": false
+   },
+   {
+    "answer": "MANDHANA",
+    "article_id": "A6",
+    "topic": "sports",
+    "story_id": 4,
+    "quote": "Smriti Mandhana (66 off 46 balls) and Shafali Verma (75 off 56) gave India a flying start",
+    "full_name": "Smriti Mandhana",
+    "in_headline": false
+   },
+   {
+    "answer": "SHAFALI",
+    "article_id": "A6",
+    "topic": "sports",
+    "story_id": 4,
+    "quote": "Smriti Mandhana (66 off 46 balls) and Shafali Verma (75 off 56) gave India a flying start",
+    "full_name": "Shafali Verma",
+    "in_headline": false
+   },
+   {
+    "answer": "ROOT",
+    "article_id": "A8",
+    "topic": "sports",
+    "story_id": 5,
+    "quote": "Former England pacer James Anderson reckons Joe Root will “100 percent” surpass Sachin Tendulkar's records",
+    "full_name": "Joe Root",
+    "in_headline": true
+   },
+   {
+    "answer": "TENDULKAR",
+    "article_id": "A8",
+    "topic": "sports",
+    "story_id": 5,
+    "quote": "Joe Root will “100 percent” surpass Sachin Tendulkar's records in Test cricket",
+    "full_name": "Sachin Tendulkar",
+    "in_headline": true
+   },
+   {
+    "answer": "GAMBHIR",
+    "article_id": "A9",
+    "topic": "sports",
+    "story_id": 6,
+    "quote": "India head coach Gautam Gambhir hailed his side's \"character, conviction and collective effort\"",
+    "full_name": "Gautam Gambhir",
+    "in_headline": true
+   },
+   {
+    "answer": "KOHLI",
+    "article_id": "A9",
+    "topic": "sports",
+    "story_id": 6,
+    "quote": "captain Shubman Gill (172 not out) and Kohli (107 not out) put on an unbroken 273-run stand",
+    "full_name": "Virat Kohli",
+    "in_headline": false
+   },
+   {
+    "answer": "MULTAN",
+    "article_id": "A10",
+    "topic": "sports",
+    "story_id": 7,
+    "quote": "by Pakistan Super League (PSL) franchise Multan Sultans from 2028",
+    "full_name": "Multan Sultans",
+    "in_headline": true
+   },
+   {
+    "answer": "JAWAN",
+    "article_id": "A12",
+    "topic": "entertainment",
+    "story_id": 9,
+    "quote": "'King' surpassed 'Jawan' in its first 24 hours of advance booking",
+    "full_name": "",
+    "in_headline": false
+   },
+   {
+    "answer": "MARVEL",
+    "article_id": "A18",
+    "topic": "entertainment",
+    "story_id": 12,
+    "quote": "Marvel's latest superhero blockbuster smashed Indian box office records in its opening weekend",
+    "full_name": "Marvel Studios",
+    "in_headline": false
+   },
+   {
+    "answer": "DOOM",
+    "article_id": "A18",
+    "topic": "entertainment",
+    "story_id": 12,
+    "quote": "brings Robert Downey Jr back to the franchise as supervillain Victor von Doom",
+    "full_name": "Victor von Doom",
+    "in_headline": false
+   },
+   {
+    "answer": "MODI",
+    "article_id": "A21",
+    "topic": "current_affairs",
+    "story_id": 14,
+    "quote": "Prime Minister Narendra Modi has called on the Bharatiya Janata Party (BJP)",
+    "full_name": "Narendra Modi",
+    "in_headline": true
+   },
+   {
+    "answer": "NITIN",
+    "article_id": "A21",
+    "topic": "current_affairs",
+    "story_id": 14,
+    "quote": "the BJP unanimously authorised its national president, Nitin Nabin, to constitute the party's Central Parliamentary Board",
+    "full_name": "Nitin Nabin",
+    "in_headline": false
+   },
+   {
+    "answer": "GOWDA",
+    "article_id": "A24",
+    "topic": "current_affairs",
+    "story_id": 17,
+    "quote": "Gowda urged men to support women candidates",
+    "full_name": "H D Deve Gowda",
+    "in_headline": false
+   },
+   {
+    "answer": "MAGADI",
+    "article_id": "A24",
+    "topic": "current_affairs",
+    "story_id": 17,
+    "quote": "A Tribute to Women's Empowerment' event in Magadi, Bengaluru South district",
+    "full_name": "",
+    "in_headline": false
+   },
+   {
+    "answer": "VEDANTA",
+    "article_id": "A25",
+    "topic": "current_affairs",
+    "story_id": 18,
+    "quote": "Vedanta Group Chairman Anil Agarwal on Sunday announced plans for major industrial investments",
+    "full_name": "Vedanta Group",
+    "in_headline": true
+   },
+   {
+    "answer": "BIHAR",
+    "article_id": "A25",
+    "topic": "current_affairs",
+    "story_id": 18,
+    "quote": "announced plans for major industrial investments and employment generation in Bihar",
+    "full_name": "",
+    "in_headline": true
+   },
+   {
+    "answer": "WHATSAPP",
+    "article_id": "A26",
+    "topic": "current_affairs",
+    "story_id": 19,
+    "quote": "WhatsApp is rolling out a new SIM binding feature in India",
+    "full_name": "",
+    "in_headline": true
+   },
+   {
+    "answer": "ARATTAI",
+    "article_id": "A26",
+    "topic": "current_affairs",
+    "story_id": 19,
+    "quote": "Arattai is apparently testing the same SIM binding setup.",
+    "full_name": "",
+    "in_headline": false
+   },
+   {
+    "answer": "RAZORPAY",
+    "article_id": "A28",
+    "topic": "current_affairs",
+    "story_id": 21,
+    "quote": "according to projections cited in Razorpay's draft offer document",
+    "full_name": "",
+    "in_headline": true
+   },
+   {
+    "answer": "IRAN",
+    "article_id": "A29",
+    "topic": "current_affairs",
+    "story_id": 22,
+    "quote": "Why has Iran banned GTA 6?",
+    "full_name": "",
+    "in_headline": true
+   },
+   {
+    "answer": "KHARGE",
+    "article_id": "A30",
+    "topic": "current_affairs",
+    "story_id": 23,
+    "quote": "Congress president Mallikarjun Kharge has announced five guarantees for Punjab",
+    "full_name": "Mallikarjun Kharge",
+    "in_headline": false
+   },
+   {
+    "answer": "DEEPIKA",
+    "article_id": "A14",
+    "topic": "entertainment",
+    "story_id": 9,
+    "quote": "King also stars Deepika Padukone, Anil Kapoor, and Rani Mukerji",
+    "full_name": "Deepika Padukone",
+    "in_headline": false
+   }
+  ],
+  "rejected_answers": [
+   {
+    "answer": "SUHANA",
+    "article_id": "A15",
+    "reason": "quote does not contain the answer"
+   },
+   {
+    "answer": "ABHISHEK",
+    "article_id": "A15",
+    "reason": "story already has enough answers"
+   },
+   {
+    "answer": "SALMAN",
+    "article_id": "A19",
+    "reason": "article skipped: court_accusation"
+   },
+   {
+    "answer": "GULLU",
+    "article_id": "A19",
+    "reason": "article skipped: court_accusation"
+   }
+  ],
+  "clues": [
+   {
+    "id": "DUBAI-familiar",
+    "type": "familiar",
+    "answer": "DUBAI",
+    "article_id": "A1",
+    "story_id": 1,
+    "full_name": "",
+    "clue": "City where India's young women successfully defended their Asia Cup crown",
+    "quote": "India beat Lanka by 65 runs in Dubai to defend their Women’s U19 Asia Cup title",
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 3,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "DHAKA",
+      "COLOM",
+      "DUBAI",
+      "SYLHE",
+      "MIRPU"
+     ],
+     "headlines": [
+      "DUBAI",
+      "DHAKA",
+      "DELHI"
+     ],
+     "article": [
+      "DUBAI",
+      "DELHI"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says India won the Women's U19 Asia Cup final in Dubai, defending the title. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "DUBAI-detail",
+    "type": "detail",
+    "answer": "DUBAI",
+    "article_id": "A1",
+    "story_id": 1,
+    "full_name": "",
+    "clue": "Where did an 88-run opening stand set up Sunday's 65-run triumph?",
+    "quote": "India established control through an 88-run opening partnership between Ira Jadhav and Deeya Yadav",
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "DELHI"
+     ],
+     "headlines": [
+      "DUBAI",
+      "DELHI",
+      "KOCHI"
+     ],
+     "article": [
+      "DUBAI",
+      "MUMBA",
+      "KOLKA",
+      "PUNJB",
+      "DELHI"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says the 88-run opening partnership was in the Dubai final won by 65 runs. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "KASHVI-familiar",
+    "type": "familiar",
+    "answer": "KASHVI",
+    "article_id": "A3",
+    "story_id": 1,
+    "full_name": "Uma Kashvi",
+    "clue": "Off-break bowler who opened India's attack in the U19 Asia Cup final",
+    "quote": "Kashvi opened the Indian bowling with her off-breaks",
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "MHATRE",
+      "SHARMA"
+     ],
+     "headlines": [
+      "SHARMA"
+     ],
+     "article": [
+      "KASHVI"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Kashvi opened the bowling with off-breaks; supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "KASHVI-detail",
+    "type": "detail",
+    "answer": "KASHVI",
+    "article_id": "A3",
+    "story_id": 1,
+    "full_name": "Uma Kashvi",
+    "clue": "Whose bowling figures read 2 for 14 in the Dubai final?",
+    "quote": "Kashvi opened the Indian bowling with her off-breaks and got 2 for 14",
+    "rewritten": true,
+    "problems": {
+     "code": "uses the same fact as the other clue"
+    },
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": null
+    },
+    "guesses": {
+     "no_news": [],
+     "headlines": [],
+     "article": []
+    },
+    "fact_check": null,
+    "first_version": {
+     "clue": "Four balls were enough for her to smash an unbeaten 16",
+     "quote": "Uma Kashvi (16 no off 4 balls)",
+     "problems": {
+      "article": "a solver with the article guessed ANAADI first"
+     },
+     "ranks": {
+      "no_news": null,
+      "headlines": null,
+      "article": null
+     },
+     "guesses": {
+      "no_news": [
+       "SMRITI",
+       "HARMAN",
+       "JEMIMA",
+       "DEEPTI"
+      ],
+      "headlines": [
+       "RODRIG",
+       "HARMAN",
+       "JEMIMA"
+      ],
+      "article": [
+       "ANAADI"
+      ]
+     },
+     "fact_check": {
+      "check": "Article says Kashvi scored unbeaten 16 off 4 balls; supported.",
+      "supported": true
+     }
+    }
+   },
+   {
+    "id": "PATEL-familiar",
+    "type": "familiar",
+    "answer": "PATEL",
+    "article_id": "A4",
+    "story_id": 3,
+    "full_name": "Praful Patel",
+    "clue": "He is back heading Indian football for a fourth term",
+    "quote": "Praful Patel, who has returned to the AIFF helm for a fourth term",
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "CHHET",
+      "SUNIL",
+      "BHAIC",
+      "MEHTA",
+      "DUTTA"
+     ],
+     "headlines": [
+      "PATEL",
+      "DHARA",
+      "GHOSH",
+      "SINGH"
+     ],
+     "article": [
+      "PATEL",
+      "SUNIL"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Patel returned to AIFF helm for a fourth term. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "PATEL-detail",
+    "type": "detail",
+    "answer": "PATEL",
+    "article_id": "A4",
+    "story_id": 3,
+    "full_name": "Praful Patel",
+    "clue": "Whose first call, he said, would be to the FIFA President?",
+    "quote": "My first call today will be to speak to the FIFA President",
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "MESSI",
+      "KROOS"
+     ],
+     "headlines": [
+      "NAQVI"
+     ],
+     "article": [
+      "PATEL",
+      "JAMIL",
+      "SAIKI",
+      "GAVAS",
+      "SHAHS"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Patel's first call would be to the FIFA President. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "JAMIL-familiar",
+    "type": "familiar",
+    "answer": "JAMIL",
+    "article_id": "A4",
+    "story_id": 3,
+    "full_name": "Khalid Jamil",
+    "clue": "Head coach of India's men's national football team",
+    "quote": "Indian men's national team head coach Khalid Jamil",
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "KUMAR"
+     ],
+     "headlines": [],
+     "article": [
+      "JAMIL",
+      "MAMBO"
+     ]
+    },
+    "fact_check": {
+     "check": "Article identifies Khalid Jamil as Indian men's national team head coach. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "JAMIL-detail",
+    "type": "detail",
+    "answer": "JAMIL",
+    "article_id": "A4",
+    "story_id": 3,
+    "full_name": "Khalid Jamil",
+    "clue": "Players and technical experts will be consulted before whose future is decided?",
+    "quote": "will consult players and technical experts before deciding on Indian men's national team head coach",
+    "rewritten": true,
+    "problems": {
+     "code": "uses the same fact as the other clue"
+    },
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": null
+    },
+    "guesses": {
+     "no_news": [],
+     "headlines": [],
+     "article": []
+    },
+    "fact_check": null,
+    "first_version": {
+     "clue": "'Too early to answer,' came the reply on whether he stays",
+     "quote": "when asked whether Jamil would continue as head coach",
+     "problems": {
+      "article": "a solver with the article guessed PATEL first"
+     },
+     "ranks": {
+      "no_news": null,
+      "headlines": null,
+      "article": null
+     },
+     "guesses": {
+      "no_news": [
+       "RAHUL",
+       "KOHLI",
+       "SMITH",
+       "WARNE"
+      ],
+      "headlines": [
+       "GAMBH",
+       "NAQVI"
+      ],
+      "article": [
+       "PATEL",
+       "ASKED",
+       "HOLDS",
+       "LATER",
+       "KNOWN"
+      ]
+     },
+     "fact_check": {
+      "check": "Article quotes Patel saying 'Too early to answer' about whether Jamil continues. Supported.",
+      "supported": true
+     }
+    }
+   },
+   {
+    "id": "MANDHANA-familiar",
+    "type": "familiar",
+    "answer": "MANDHANA",
+    "article_id": "A6",
+    "story_id": 4,
+    "full_name": "Smriti Mandhana",
+    "clue": "India women's opener who struck 66 against South Africa",
+    "quote": "Smriti Mandhana (66 off 46 balls) and Shafali Verma (75 off 56) gave India a flying start",
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [],
+     "headlines": [
+      "MANDHANA"
+     ],
+     "article": [
+      "MANDHANA"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Smriti Mandhana scored 66 against South Africa as opener. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "MANDHANA-detail",
+    "type": "detail",
+    "answer": "MANDHANA",
+    "article_id": "A6",
+    "story_id": 4,
+    "full_name": "Smriti Mandhana",
+    "clue": "Before Harmanpreet's 98, who joined Shafali in a flying start?",
+    "quote": "Smriti Mandhana (66 off 46 balls) and Shafali Verma (75 off 56) gave India a flying start",
+    "rewritten": true,
+    "problems": {
+     "code": "uses the same fact as the other clue"
+    },
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": null
+    },
+    "guesses": {
+     "no_news": [],
+     "headlines": [],
+     "article": []
+    },
+    "fact_check": null,
+    "first_version": {
+     "clue": "Which opener faced ten fewer balls than her partner on Saturday?",
+     "quote": "Smriti Mandhana (66 off 46 balls) and Shafali Verma (75 off 56)",
+     "problems": {
+      "code": "uses the same fact as the other clue"
+     },
+     "ranks": {
+      "no_news": null,
+      "headlines": null,
+      "article": null
+     },
+     "guesses": {
+      "no_news": [],
+      "headlines": [],
+      "article": []
+     },
+     "fact_check": null
+    }
+   },
+   {
+    "id": "SHAFALI-familiar",
+    "type": "familiar",
+    "answer": "SHAFALI",
+    "article_id": "A6",
+    "story_id": 4,
+    "full_name": "Shafali Verma",
+    "clue": "India women's opener who blasted 75 against South Africa",
+    "quote": "Shafali Verma (75 off 56) gave India a flying start",
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [],
+     "headlines": [
+      "SHAFALI"
+     ],
+     "article": [
+      "SHAFALI",
+      "MANDHAN",
+      "HARMANP",
+      "RICHAGH",
+      "JEMIMAH"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Shafali Verma scored 75 against South Africa at the top. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "SHAFALI-detail",
+    "type": "detail",
+    "answer": "SHAFALI",
+    "article_id": "A6",
+    "story_id": 4,
+    "full_name": "Shafali Verma",
+    "clue": "Who helped Mandhana get India flying before Harmanpreet took over?",
+    "quote": "gave India a flying start before Harmanpreet Kaur continued her rich vein of form",
+    "rewritten": true,
+    "problems": {
+     "code": "uses the same fact as the other clue"
+    },
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": null
+    },
+    "guesses": {
+     "no_news": [],
+     "headlines": [],
+     "article": []
+    },
+    "fact_check": null,
+    "first_version": {
+     "clue": "Her 56-ball knock helped India pile up a record against the hosts",
+     "quote": "Shafali Verma (75 off 56)",
+     "problems": {
+      "code": "uses the same fact as the other clue"
+     },
+     "ranks": {
+      "no_news": null,
+      "headlines": null,
+      "article": null
+     },
+     "guesses": {
+      "no_news": [],
+      "headlines": [],
+      "article": []
+     },
+     "fact_check": null
+    }
+   },
+   {
+    "id": "ROOT-familiar",
+    "type": "familiar",
+    "answer": "ROOT",
+    "article_id": "A8",
+    "story_id": 5,
+    "full_name": "Joe Root",
+    "clue": "England's Test captain, who has just overtaken Ricky Ponting's century tally",
+    "quote": "the England Test captain surpassed Ricky Ponting in the list of most Test centuries",
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "ROOT",
+      "BROO",
+      "COOK",
+      "ANDE",
+      "STOK"
+     ],
+     "headlines": [
+      "ROOT"
+     ],
+     "article": [
+      "ROOT",
+      "BELL"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Root surpassed Ricky Ponting in most Test centuries, England Test captain. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "ROOT-detail",
+    "type": "detail",
+    "answer": "ROOT",
+    "article_id": "A8",
+    "story_id": 5,
+    "full_name": "Joe Root",
+    "clue": "Michael Vaughan predicts a Mumbai milestone in 2028 for whom?",
+    "quote": "Michael Vaughan also thinks that Root will surpass Sachin",
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "GILL",
+      "PANT"
+     ],
+     "headlines": [
+      "ROOT"
+     ],
+     "article": [
+      "ROOT"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Vaughan predicted Root would surpass Sachin in Mumbai on the 2028 tour. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "TENDULKAR-familiar",
+    "type": "familiar",
+    "answer": "TENDULKAR",
+    "article_id": "A8",
+    "story_id": 5,
+    "full_name": "Sachin Tendulkar",
+    "clue": "Batting great with a towering 51 Test centuries",
+    "quote": "only behind Tendulkar (51) and Jacques Kallis (45)",
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "TENDULKAR",
+      "SANGAKARA"
+     ],
+     "headlines": [
+      "TENDULKAR",
+      "DRAVIDIAN"
+     ],
+     "article": [
+      "TENDULKAR"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Tendulkar has 51 Test centuries, the batting great. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "TENDULKAR-detail",
+    "type": "detail",
+    "answer": "TENDULKAR",
+    "article_id": "A8",
+    "story_id": 5,
+    "full_name": "Sachin Tendulkar",
+    "clue": "Michael Vaughan says \"Absolutely\" Root will overtake whom?",
+    "quote": "Former England captain Michael Vaughan also thinks that Root will surpass Sachin",
+    "rewritten": true,
+    "problems": {
+     "no_news": "a solver without any news guessed it first"
+    },
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "TENDULKAR"
+     ],
+     "headlines": [
+      "TENDULKAR"
+     ],
+     "article": [
+      "TENDULKAR",
+      "SACHINTEN"
+     ]
+    },
+    "fact_check": {
+     "check": "Article quotes Vaughan saying Absolutely he will overtake Sachin Tendulkar. Supported.",
+     "supported": true
+    },
+    "first_version": {
+     "clue": "Nine more tons would bring England's captain level with whom?",
+     "quote": "he's now nine tons away from tying Tendulkar's record",
+     "problems": {
+      "no_news": "a solver without any news guessed it first"
+     },
+     "ranks": {
+      "no_news": 1,
+      "headlines": null,
+      "article": 1
+     },
+     "guesses": {
+      "no_news": [
+       "TENDULKAR"
+      ],
+      "headlines": [],
+      "article": [
+       "TENDULKAR",
+       "SACHINTEN",
+       "LEGENDARY",
+       "RECORDING"
+      ]
+     },
+     "fact_check": {
+      "check": "Article says Root is 9 tons behind Tendulkar's 51, so nine more would tie him; supported.",
+      "supported": true
+     }
+    }
+   },
+   {
+    "id": "GAMBHIR-familiar",
+    "type": "familiar",
+    "answer": "GAMBHIR",
+    "article_id": "A9",
+    "story_id": 6,
+    "full_name": "Gautam Gambhir",
+    "clue": "Former India opener who is now the team's head coach",
+    "quote": "India head coach Gautam Gambhir",
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "GAMBHIR",
+      "ROHITSH"
+     ],
+     "headlines": [
+      "GAMBHIR"
+     ],
+     "article": [
+      "GAMBHIR"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Gambhir is head coach and former India opener; supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "GAMBHIR-detail",
+    "type": "detail",
+    "answer": "GAMBHIR",
+    "article_id": "A9",
+    "story_id": 6,
+    "full_name": "Gautam Gambhir",
+    "clue": "Who broke his silence by praising 'character, conviction and collective effort'?",
+    "quote": "\"Character, conviction and collective effort! Well done, Team India,\" Gambhir posted on X",
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "CAPTAIN",
+      "PLAYERS"
+     ],
+     "headlines": [
+      "GAMBHIR",
+      "SHASTRI"
+     ],
+     "article": [
+      "GAMBHIR",
+      "GILLSHB",
+      "KOHLIVK",
+      "RATHNAY",
+      "SIRAJMD"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Gambhir hailed 'character, conviction and collective effort' in his first public remarks; supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "KOHLI-familiar",
+    "type": "familiar",
+    "answer": "KOHLI",
+    "article_id": "A9",
+    "story_id": 6,
+    "full_name": "Virat Kohli",
+    "clue": "He and Rohit Sharma both hit hundreds in Visakhapatnam",
+    "quote": "overshadowing centuries from Virat Kohli (136) and Rohit Sharma (116)",
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "KOHLI",
+      "RAHUL"
+     ],
+     "headlines": [
+      "KOHLI",
+      "DHONI"
+     ],
+     "article": [
+      "KOHLI",
+      "MENDI",
+      "ROHIT",
+      "PAVAN"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Kohli made 136 and Rohit 116 in Visakhapatnam, but Kohli's century was not in Visakhapatnam? It was; supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "KOHLI-detail",
+    "type": "detail",
+    "answer": "KOHLI",
+    "article_id": "A9",
+    "story_id": 6,
+    "full_name": "Virat Kohli",
+    "clue": "Who helped captain Gill add an unbroken 273 in Ahmedabad?",
+    "quote": "captain Shubman Gill (172 not out) and Kohli (107 not out) put on an unbroken 273-run stand",
+    "rewritten": true,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "RAHUL"
+     ],
+     "headlines": [
+      "SHAMI",
+      "SIRAJ"
+     ],
+     "article": [
+      "KOHLI",
+      "GILLS",
+      "RAHUL",
+      "PANDY",
+      "SHARM"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Kohli made 107 not out in unbroken 273 stand with Gill. Supported.",
+     "supported": true
+    },
+    "first_version": {
+     "clue": "His unbeaten 107 helped captain Gill finish off Sri Lanka",
+     "quote": "captain Shubman Gill (172 not out) and Kohli (107 not out) put on an unbroken 273-run stand",
+     "problems": {
+      "no_news": "a solver without any news guessed it first"
+     },
+     "ranks": {
+      "no_news": 1,
+      "headlines": 1,
+      "article": 1
+     },
+     "guesses": {
+      "no_news": [
+       "KOHLI",
+       "ROHIT",
+       "SHUBH"
+      ],
+      "headlines": [
+       "KOHLI",
+       "SHUBH",
+       "RAHUL",
+       "DHAWA"
+      ],
+      "article": [
+       "KOHLI",
+       "MENDI",
+       "RATHN"
+      ]
+     },
+     "fact_check": {
+      "check": "Article says Kohli made 107 not out, with Gill, finishing the win over Sri Lanka in Ahmedabad; supported.",
+      "supported": true
+     }
+    }
+   },
+   {
+    "id": "MULTAN-familiar",
+    "type": "familiar",
+    "answer": "MULTAN",
+    "article_id": "A10",
+    "story_id": 7,
+    "full_name": "Multan Sultans",
+    "clue": "Which place name does Tim Paine's Pakistan Super League team carry?",
+    "quote": "The Sultans, coached by former Australia captain Tim Paine",
+    "rewritten": true,
+    "problems": {},
+    "ranks": {
+     "no_news": 3,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "QUETTA",
+      "LAHORE",
+      "MULTAN"
+     ],
+     "headlines": [
+      "MULTAN",
+      "LAHORE",
+      "QUETTA"
+     ],
+     "article": [
+      "MULTAN",
+      "LAHORE",
+      "PESHAW",
+      "QUETTA"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Multan Sultans coached by Tim Paine; Multan is the team's city name. Supported.",
+     "supported": true
+    },
+    "first_version": {
+     "clue": "PSL side coached by former Australia captain Tim Paine",
+     "quote": "The Sultans, coached by former Australia captain Tim Paine",
+     "problems": {
+      "article": "a solver with the article guessed SULTAN first"
+     },
+     "ranks": {
+      "no_news": 3,
+      "headlines": 1,
+      "article": 2
+     },
+     "guesses": {
+      "no_news": [
+       "QUETTA",
+       "LAHORE",
+       "MULTAN",
+       "PESHAW"
+      ],
+      "headlines": [
+       "MULTAN",
+       "SULTAN",
+       "LAHORE",
+       "QUETTA"
+      ],
+      "article": [
+       "SULTAN",
+       "MULTAN",
+       "LAHORE"
+      ]
+     },
+     "fact_check": {
+      "check": "Article says Multan Sultans are coached by Tim Paine, but does not name the Multan city in the article text. Multan is the franchise name, not clearly stated as the city; the answer is the franchise, which the article supports.",
+      "supported": true
+     }
+    }
+   },
+   {
+    "id": "MULTAN-detail",
+    "type": "detail",
+    "answer": "MULTAN",
+    "article_id": "A10",
+    "story_id": 7,
+    "full_name": "Multan Sultans",
+    "clue": "Which franchise has dangled A$23.2 million before Travis Head?",
+    "quote": "offered a three-year contract worth A$23.2 million ($15 million) by Pakistan Super League (PSL) franchise Multan Sultans",
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "MUMBAI",
+      "SYDNEY"
+     ],
+     "headlines": [
+      "MULTAN",
+      "LAHORE",
+      "QUETTA"
+     ],
+     "article": [
+      "MULTAN",
+      "HYDERA",
+      "KINGSM",
+      "LAHORE",
+      "SULTAN"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Multan Sultans offered Head A$23.2 million over three years. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "JAWAN-familiar",
+    "type": "familiar",
+    "answer": "JAWAN",
+    "article_id": "A12",
+    "story_id": 9,
+    "full_name": "",
+    "clue": "Shah Rukh Khan's earlier blockbuster, now being compared with 'King'",
+    "quote": "compared with Shah Rukh Khan's previous blockbuster Jawan",
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [],
+     "headlines": [],
+     "article": [
+      "JAWAN",
+      "DILWA",
+      "DUNKI"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says King is compared with Jawan, described as Shah Rukh Khan's previous blockbuster. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "JAWAN-detail",
+    "type": "detail",
+    "answer": "JAWAN",
+    "article_id": "A12",
+    "story_id": 9,
+    "full_name": "",
+    "clue": "Which film's Rs 6.84 crore opening day of pre-sales got beaten?",
+    "quote": "Jawan sold around 2 lakh tickets, generating Rs 6.84 crore during its first 24 hours",
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 2,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "STREE",
+      "JAWAN",
+      "DUNKI"
+     ],
+     "headlines": [
+      "JAWAN",
+      "TIGER"
+     ],
+     "article": [
+      "JAWAN"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Jawan generated Rs 6.84 crore in first 24 hours of advance sales, beaten by King. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "MARVEL-familiar",
+    "type": "familiar",
+    "answer": "MARVEL",
+    "article_id": "A18",
+    "story_id": 12,
+    "full_name": "Marvel Studios",
+    "clue": "Studio whose cinematic universe brings the Avengers to the big screen",
+    "quote": "Marvel Studios' Avengers: Doomsday",
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "MARVEL",
+      "DISNEY",
+      "WARNER",
+      "UNIVRS"
+     ],
+     "headlines": [
+      "MARVEL",
+      "DISNEY",
+      "WARNER"
+     ],
+     "article": [
+      "MARVEL",
+      "DISNEY",
+      "WARNER"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Avengers: Doomsday is a Marvel Studios film in the MCU, but the clue asks for the studio; Marvel is supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "MARVEL-detail",
+    "type": "detail",
+    "answer": "MARVEL",
+    "article_id": "A18",
+    "story_id": 12,
+    "full_name": "Marvel Studios",
+    "clue": "Which studio's film opened with a record ₹70 crore English-language day?",
+    "quote": "It posted the highest-ever English opening day in India (₹70 crore)",
+    "rewritten": true,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "DHARMA"
+     ],
+     "headlines": [
+      "MARVEL",
+      "DISNEY",
+      "WARNER"
+     ],
+     "article": [
+      "MARVEL",
+      "DISNEY",
+      "WARNER"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Marvel Studios' Avengers: Doomsday set record ₹70 crore English opening day. Supported.",
+     "supported": true
+    },
+    "first_version": {
+     "clue": "Whose latest release raced to ₹150 crore net in three days?",
+     "quote": "becoming the fastest English-language release to cross the ₹150 crore net mark",
+     "problems": {
+      "article": "a solver with the article guessed AVENGE first"
+     },
+     "ranks": {
+      "no_news": null,
+      "headlines": null,
+      "article": 5
+     },
+     "guesses": {
+      "no_news": [
+       "PUSHPA",
+       "ANIMAL"
+      ],
+      "headlines": [],
+      "article": [
+       "AVENGE",
+       "SPIDER",
+       "ODYSSE",
+       "DOOMSD",
+       "MARVEL"
+      ]
+     },
+     "fact_check": {
+      "check": "Article says Avengers: Doomsday reached ₹150 crore net in three days, fastest English film. Supported.",
+      "supported": true
+     }
+    }
+   },
+   {
+    "id": "DOOM-familiar",
+    "type": "familiar",
+    "answer": "DOOM",
+    "article_id": "A18",
+    "story_id": 12,
+    "full_name": "Victor von Doom",
+    "clue": "Supervillain Doctor played by Robert Downey Jr in the new Avengers film",
+    "quote": "Robert Downey Jr back to the franchise as supervillain Victor von Doom, or Doctor Doom",
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "DOOM",
+      "ZEMO",
+      "KANG"
+     ],
+     "headlines": [
+      "DOOM"
+     ],
+     "article": [
+      "DOOM",
+      "RUDD"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Robert Downey Jr plays supervillain Victor von Doom, or Doctor Doom. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "DOOM-detail",
+    "type": "detail",
+    "answer": "DOOM",
+    "article_id": "A18",
+    "story_id": 12,
+    "full_name": "Victor von Doom",
+    "clue": "Goodbye, Iron Man: which villain marks Robert Downey Jr's franchise comeback?",
+    "quote": "brings Robert Downey Jr back to the franchise as supervillain Victor von Doom",
+    "rewritten": true,
+    "problems": {
+     "code": "uses the same fact as the other clue"
+    },
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": null
+    },
+    "guesses": {
+     "no_news": [],
+     "headlines": [],
+     "article": []
+    },
+    "fact_check": null,
+    "first_version": {
+     "clue": "In the 39th MCU film, Tony Stark's actor returns as whom?",
+     "quote": "brings Robert Downey Jr back to the franchise as supervillain Victor von Doom",
+     "problems": {
+      "code": "uses the same fact as the other clue"
+     },
+     "ranks": {
+      "no_news": null,
+      "headlines": null,
+      "article": null
+     },
+     "guesses": {
+      "no_news": [],
+      "headlines": [],
+      "article": []
+     },
+     "fact_check": null
+    }
+   },
+   {
+    "id": "MODI-familiar",
+    "type": "familiar",
+    "answer": "MODI",
+    "article_id": "A21",
+    "story_id": 14,
+    "full_name": "Narendra Modi",
+    "clue": "Prime Minister who addressed BJP leaders at the National Executive meeting",
+    "quote": "Prime Minister Narendra Modi has called on the Bharatiya Janata Party",
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "MODI",
+      "NAMO"
+     ],
+     "headlines": [
+      "MODI"
+     ],
+     "article": [
+      "MODI",
+      "SHAH"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Modi addressed BJP leaders at the National Executive meeting; supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "MODI-detail",
+    "type": "detail",
+    "answer": "MODI",
+    "article_id": "A21",
+    "story_id": 14,
+    "full_name": "Narendra Modi",
+    "clue": "Who reportedly urged BJP leaders to counter the Opposition's narrative better?",
+    "quote": "Modi also underscored the importance of strengthening the party's communication strategy",
+    "rewritten": true,
+    "problems": {
+     "no_news": "a solver without any news guessed it first"
+    },
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "MODI",
+      "SHAH",
+      "YOGI"
+     ],
+     "headlines": [
+      "MODI",
+      "SHAH",
+      "YOGI"
+     ],
+     "article": [
+      "MODI",
+      "AMIT",
+      "SHAH"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Modi reportedly urged strengthening communication to counter Opposition narrative. Supported.",
+     "supported": true
+    },
+    "first_version": {
+     "clue": "Who reportedly said 'Garibi Hatao' was all Congress had offered the poor?",
+     "quote": "the opposition party had limited itself to the slogan of 'Garibi Hatao'",
+     "problems": {
+      "article": "a solver with the article had no answer",
+      "no_news": "a solver without any news guessed it first"
+     },
+     "ranks": {
+      "no_news": 1,
+      "headlines": 1,
+      "article": null
+     },
+     "guesses": {
+      "no_news": [
+       "MODI"
+      ],
+      "headlines": [
+       "MODI"
+      ],
+      "article": []
+     },
+     "fact_check": {
+      "check": "Article says Modi reportedly said Congress limited itself to 'Garibi Hatao' slogan; supported.",
+      "supported": true
+     }
+    }
+   },
+   {
+    "id": "NITIN-familiar",
+    "type": "familiar",
+    "answer": "NITIN",
+    "article_id": "A21",
+    "story_id": 14,
+    "full_name": "Nitin Nabin",
+    "clue": "First name of the BJP's national president",
+    "quote": "its national president, Nitin Nabin",
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "NITIN",
+      "RAJIV",
+      "SUNIL"
+     ],
+     "headlines": [
+      "NITIN",
+      "ASHOK",
+      "SUNIL"
+     ],
+     "article": [
+      "NITIN",
+      "AMITS",
+      "RAJNA",
+      "SHAHA",
+      "BHAJP"
+     ]
+    },
+    "fact_check": {
+     "check": "Article names BJP national president as Nitin Nabin; first name Nitin matches.",
+     "supported": true
+    }
+   },
+   {
+    "id": "NITIN-detail",
+    "type": "detail",
+    "answer": "NITIN",
+    "article_id": "A21",
+    "story_id": 14,
+    "full_name": "Nitin Nabin",
+    "clue": "Rajnath Singh's proposal handed committee-forming power to whom? First name, please",
+    "quote": "The proposal was moved by Defence Minister Rajnath Singh and received unanimous approval",
+    "rewritten": true,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "RAHUL",
+      "SONIA"
+     ],
+     "headlines": [
+      "LALIT",
+      "SONIA",
+      "RAHUL"
+     ],
+     "article": [
+      "NITIN"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says BJP authorised national president Nitin Nabin to form committees, proposed by Rajnath Singh. Supported.",
+     "supported": true
+    },
+    "first_version": {
+     "clue": "First name of the man cleared to form BJP's Central Election Committee",
+     "quote": "authorised its national president, Nitin Nabin, to constitute the party's Central Parliamentary Board, Central Election Committee",
+     "problems": {
+      "code": "uses the same fact as the other clue"
+     },
+     "ranks": {
+      "no_news": null,
+      "headlines": null,
+      "article": null
+     },
+     "guesses": {
+      "no_news": [],
+      "headlines": [],
+      "article": []
+     },
+     "fact_check": null
+    }
+   },
+   {
+    "id": "GOWDA-familiar",
+    "type": "familiar",
+    "answer": "GOWDA",
+    "article_id": "A24",
+    "story_id": 17,
+    "full_name": "H D Deve Gowda",
+    "clue": "Former Prime Minister who is the patriarch of the JD(S)",
+    "quote": "Former Prime Minister and JD(S) patriarch H D Deve Gowda",
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 4,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "DEVEG",
+      "HDDEV",
+      "KUMAR",
+      "GOWDA"
+     ],
+     "headlines": [
+      "GOWDA",
+      "DEVEG"
+     ],
+     "article": [
+      "GOWDA",
+      "HDDEV"
+     ]
+    },
+    "fact_check": {
+     "check": "Article calls H D Deve Gowda former PM and JD(S) patriarch; supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "GOWDA-detail",
+    "type": "detail",
+    "answer": "GOWDA",
+    "article_id": "A24",
+    "story_id": 17,
+    "full_name": "H D Deve Gowda",
+    "clue": "Who urged men to back women candidates at the JD(S) convention?",
+    "quote": "Gowda urged men to support women candidates",
+    "rewritten": true,
+    "problems": {
+     "no_news": "a solver without any news guessed it first"
+    },
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "GOWDA"
+     ],
+     "headlines": [
+      "GOWDA",
+      "KUMAR"
+     ],
+     "article": [
+      "GOWDA",
+      "KUMAR",
+      "DEVEG",
+      "HDKUM"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Deve Gowda urged men to support women candidates. Supported.",
+     "supported": true
+    },
+    "first_version": {
+     "clue": "Who wants around 14 women contesting Lok Sabha polls from Karnataka?",
+     "quote": "Gowda said around 14 women should contest the Lok Sabha elections from Karnataka",
+     "problems": {
+      "article": "a solver with the article had no answer"
+     },
+     "ranks": {
+      "no_news": null,
+      "headlines": 1,
+      "article": null
+     },
+     "guesses": {
+      "no_news": [
+       "PARTY"
+      ],
+      "headlines": [
+       "GOWDA"
+      ],
+      "article": []
+     },
+     "fact_check": {
+      "check": "Article says Gowda said around 14 women should contest Lok Sabha polls from Karnataka; supported.",
+      "supported": true
+     }
+    }
+   },
+   {
+    "id": "MAGADI-familiar",
+    "type": "familiar",
+    "answer": "MAGADI",
+    "article_id": "A24",
+    "story_id": 17,
+    "full_name": "",
+    "clue": "Bengaluru South district venue for the JD(S) women's event",
+    "quote": "event in Magadi, Bengaluru South district",
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [],
+     "headlines": [],
+     "article": [
+      "MAGADI",
+      "KANAKA",
+      "RAMNAG",
+      "BANGAL",
+      "ANEKAL"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says the event was held in Magadi, Bengaluru South district; supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "MAGADI-detail",
+    "type": "detail",
+    "answer": "MAGADI",
+    "article_id": "A24",
+    "story_id": 17,
+    "full_name": "",
+    "clue": "Kumaraswamy asked workers to groom women candidates while speaking where?",
+    "quote": "event in Magadi, Bengaluru South district, Union Minister H D Kumaraswamy asked party functionaries",
+    "rewritten": true,
+    "problems": {
+     "code": "uses the same fact as the other clue"
+    },
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": null
+    },
+    "guesses": {
+     "no_news": [],
+     "headlines": [],
+     "article": []
+    },
+    "fact_check": null,
+    "first_version": {
+     "clue": "Where did the Prime Minister's recorded message reach a women's gathering?",
+     "quote": "The event also featured a recorded message from Prime Minister Narendra Modi.",
+     "problems": {
+      "article": "a solver with the article guessed BHARAT first"
+     },
+     "ranks": {
+      "no_news": null,
+      "headlines": null,
+      "article": null
+     },
+     "guesses": {
+      "no_news": [
+       "MUMBAI",
+       "INDORE",
+       "NAGPUR"
+      ],
+      "headlines": [
+       "MUMBAI",
+       "UJJAIN"
+      ],
+      "article": [
+       "BHARAT"
+      ]
+     },
+     "fact_check": {
+      "check": "Article says the Prime Minister's recorded message featured at the Magadi event; supported.",
+      "supported": true
+     }
+    }
+   },
+   {
+    "id": "VEDANTA-familiar",
+    "type": "familiar",
+    "answer": "VEDANTA",
+    "article_id": "A25",
+    "story_id": 18,
+    "full_name": "Vedanta Group",
+    "clue": "Business house that has Anil Agarwal as its chairman",
+    "quote": "Vedanta Group Chairman Anil Agarwal",
+    "rewritten": true,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "VEDANTA"
+     ],
+     "headlines": [
+      "VEDANTA",
+      "KONKOLA"
+     ],
+     "article": [
+      "VEDANTA"
+     ]
+    },
+    "fact_check": {
+     "check": "Article identifies Anil Agarwal as Vedanta Group Chairman. Supported.",
+     "supported": true
+    },
+    "first_version": {
+     "clue": "Business group chaired by Anil Agarwal",
+     "quote": "Vedanta Group Chairman Anil Agarwal",
+     "problems": {
+      "code": "clue gives another part of the name (Group)"
+     },
+     "ranks": {
+      "no_news": null,
+      "headlines": null,
+      "article": null
+     },
+     "guesses": {
+      "no_news": [],
+      "headlines": [],
+      "article": []
+     },
+     "fact_check": null
+    }
+   },
+   {
+    "id": "VEDANTA-detail",
+    "type": "detail",
+    "answer": "VEDANTA",
+    "article_id": "A25",
+    "story_id": 18,
+    "full_name": "Vedanta Group",
+    "clue": "Whose ₹1 lakh crore plan eyes Bihar's Bhagalpur-Buxar region?",
+    "quote": "proposed investment of up to ₹1 lakh crore in a manufacturing facility in the Bhagalpur-Buxar region",
+    "rewritten": true,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [],
+     "headlines": [
+      "VEDANTA"
+     ],
+     "article": [
+      "VEDANTA",
+      "AGARWAL"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Vedanta plans ₹1 lakh crore investment in Bhagalpur-Buxar region. Supported.",
+     "supported": true
+    },
+    "first_version": {
+     "clue": "Which group plans to hunt for critical minerals near Gayaji?",
+     "quote": "He elaborated on Vedanta Group’s plans to explore critical metal mining opportunities near Gayaji",
+     "problems": {
+      "code": "clue gives another part of the name (Group)"
+     },
+     "ranks": {
+      "no_news": null,
+      "headlines": null,
+      "article": null
+     },
+     "guesses": {
+      "no_news": [],
+      "headlines": [],
+      "article": []
+     },
+     "fact_check": null
+    }
+   },
+   {
+    "id": "BIHAR-familiar",
+    "type": "familiar",
+    "answer": "BIHAR",
+    "article_id": "A25",
+    "story_id": 18,
+    "full_name": "",
+    "clue": "State where Samrat Choudhary is Chief Minister",
+    "quote": "with Chief Minister Samrat Choudhary",
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "BIHAR",
+      "ASSAM",
+      "TAMIL"
+     ],
+     "headlines": [
+      "BIHAR",
+      "ASSAM"
+     ],
+     "article": [
+      "BIHAR",
+      "ASSAM",
+      "ODISA"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Samrat Choudhary is Bihar Chief Minister; supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "BIHAR-detail",
+    "type": "detail",
+    "answer": "BIHAR",
+    "article_id": "A25",
+    "story_id": 18,
+    "full_name": "",
+    "clue": "Which state might get an IPL team, if a tycoon succeeds?",
+    "quote": "work towards developing an Indian Premier League (IPL) team for the state",
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 2,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "ASSAM",
+      "BIHAR"
+     ],
+     "headlines": [
+      "BIHAR",
+      "ASSAM"
+     ],
+     "article": [
+      "BIHAR",
+      "ASSAM"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Agarwal pitched for an IPL franchise for Bihar; supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "WHATSAPP-familiar",
+    "type": "familiar",
+    "answer": "WHATSAPP",
+    "article_id": "A26",
+    "story_id": 19,
+    "full_name": "",
+    "clue": "Messaging app that may stop working if you remove your SIM",
+    "quote": "If you remove or replace it, you may not be able to use WhatsApp.",
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "WHATSAPP",
+      "TELEGRAM"
+     ],
+     "headlines": [
+      "WHATSAPP",
+      "TELEGRAM"
+     ],
+     "article": [
+      "WHATSAPP",
+      "TELEGRAM"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says WhatsApp may stop working if SIM is removed; supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "WHATSAPP-detail",
+    "type": "detail",
+    "answer": "WHATSAPP",
+    "article_id": "A26",
+    "story_id": 19,
+    "full_name": "",
+    "clue": "Besides Arattai, which messaging app is testing SIM binding in India?",
+    "quote": "WhatsApp is rolling out a new SIM binding feature in India",
+    "rewritten": true,
+    "problems": {
+     "article": "a solver with the article guessed TELEGRAM first",
+     "no_news": "a solver without any news guessed it first"
+    },
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 3
+    },
+    "guesses": {
+     "no_news": [
+      "WHATSAPP",
+      "TELEGRAM",
+      "SNAPCHAT"
+     ],
+     "headlines": [
+      "WHATSAPP",
+      "TELEGRAM",
+      "SNAPCHAT"
+     ],
+     "article": [
+      "TELEGRAM",
+      "SNAPCHAT",
+      "WHATSAPP"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says WhatsApp is testing SIM binding in India alongside Arattai. Supported.",
+     "supported": true
+    },
+    "first_version": {
+     "clue": "Which app, oddly, carried on without a SIM during early testing?",
+     "quote": "even if you gave permission but did not have a SIM card installed, the app carried on",
+     "problems": {
+      "no_news": "a solver without any news guessed it first"
+     },
+     "ranks": {
+      "no_news": 1,
+      "headlines": 1,
+      "article": 1
+     },
+     "guesses": {
+      "no_news": [
+       "WHATSAPP",
+       "PHONEPAY",
+       "SIGNALIN",
+       "TELEGRAM"
+      ],
+      "headlines": [
+       "WHATSAPP",
+       "TELEGRAM",
+       "FACEBOOK",
+       "SNAPCHAT"
+      ],
+      "article": [
+       "WHATSAPP",
+       "TELEGRAM",
+       "SNAPCHAT"
+      ]
+     },
+     "fact_check": {
+      "check": "Article says WhatsApp was oddly still usable without SIM in early testing, so WHATSAPP fits.",
+      "supported": true
+     }
+    }
+   },
+   {
+    "id": "ARATTAI-familiar",
+    "type": "familiar",
+    "answer": "ARATTAI",
+    "article_id": "A26",
+    "story_id": 19,
+    "full_name": "",
+    "clue": "Not WhatsApp, but apparently testing the very same SIM check",
+    "quote": "Arattai is apparently testing the same SIM binding setup.",
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "SESSION",
+      "MESSAGE",
+      "NETWORK"
+     ],
+     "headlines": [
+      "BINDING"
+     ],
+     "article": [
+      "ARATTAI",
+      "JIOCHAT"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Arattai is testing the same SIM binding setup, but 'not WhatsApp' is fine; supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "ARATTAI-detail",
+    "type": "detail",
+    "answer": "ARATTAI",
+    "article_id": "A26",
+    "story_id": 19,
+    "full_name": "",
+    "clue": "On the list of apps facing SIM rules, it follows Snapchat",
+    "quote": "Snapchat\n- Arattai",
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [],
+     "headlines": [],
+     "article": [
+      "ARATTAI",
+      "JIOCHAT"
+     ]
+    },
+    "fact_check": {
+     "check": "Article lists Snapchat before Arattai, so Arattai follows Snapchat; supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "RAZORPAY-familiar",
+    "type": "familiar",
+    "answer": "RAZORPAY",
+    "article_id": "A28",
+    "story_id": 21,
+    "full_name": "",
+    "clue": "Fintech firm whose IPO papers foresee a digital lending boom",
+    "quote": "according to the fintech company's draft documents for an IPO",
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "MOBIKWIK"
+     ],
+     "headlines": [
+      "RAZORPAY"
+     ],
+     "article": [
+      "RAZORPAY",
+      "PHONEPAY",
+      "PAYTMKYC",
+      "CASHFREE",
+      "MOBIKWIK"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Razorpay's draft offer document projects digital lending growth; supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "RAZORPAY-detail",
+    "type": "detail",
+    "answer": "RAZORPAY",
+    "article_id": "A28",
+    "story_id": 21,
+    "full_name": "",
+    "clue": "Who expects QR-accepting merchants to reach 94-96 million by FY31?",
+    "quote": "to 94-96 million by FY31, according to Razorpay",
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "NPCIPAYM",
+      "RBICOUNT",
+      "UPIPAYMS",
+      "FINTECHX"
+     ],
+     "headlines": [
+      "RAZORPAY"
+     ],
+     "article": [
+      "RAZORPAY"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Razorpay projects QR-accepting merchants reaching 94-96 million by FY31; supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "IRAN-familiar",
+    "type": "familiar",
+    "answer": "IRAN",
+    "article_id": "A29",
+    "story_id": 22,
+    "full_name": "",
+    "clue": "Which country has barred shops from selling GTA 6?",
+    "quote": "Iranian authorities have banned the release and distribution of Grand Theft Auto VI",
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "IRAN",
+      "CHIN",
+      "NEPA",
+      "PERU"
+     ],
+     "headlines": [
+      "IRAN"
+     ],
+     "article": [
+      "IRAN",
+      "CUBA"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Iran banned GTA 6 release and retail distribution, not explicitly barring shops in a generic sense but retailers are covered; supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "IRAN-detail",
+    "type": "detail",
+    "answer": "IRAN",
+    "article_id": "A29",
+    "story_id": 22,
+    "full_name": "",
+    "clue": "Where did some gamers reportedly pay around USD 100 per copy?",
+    "quote": "Iranian gamers had already joined the global audience",
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [],
+     "headlines": [
+      "IRAN"
+     ],
+     "article": [
+      "IRAN"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says some Iranian gamers paid around USD 100 for a copy, in Iran context; supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "KHARGE-familiar",
+    "type": "familiar",
+    "answer": "KHARGE",
+    "article_id": "A30",
+    "story_id": 23,
+    "full_name": "Mallikarjun Kharge",
+    "clue": "Congress president who unveiled five guarantees for Punjab",
+    "quote": "Congress president Mallikarjun Kharge has announced five guarantees for Punjab",
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "KHARGE",
+      "SONIAG",
+      "MALLIK",
+      "PRIYAN"
+     ],
+     "headlines": [
+      "KHARGE",
+      "GANDHI"
+     ],
+     "article": [
+      "KHARGE",
+      "RAHULG",
+      "SONIAG",
+      "GANDHI"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Congress president Mallikarjun Kharge announced the five guarantees; supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "KHARGE-detail",
+    "type": "detail",
+    "answer": "KHARGE",
+    "article_id": "A30",
+    "story_id": 23,
+    "full_name": "Mallikarjun Kharge",
+    "clue": "Who alleged AAP handed its Rajya Sabha seats to wealthy businesspeople?",
+    "quote": "Kharge also questioned AAP's record on Dalit representation",
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [],
+     "headlines": [
+      "OPPOSN",
+      "AAPHOD"
+     ],
+     "article": [
+      "KHARGE",
+      "ARVIND"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Kharge alleged AAP gave all 10 Rajya Sabha seats to wealthy businesspeople. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "DEEPIKA-familiar",
+    "type": "familiar",
+    "answer": "DEEPIKA",
+    "article_id": "A14",
+    "story_id": 9,
+    "full_name": "Deepika Padukone",
+    "clue": "Besides Rani Mukerji and Suhana, which leading lady stars in 'King'?",
+    "quote": "King also stars Deepika Padukone, Anil Kapoor, and Rani Mukerji",
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "DEEPIKA",
+      "KATRINA"
+     ],
+     "headlines": [
+      "DEEPIKA",
+      "ANUSHKA"
+     ],
+     "article": [
+      "DEEPIKA",
+      "KAREENA"
+     ]
+    },
+    "fact_check": {
+     "check": "Article lists Deepika Padukone as a co-star of King alongside Rani Mukerji. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "DEEPIKA-detail",
+    "type": "detail",
+    "answer": "DEEPIKA",
+    "article_id": "A14",
+    "story_id": 9,
+    "full_name": "Deepika Padukone",
+    "clue": "Kareena Kapoor has a cameo in 'King'; which other actress stars?",
+    "quote": "King also stars Deepika Padukone, Anil Kapoor, and Rani Mukerji, apart from Kareena Kapoor",
+    "rewritten": true,
+    "problems": {
+     "code": "uses the same fact as the other clue"
+    },
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": null
+    },
+    "guesses": {
+     "no_news": [],
+     "headlines": [],
+     "article": []
+    },
+    "fact_check": null,
+    "first_version": {
+     "clue": "Named with Anil Kapoor among 'King' stars, ahead of Kareena's special appearance",
+     "quote": "Deepika Padukone, Anil Kapoor, and Rani Mukerji, apart from Kareena Kapoor in a special appearance",
+     "problems": {
+      "code": "uses the same fact as the other clue"
+     },
+     "ranks": {
+      "no_news": null,
+      "headlines": null,
+      "article": null
+     },
+     "guesses": {
+      "no_news": [],
+      "headlines": [],
+      "article": []
+     },
+     "fact_check": null
+    }
+   }
+  ]
+ },
+ "puzzle": {
+  "puzzle_id": "TEST-DATA-2026-12-20",
+  "news_date": "2026-12-20",
+  "grid": [
+   "#T##K#M##",
+   "#E##O#A#D",
+   "#N#KHARGE",
+   "#D##L#V#E",
+   "DUBAI#E#P",
+   "#L####L#I",
+   "#K######K",
+   "#A##GOWDA",
+   "IRAN#####"
+  ],
+  "words": [
+   {
+    "id": "1D",
+    "direction": "down",
+    "row": 1,
+    "col": 2,
+    "answer": "TENDULKAR",
+    "clue": "Batting great with a towering 51 Test centuries",
+    "topic": "sports",
+    "source": {
+     "title": "Joe Root will ‘100 percent’ surpass Sachin Tendulkar's Test record: James Anderson says England captain can do it in ‘next 18 months’",
+     "url": "https://www.hindustantimes.com/cricket/joe-root-will-100-percent-surpass-sachin-tendulkars-test-record-james-anderson-says-england-captain-can-do-it-in-next-18-months-101797743541782-amp.html",
+     "published_date": "2026-12-20"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 1,
+    "col": 5,
+    "answer": "KOHLI",
+    "clue": "Who helped captain Gill add an unbroken 273 in Ahmedabad?",
+    "topic": "sports",
+    "source": {
+     "title": "Character, conviction: Gambhir breaks silence after ODI series win over Sri Lanka",
+     "url": "https://www.cnbctv18.com/sports/character-conviction-gambhir-breaks-silence-after-odi-series-win-over-sri-lanka-20057658.htm",
+     "published_date": "2026-12-20"
+    }
+   },
+   {
+    "id": "3D",
+    "direction": "down",
+    "row": 1,
+    "col": 7,
+    "answer": "MARVEL",
+    "clue": "Studio whose cinematic universe brings the Avengers to the big screen",
+    "topic": "entertainment",
+    "source": {
+     "title": "'Avengers: Doomsday' becomes fastest English film to hit ₹150 crore net in India, crosses ₹300 crore overall",
+     "url": "https://www.cnbctv18.com/entertainment/avengers-doomsday-becomes-fastest-english-film-to-hit-rs-150-crore-net-in-india-crosses-%e2%82%b9300-crore-overall-20057660.htm",
+     "published_date": "2026-12-20"
+    }
+   },
+   {
+    "id": "4D",
+    "direction": "down",
+    "row": 2,
+    "col": 9,
+    "answer": "DEEPIKA",
+    "clue": "Besides Rani Mukerji and Suhana, which leading lady stars in 'King'?",
+    "topic": "entertainment",
+    "source": {
+     "title": "King trailer lights up Burj Khalifa as film's cast descends on Dubai, Shah Rukh Khan strikes his signature pose at world’s tallest building",
+     "url": "https://www.hindustantimes.com/entertainment/bollywood/king-trailer-lights-up-burj-khalifa-cast-descends-on-dubai-shah-rukh-khan-strikes-his-signature-pose-suhana-khan-abhishek-bachchan-jaideep-ahlawat-101797733644856-amp.html",
+     "published_date": "2026-12-20"
+    }
+   },
+   {
+    "id": "5A",
+    "direction": "across",
+    "row": 3,
+    "col": 4,
+    "answer": "KHARGE",
+    "clue": "Who alleged AAP handed its Rajya Sabha seats to wealthy businesspeople?",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Congress Announces Five Guarantees For Punjab, Promises Free Electricity And Interest-Free Loan",
+     "url": "https://news.abplive.com/elections/punjab-assembly-elections-2027-congress-announces-five-guarantees-for-punjab-promises-free-electricity-and-interest-free-loans-1880970",
+     "published_date": "2026-12-20"
+    }
+   },
+   {
+    "id": "6A",
+    "direction": "across",
+    "row": 5,
+    "col": 1,
+    "answer": "DUBAI",
+    "clue": "City where India's young women successfully defended their Asia Cup crown",
+    "topic": "sports",
+    "source": {
+     "title": "Mohsin Naqvi faces another snub as India U19 women refuse to accept Asia Cup trophy after beating Sri Lanka in final",
+     "url": "https://www.hindustantimes.com/cricket/mohsin-naqvi-faces-another-snub-as-india-u19-women-refuse-to-accept-asia-cup-trophy-after-beating-sri-lanka-in-final-101797773624613.html",
+     "published_date": "2026-12-20"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 8,
+    "col": 5,
+    "answer": "GOWDA",
+    "clue": "Former Prime Minister who is the patriarch of the JD(S)",
+    "topic": "current_affairs",
+    "source": {
+     "title": "JD(S) promises to field women in 90 constituencies during Karnataka Assembly polls",
+     "url": "https://www.cnbctv18.com/india/politics/jds-promises-to-field-women-in-90-constituencies-during-karnataka-assembly-polls-20057696.htm",
+     "published_date": "2026-12-20"
+    }
+   },
+   {
+    "id": "8A",
+    "direction": "across",
+    "row": 9,
+    "col": 1,
+    "answer": "IRAN",
+    "clue": "Where did some gamers reportedly pay around USD 100 per copy?",
+    "topic": "current_affairs",
+    "source": {
+     "title": "GTA 6 faces ban in Iran over violence and adult content; here's what happened - India TV News",
+     "url": "https://www.indiatvnews.com/technology/news/gta-6-faces-ban-in-iran-over-violence-and-adult-content-here-s-what-happened-2026-12-20-1062380",
+     "published_date": "2026-12-20"
+    }
+   }
+  ]
+ },
+ "games": [
+  {
+   "persona": "sports_fan",
+   "stop_reason": "no clue left to try",
+   "words_solved": 7,
+   "status": {
+    "1D": "solved",
+    "2D": "solved",
+    "3D": "solved",
+    "4D": "solved",
+    "5A": "missed",
+    "6A": "solved",
+    "7A": "solved",
+    "8A": "solved"
+   },
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "TENDULKAR",
+     "correct": true,
+     "letters_before": ".........",
+     "reason": "Sachin Tendulkar has 51 Test centuries; 9 letters fits TENDULKAR.",
+     "answers": [
+      "Sachin Tendulkar"
+     ],
+     "clue_asked_for": "1D"
+    },
+    {
+     "word": "2D",
+     "guess": "KOHLI",
+     "correct": true,
+     "letters_before": ".....",
+     "reason": "Article says Shubman Gill and Virat Kohli put on unbroken 273 stand; Kohli fits 5 letters.",
+     "answers": [
+      "Kohli"
+     ],
+     "clue_asked_for": "2D"
+    },
+    {
+     "word": "3D",
+     "guess": "MARVEL",
+     "correct": true,
+     "letters_before": "......",
+     "reason": "Avengers studio is Marvel, six letters fits the grid pattern.",
+     "answers": [
+      "Marvel"
+     ],
+     "clue_asked_for": "3D"
+    },
+    {
+     "word": "6A",
+     "guess": "DUBAI",
+     "correct": true,
+     "letters_before": ".U..I",
+     "reason": "Articles say India U19 women defended Asia Cup in Dubai; grid needs 5 letters with U at position 2 and I at position 5, so the answer is DUBAI.",
+     "answers": [
+      "Dubai"
+     ],
+     "clue_asked_for": "6A"
+    },
+    {
+     "word": "7A",
+     "guess": "GOWDA",
+     "correct": true,
+     "letters_before": ".....",
+     "reason": "Former PM and JD(S) patriarch is H.D. Deve Gowda; 5 letters fits DEVEGOWDA? Shorter form DEVE needs 5 letters: DEVEG... best fit from news is Deve Gowda; 5-letter answer GOWDA.",
+     "answers": [
+      "GOWDA",
+      "Deve Gowda"
+     ],
+     "clue_asked_for": "7A"
+    },
+    {
+     "word": "8A",
+     "guess": "IRAN",
+     "correct": true,
+     "letters_before": ".R..",
+     "reason": "Articles mention GTA 6 banned in Iran; 4-letter answer with R in second position fits Iran.",
+     "answers": [
+      "Iran"
+     ],
+     "clue_asked_for": "8A"
+    },
+    {
+     "word": "4D",
+     "guess": "DEEPIKA",
+     "correct": true,
+     "letters_before": "......A",
+     "reason": "King stars Shah Rukh Khan, Suhana, Rani Mukerji and Abhishek Bachchan; the other leading lady is Deepika Padukone.",
+     "answers": [
+      "Deepika Padukone"
+     ],
+     "clue_asked_for": "4D"
+    },
+    {
+     "word": "5A",
+     "guess": "",
+     "correct": false,
+     "letters_before": ".H.R.E",
+     "reason": "Six letters, pattern _H_R_E; Indian political news shows Congress/opposition alleging AAP sold Rajya Sabha seats, so AAP-related rival party answers fit poorly; BJP is three letters.",
+     "answers": [
+      "BJP",
+      "CONGRESS",
+      "SHAHRUKH"
+     ],
+     "clue_asked_for": "5A"
+    }
+   ],
+   "solved_by_topic": {
+    "sports": [
+     3,
+     3
+    ],
+    "entertainment": [
+     2,
+     2
+    ],
+    "current_affairs": [
+     2,
+     3
+    ]
+   },
+   "game": "sports_fan, game 1",
+   "cost_usd": 0.003574,
+   "seconds": 12.3
+  },
+  {
+   "persona": "sports_fan",
+   "stop_reason": "no clue left to try",
+   "words_solved": 7,
+   "status": {
+    "1D": "solved",
+    "2D": "solved",
+    "3D": "solved",
+    "4D": "solved",
+    "5A": "missed",
+    "6A": "solved",
+    "7A": "solved",
+    "8A": "solved"
+   },
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "TENDULKAR",
+     "correct": true,
+     "letters_before": ".........",
+     "reason": "Batting great with 51 Test centuries is Sachin Tendulkar, from the Root article.",
+     "answers": [
+      "Sachin Tendulkar"
+     ],
+     "clue_asked_for": "1D"
+    },
+    {
+     "word": "2D",
+     "guess": "KOHLI",
+     "correct": true,
+     "letters_before": ".....",
+     "reason": "Article says Shubman Gill and Virat Kohli put on unbroken 273 stand; Kohli fits 5 letters.",
+     "answers": [
+      "Kohli"
+     ],
+     "clue_asked_for": "2D"
+    },
+    {
+     "word": "6A",
+     "guess": "DUBAI",
+     "correct": true,
+     "letters_before": ".U..I",
+     "reason": "Articles say India U-19 women defended Asia Cup title in Dubai; pattern 1:_ 2:U 3:_ 4:_ 5:I fits DUBAI.",
+     "answers": [
+      "Dubai"
+     ],
+     "clue_asked_for": "6A"
+    },
+    {
+     "word": "8A",
+     "guess": "IRAN",
+     "correct": true,
+     "letters_before": ".R..",
+     "reason": "Article says GTA 6 faces ban in Iran; gamers paying ~USD 100 per copy points to a country; pattern _R__ fits IRAN.",
+     "answers": [
+      "IRAN"
+     ],
+     "clue_asked_for": "8A"
+    },
+    {
+     "word": "3D",
+     "guess": "MARVEL",
+     "correct": true,
+     "letters_before": "......",
+     "reason": "Avengers films come from Marvel Studios, which fits 6 letters with M at position 1 unknown; grid shows letters at rows 1-6 col 7.",
+     "answers": [
+      "Marvel Studios",
+      "Marvel"
+     ],
+     "clue_asked_for": "3D"
+    },
+    {
+     "word": "7A",
+     "guess": "GOWDA",
+     "correct": true,
+     "letters_before": ".....",
+     "reason": "JD(S) patriarch and former PM in Indian news is H.D. Deve Gowda, 5 letters fits DEVEGOWDA? No; answer is Deve Gowda's surname within 5 letters: GOWDA.",
+     "answers": [
+      "GOWDA",
+      "DEVEGOWDA"
+     ],
+     "clue_asked_for": "7A"
+    },
+    {
+     "word": "4D",
+     "guess": "DEEPIKA",
+     "correct": true,
+     "letters_before": "......A",
+     "reason": "King is a Shah Rukh Khan film; leading lady besides Rani and Suhana is likely Deepika Padukone.",
+     "answers": [
+      "Deepika Padukone",
+      "Deepika"
+     ],
+     "clue_asked_for": "4D"
+    },
+    {
+     "word": "5A",
+     "guess": "",
+     "correct": false,
+     "letters_before": ".H.R.E",
+     "reason": "Clue asks about AAP Rajya Sabha seats allegedly given to wealthy businesspeople; pattern 6 letters H at 2, R at 4, E at 6 suggests CHADHA? Unsure; likely Bhagwant or Kejriwal-type name; best guess 'Shreshta'.",
+     "answers": [
+      "Sanjay Singh",
+      "Kejriwal",
+      "Bhagwant Mann"
+     ],
+     "clue_asked_for": "5A"
+    }
+   ],
+   "solved_by_topic": {
+    "sports": [
+     3,
+     3
+    ],
+    "entertainment": [
+     2,
+     2
+    ],
+    "current_affairs": [
+     2,
+     3
+    ]
+   },
+   "game": "sports_fan, game 2",
+   "cost_usd": 0.001935,
+   "seconds": 11.2
+  },
+  {
+   "persona": "sports_fan",
+   "stop_reason": "no clue left to try",
+   "words_solved": 7,
+   "status": {
+    "1D": "solved",
+    "2D": "solved",
+    "3D": "solved",
+    "4D": "solved",
+    "5A": "missed",
+    "6A": "solved",
+    "7A": "solved",
+    "8A": "solved"
+   },
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "TENDULKAR",
+     "correct": true,
+     "letters_before": ".........",
+     "reason": "Tendulkar has 51 Test centuries; answer is his name, 9 letters.",
+     "answers": [
+      "Sachin Tendulkar"
+     ],
+     "clue_asked_for": "1D"
+    },
+    {
+     "word": "2D",
+     "guess": "KOHLI",
+     "correct": true,
+     "letters_before": ".....",
+     "reason": "Captain Gill's unbroken 273 partnership in Ahmedabad was with Virat Kohli, five letters.",
+     "answers": [
+      "Kohli"
+     ],
+     "clue_asked_for": "2D"
+    },
+    {
+     "word": "3D",
+     "guess": "MARVEL",
+     "correct": true,
+     "letters_before": "......",
+     "reason": "Marvel Studios makes the Avengers films; six letters fit with grid pattern.",
+     "answers": [
+      "MARVEL"
+     ],
+     "clue_asked_for": "3D"
+    },
+    {
+     "word": "6A",
+     "guess": "DUBAI",
+     "correct": true,
+     "letters_before": ".U..I",
+     "reason": "Articles say India U19 women defended Asia Cup title in Dubai; 5 letters with U at position 2 and I at 5 fits Dubai? No, DUBAI has I at 5 and U at 2.",
+     "answers": [
+      "Dubai"
+     ],
+     "clue_asked_for": "6A"
+    },
+    {
+     "word": "8A",
+     "guess": "IRAN",
+     "correct": true,
+     "letters_before": ".R..",
+     "reason": "Article says GTA 6 faces ban in Iran; 4 letters with R in second place suggests IRAN.",
+     "answers": [
+      "Iran"
+     ],
+     "clue_asked_for": "8A"
+    },
+    {
+     "word": "4D",
+     "guess": "DEEPIKA",
+     "correct": true,
+     "letters_before": ".......",
+     "reason": "King is Shah Rukh Khan film; lead actress alongside Rani and Suhana is Deepika Padukone",
+     "answers": [
+      "Deepika Padukone"
+     ],
+     "clue_asked_for": "4D"
+    },
+    {
+     "word": "7A",
+     "guess": "GOWDA",
+     "correct": true,
+     "letters_before": "....A",
+     "reason": "Former PM and JD(S) patriarch is H.D. Deve Gowda; the 5-letter grid pattern ends in A, fitting DEVEGOWDA is too long, so answer is GOWDA-style surname fitting pattern.",
+     "answers": [
+      "Deve Gowda"
+     ],
+     "clue_asked_for": "7A"
+    },
+    {
+     "word": "5A",
+     "guess": "",
+     "correct": false,
+     "letters_before": ".H.R.E",
+     "reason": "Grid pattern _H_RE; no article states the accuser, so I guess a common politician name.",
+     "answers": [
+      "Sanjay Singh",
+      "Harsh Mander",
+      "Congress"
+     ],
+     "clue_asked_for": "5A"
+    }
+   ],
+   "solved_by_topic": {
+    "sports": [
+     3,
+     3
+    ],
+    "entertainment": [
+     2,
+     2
+    ],
+    "current_affairs": [
+     2,
+     3
+    ]
+   },
+   "game": "sports_fan, game 3",
+   "cost_usd": 0.001864,
+   "seconds": 9.6
+  },
+  {
+   "persona": "entertainment_fan",
+   "stop_reason": "no clue left to try",
+   "words_solved": 6,
+   "status": {
+    "1D": "solved",
+    "2D": "missed",
+    "3D": "solved",
+    "4D": "solved",
+    "5A": "missed",
+    "6A": "solved",
+    "7A": "solved",
+    "8A": "solved"
+   },
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "TENDULKAR",
+     "correct": true,
+     "letters_before": ".........",
+     "reason": "Sachin Tendulkar holds 51 Test centuries; this is the batting great in the articles.",
+     "answers": [
+      "Sachin Tendulkar"
+     ],
+     "clue_asked_for": "1D"
+    },
+    {
+     "word": "2D",
+     "guess": "RAHUL",
+     "correct": false,
+     "letters_before": ".....",
+     "reason": "Gill's 273 unbroken innings in Ahmedabad; the partner who helped add it is a 5-letter name, likely the non-striker from news.",
+     "answers": [
+      "Rahul"
+     ],
+     "clue_asked_for": "2D"
+    },
+    {
+     "word": "3D",
+     "guess": "MARVEL",
+     "correct": true,
+     "letters_before": "......",
+     "reason": "Studio behind Avengers is Marvel; 6 letters fits MARVEL.",
+     "answers": [
+      "MARVEL"
+     ],
+     "clue_asked_for": "3D"
+    },
+    {
+     "word": "4D",
+     "guess": "DEEPIKA",
+     "correct": true,
+     "letters_before": ".......",
+     "reason": "Article says King stars Deepika Padukone alongside Rani Mukerji and Suhana.",
+     "answers": [
+      "Deepika Padukone"
+     ],
+     "clue_asked_for": "4D"
+    },
+    {
+     "word": "8A",
+     "guess": "IRAN",
+     "correct": true,
+     "letters_before": ".R..",
+     "reason": "Gamers paying around USD 100 per copy relates to GTA 6 news, which mentions Iran ban; answer likely IRAN.",
+     "answers": [
+      "IRAN"
+     ],
+     "clue_asked_for": "8A"
+    },
+    {
+     "word": "6A",
+     "guess": "DUBAI",
+     "correct": true,
+     "letters_before": ".U...",
+     "reason": "Articles say India U19 women beat Sri Lanka in the Asia Cup final; city not stated, so I recall Dubai as the 5-letter city match.",
+     "answers": [
+      "DUBAI"
+     ],
+     "clue_asked_for": "6A"
+    },
+    {
+     "word": "2D",
+     "guess": "",
+     "correct": false,
+     "letters_before": "....I",
+     "reason": "Unbroken 273 at Ahmedabad: Gill's partner, 5 letters ending in I, likely Gill's Test/ODI partner from India news.",
+     "answers": [
+      "Jadeja",
+      "Rahul",
+      "Pant"
+     ],
+     "clue_asked_for": "2D"
+    },
+    {
+     "word": "7A",
+     "guess": "GOWDA",
+     "correct": true,
+     "letters_before": "....A",
+     "reason": "JD(S) patriarch, former PM is H.D. Deve Gowda; five letters ending in A fits DEVEGOWDA? Trying DEVGOWDA-length mismatch; best known name fitting 5 letters is DEVEG? Choosing Gowda-related answer GOWDA is 5 letters ending A.",
+     "answers": [
+      "GOWDA",
+      "DEVEGOWDA",
+      "DEVEGOWDA"
+     ],
+     "clue_asked_for": "7A"
+    },
+    {
+     "word": "5A",
+     "guess": "",
+     "correct": false,
+     "letters_before": "...R.E",
+     "reason": "Pattern _ _ _ R _ E; unknown news on AAP Rajya Sabha allegation; no confident answer.",
+     "answers": [],
+     "clue_asked_for": "5A"
+    }
+   ],
+   "solved_by_topic": {
+    "sports": [
+     2,
+     3
+    ],
+    "entertainment": [
+     2,
+     2
+    ],
+    "current_affairs": [
+     2,
+     3
+    ]
+   },
+   "game": "entertainment_fan, game 1",
+   "cost_usd": 0.004201,
+   "seconds": 18.7
+  },
+  {
+   "persona": "entertainment_fan",
+   "stop_reason": "no clue left to try",
+   "words_solved": 7,
+   "status": {
+    "1D": "solved",
+    "2D": "solved",
+    "3D": "solved",
+    "4D": "solved",
+    "5A": "missed",
+    "6A": "solved",
+    "7A": "solved",
+    "8A": "solved"
+   },
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "IRAN",
+     "correct": true,
+     "letters_before": "....",
+     "reason": "Gaming and GTA 6 news: Iran ban; 4 letters, a country, Iran fits the blocked-game story.",
+     "answers": [
+      "Iran"
+     ],
+     "clue_asked_for": "8A"
+    },
+    {
+     "word": "6A",
+     "guess": "DUBAI",
+     "correct": true,
+     "letters_before": ".....",
+     "reason": "Asia Cup U19 women's final was played in Kuala Lumpur, Malaysia, not India; the 5-letter city fits.",
+     "answers": [
+      "DUBAI",
+      "DHAKA",
+      "DELHI"
+     ],
+     "clue_asked_for": "6A"
+    },
+    {
+     "word": "1D",
+     "guess": "TENDULKAR",
+     "correct": true,
+     "letters_before": "....U...R",
+     "reason": "Batting great with 51 Test centuries is Sachin Tendulkar, fitting the 9-letter pattern ending in R.",
+     "answers": [
+      "Sachin Tendulkar"
+     ],
+     "clue_asked_for": "1D"
+    },
+    {
+     "word": "7A",
+     "guess": "GOWDA",
+     "correct": true,
+     "letters_before": ".....",
+     "reason": "Former PM and JD(S) patriarch is H.D. Deve Gowda; 5 letters fits DEVEGOWDA? Shorter: 'Deve Gowda' is 10, so use 'Gowda' 5 letters? I'll answer the known name.",
+     "answers": [
+      "Gowda"
+     ],
+     "clue_asked_for": "7A"
+    },
+    {
+     "word": "5A",
+     "guess": "SANJAY",
+     "correct": false,
+     "letters_before": "......",
+     "reason": "Article on Gambhir and Sri Lanka unrelated; AAP Rajya Sabha seats allegation not in news; guessing a name fitting 6 letters: Kejriwal is 8, so low confidence.",
+     "answers": [
+      "Sanjay Singh"
+     ],
+     "clue_asked_for": "5A"
+    },
+    {
+     "word": "4D",
+     "guess": "DEEPIKA",
+     "correct": true,
+     "letters_before": "......A",
+     "reason": "Article names Deepika Padukone as King's leading lady; 7 letters ending in A fits DEEPIKA.",
+     "answers": [
+      "Deepika Padukone"
+     ],
+     "clue_asked_for": "4D"
+    },
+    {
+     "word": "2D",
+     "guess": "KOHLI",
+     "correct": true,
+     "letters_before": "....I",
+     "reason": "Gill's unbroken double-century partner; 5 letters ending in I, likely Sundar? no. Guessing Rahul? Uncertain, Gill's Ahmedabad partner.",
+     "answers": [
+      "Shubman",
+      "Rahul",
+      "Kohli"
+     ],
+     "clue_asked_for": "2D"
+    },
+    {
+     "word": "3D",
+     "guess": "MARVEL",
+     "correct": true,
+     "letters_before": "......",
+     "reason": "Marvel Studios produced Avengers; six letters fits MARVEL.",
+     "answers": [
+      "MARVEL"
+     ],
+     "clue_asked_for": "3D"
+    },
+    {
+     "word": "5A",
+     "guess": "",
+     "correct": false,
+     "letters_before": ".H.R.E",
+     "reason": "Pattern 6 letters with H at 2 and R at 4, E at 6; Indian politics, AAP critic like Kejriwal or Sanjay Singh.",
+     "answers": [
+      "SWAMY",
+      "KEJRIWAL",
+      "SANJAY"
+     ],
+     "clue_asked_for": "5A"
+    }
+   ],
+   "solved_by_topic": {
+    "sports": [
+     3,
+     3
+    ],
+    "entertainment": [
+     2,
+     2
+    ],
+    "current_affairs": [
+     2,
+     3
+    ]
+   },
+   "game": "entertainment_fan, game 2",
+   "cost_usd": 0.00233,
+   "seconds": 18.1
+  },
+  {
+   "persona": "entertainment_fan",
+   "stop_reason": "no clue left to try",
+   "words_solved": 7,
+   "status": {
+    "1D": "solved",
+    "2D": "solved",
+    "3D": "solved",
+    "4D": "solved",
+    "5A": "missed",
+    "6A": "solved",
+    "7A": "solved",
+    "8A": "solved"
+   },
+   "attempts": [
+    {
+     "word": "3D",
+     "guess": "MARVEL",
+     "correct": true,
+     "letters_before": "......",
+     "reason": "Studio with the Avengers cinematic universe is Marvel; six letters fits MARVEL.",
+     "answers": [
+      "Marvel"
+     ],
+     "clue_asked_for": "3D"
+    },
+    {
+     "word": "1D",
+     "guess": "TENDULKAR",
+     "correct": true,
+     "letters_before": ".........",
+     "reason": "Batting great with 51 Test centuries, from Indian cricket news: Sachin Tendulkar matches 9 letters.",
+     "answers": [
+      "Sachin Tendulkar",
+      "Virat Kohli",
+      "Joe Root"
+     ],
+     "clue_asked_for": "1D"
+    },
+    {
+     "word": "4D",
+     "guess": "DEEPIKA",
+     "correct": true,
+     "letters_before": ".......",
+     "reason": "Deepika Padukone is named in the King article as a co-star alongside Rani Mukerji and Suhana.",
+     "answers": [
+      "Deepika Padukone"
+     ],
+     "clue_asked_for": "4D"
+    },
+    {
+     "word": "6A",
+     "guess": "DUBAI",
+     "correct": true,
+     "letters_before": ".U...",
+     "reason": "India U19 women's Asia Cup final win and trophy refusal; city is likely Kuala Lumpur or Dubai, pattern 5 letters with U at position 2",
+     "answers": [
+      "Dubai",
+      "Kolkata",
+      "Mumbai"
+     ],
+     "clue_asked_for": "6A"
+    },
+    {
+     "word": "2D",
+     "guess": "KOHLI",
+     "correct": true,
+     "letters_before": "....I",
+     "reason": "Articles on Gill's unbeaten 273 mention a partner; 5 letters ending in I, likely Jadeja? Not in articles; best guess from cricket knowledge.",
+     "answers": [
+      "Jadeja",
+      "Rahul",
+      "Kohli"
+     ],
+     "clue_asked_for": "2D"
+    },
+    {
+     "word": "8A",
+     "guess": "IRAN",
+     "correct": true,
+     "letters_before": ".R..",
+     "reason": "Iran ban on GTA 6 article; gamers paying around USD 100 suggests the black market in Iran or Pakistan; 4 letters ending in R? Pattern _R__ fits IRAN? IRAN is I-R-A-N, letter2 R, matches.",
+     "answers": [
+      "IRAN"
+     ],
+     "clue_asked_for": "8A"
+    },
+    {
+     "word": "7A",
+     "guess": "GOWDA",
+     "correct": true,
+     "letters_before": "....A",
+     "reason": "JD(S) patriarch is former PM H.D. Deve Gowda, five letters ending in A.",
+     "answers": [
+      "DEVEGOWDA",
+      "DEVE GOWDA",
+      "GOWDA"
+     ],
+     "clue_asked_for": "7A"
+    },
+    {
+     "word": "5A",
+     "guess": "",
+     "correct": false,
+     "letters_before": ".H.R.E",
+     "reason": "Grid pattern 1:_ 2:H 3:_ 4:R 5:_ 6:E; a 6-letter name of a politician, Sharma-style guess from news context.",
+     "answers": [
+      "CHADHA",
+      "SHARMA",
+      "KEJRIWAL"
+     ],
+     "clue_asked_for": "5A"
+    }
+   ],
+   "solved_by_topic": {
+    "sports": [
+     3,
+     3
+    ],
+    "entertainment": [
+     2,
+     2
+    ],
+    "current_affairs": [
+     2,
+     3
+    ]
+   },
+   "game": "entertainment_fan, game 3",
+   "cost_usd": 0.002078,
+   "seconds": 18.1
+  },
+  {
+   "persona": "current_affairs_fan",
+   "stop_reason": "no clue left to try",
+   "words_solved": 7,
+   "status": {
+    "1D": "solved",
+    "2D": "missed",
+    "3D": "solved",
+    "4D": "solved",
+    "5A": "solved",
+    "6A": "solved",
+    "7A": "solved",
+    "8A": "solved"
+   },
+   "attempts": [
+    {
+     "word": "4D",
+     "guess": "DEEPIKA",
+     "correct": true,
+     "letters_before": ".......",
+     "reason": "Film 'King' cast; Rani Mukerji and Suhana are named, leading lady is likely Deepika Padukone (7 letters).",
+     "answers": [
+      "Deepika Padukone",
+      "Deepika"
+     ],
+     "clue_asked_for": "4D"
+    },
+    {
+     "word": "1D",
+     "guess": "TENDULKAR",
+     "correct": true,
+     "letters_before": ".........",
+     "reason": "Nine-letter batting great with 51 Test centuries is Sachin Tendulkar, widely known; fits 9 letters.",
+     "answers": [
+      "Sachin Tendulkar",
+      "Tendulkar",
+      "Sunil Gavaskar"
+     ],
+     "clue_asked_for": "1D"
+    },
+    {
+     "word": "6A",
+     "guess": "DUBAI",
+     "correct": true,
+     "letters_before": ".U...",
+     "reason": "Asia Cup U19 women's final was played in Dubai; the grid pattern fits 5 letters ending in U at position 2.",
+     "answers": [
+      "Dubai",
+      "Colombo",
+      "Mumbai"
+     ],
+     "clue_asked_for": "6A"
+    },
+    {
+     "word": "7A",
+     "guess": "GOWDA",
+     "correct": true,
+     "letters_before": "....A",
+     "reason": "Article says JD(S) patriarch H D Deve Gowda, former PM; 5 letters ending in A fits DEVEGOWDA? No, grid needs 5 letters: DEVE... Deve Gowda is 10; answer likely short form GOWDA (5 letters ending A).",
+     "answers": [
+      "GOWDA",
+      "DEVE"
+     ],
+     "clue_asked_for": "7A"
+    },
+    {
+     "word": "8A",
+     "guess": "IRAN",
+     "correct": true,
+     "letters_before": ".R..",
+     "reason": "Iranian gamers reportedly paid around USD 100 for GTA 6, per the Iran ban article; 4 letters ending in R at position 2.",
+     "answers": [
+      "IRAN"
+     ],
+     "clue_asked_for": "8A"
+    },
+    {
+     "word": "5A",
+     "guess": "KHARGE",
+     "correct": true,
+     "letters_before": ".....E",
+     "reason": "Article says Kharge alleged AAP gave Rajya Sabha seats to wealthy businesspeople; the answer is a 6-letter name ending in E.",
+     "answers": [
+      "KHARGE"
+     ],
+     "clue_asked_for": "5A"
+    },
+    {
+     "word": "2D",
+     "guess": "",
+     "correct": false,
+     "letters_before": "..H.I",
+     "reason": "Gill's unbroken 273 in Ahmedabad fits a fan's cricket knowledge; 5 letters with H in position 3 suggests SHAHI? Best guess: Shubman's partner is unknown, so offering likely cricket names.",
+     "answers": [
+      "SHAHI",
+      "ISHAN",
+      "RAHUL"
+     ],
+     "clue_asked_for": "2D"
+    },
+    {
+     "word": "3D",
+     "guess": "MARVEL",
+     "correct": true,
+     "letters_before": "..R...",
+     "reason": "Avengers films come from Marvel Studios; the word fits six letters with R third.",
+     "answers": [
+      "MARVEL",
+      "MARVEL STUDIOS"
+     ],
+     "clue_asked_for": "3D"
+    }
+   ],
+   "solved_by_topic": {
+    "sports": [
+     2,
+     3
+    ],
+    "entertainment": [
+     2,
+     2
+    ],
+    "current_affairs": [
+     3,
+     3
+    ]
+   },
+   "game": "current_affairs_fan, game 1",
+   "cost_usd": 0.003947,
+   "seconds": 13.6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "stop_reason": "no clue left to try",
+   "words_solved": 7,
+   "status": {
+    "1D": "solved",
+    "2D": "missed",
+    "3D": "solved",
+    "4D": "solved",
+    "5A": "solved",
+    "6A": "solved",
+    "7A": "solved",
+    "8A": "solved"
+   },
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "DUBAI",
+     "correct": true,
+     "letters_before": ".....",
+     "reason": "Asia Cup U19 women's final was played in Kuala Lumpur; 5 letters at row 5 column 1, pattern fits",
+     "answers": [
+      "Dubai",
+      "Colombo",
+      "Kolkata"
+     ],
+     "clue_asked_for": "6A"
+    },
+    {
+     "word": "1D",
+     "guess": "",
+     "correct": false,
+     "letters_before": "....U....",
+     "reason": "Tendulkar's 100 international centuries; 51 Test centuries is Joe Root's record context, Root named in news.",
+     "answers": [
+      "Joe Root"
+     ],
+     "clue_asked_for": "1D"
+    },
+    {
+     "word": "8A",
+     "guess": "IRAN",
+     "correct": true,
+     "letters_before": "....",
+     "reason": "Article says Iranian gamers paid around USD 100 per copy; 4 letters and DUBAI already placed in grid.",
+     "answers": [
+      "Iran",
+      "Dubai",
+      "Iraq"
+     ],
+     "clue_asked_for": "8A"
+    },
+    {
+     "word": "5A",
+     "guess": "KHARGE",
+     "correct": true,
+     "letters_before": "......",
+     "reason": "Article: Kharge alleged AAP gave Rajya Sabha seats to wealthy businesspeople; 6 letters fits KHARGE.",
+     "answers": [
+      "Kharge",
+      "Mallikarjun Kharge"
+     ],
+     "clue_asked_for": "5A"
+    },
+    {
+     "word": "7A",
+     "guess": "GOWDA",
+     "correct": true,
+     "letters_before": ".....",
+     "reason": "Article names H D Deve Gowda as JD(S) patriarch and former PM; fits 5 letters.",
+     "answers": [
+      "Deve Gowda",
+      "Gowda"
+     ],
+     "clue_asked_for": "7A"
+    },
+    {
+     "word": "3D",
+     "guess": "MARVEL",
+     "correct": true,
+     "letters_before": "..R...",
+     "reason": "Avengers films come from Marvel Studios, which fits 6 letters with R at position 3.",
+     "answers": [
+      "Marvel"
+     ],
+     "clue_asked_for": "3D"
+    },
+    {
+     "word": "2D",
+     "guess": "",
+     "correct": false,
+     "letters_before": "..H.I",
+     "reason": "Gill's 273 unbeaten knock in Ahmedabad; the partner was Washington Sundar? Likely a Test partner; pattern _ _ H _ I fits Jadeja? Uncertain; best guess Sundar",
+     "answers": [
+      "Sundar",
+      "Jadeja",
+      "Kuldeep"
+     ],
+     "clue_asked_for": "2D"
+    },
+    {
+     "word": "1D",
+     "guess": "TENDULKAR",
+     "correct": true,
+     "letters_before": "....U...R",
+     "reason": "Pattern 9 letters ending in U..R; Joe Root's tally of Test centuries is 51 and he's England's great, but pattern suggests Tendulkar-style; Sachin Tendulkar fits 9 letters.",
+     "answers": [
+      "SACHIN TENDULKAR",
+      "TENDULKAR"
+     ],
+     "clue_asked_for": "1D"
+    },
+    {
+     "word": "4D",
+     "guess": "DEEPIKA",
+     "correct": true,
+     "letters_before": ".E....A",
+     "reason": "King film cast; leading lady besides Rani Mukerji and Suhana, 7 letters ending in A, fits Deepika.",
+     "answers": [
+      "DEEPIKA PADUKONE"
+     ],
+     "clue_asked_for": "4D"
+    }
+   ],
+   "solved_by_topic": {
+    "sports": [
+     2,
+     3
+    ],
+    "entertainment": [
+     2,
+     2
+    ],
+    "current_affairs": [
+     3,
+     3
+    ]
+   },
+   "game": "current_affairs_fan, game 2",
+   "cost_usd": 0.002325,
+   "seconds": 15.4
+  },
+  {
+   "persona": "current_affairs_fan",
+   "stop_reason": "all solved",
+   "words_solved": 8,
+   "status": {
+    "1D": "solved",
+    "2D": "solved",
+    "3D": "solved",
+    "4D": "solved",
+    "5A": "solved",
+    "6A": "solved",
+    "7A": "solved",
+    "8A": "solved"
+   },
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "TENDULKAR",
+     "correct": true,
+     "letters_before": ".........",
+     "reason": "Batting great with 51 Test centuries is Sachin Tendulkar, 9 letters, fits 1:_ grid.",
+     "answers": [
+      "Sachin Tendulkar",
+      "Tendulkar"
+     ],
+     "clue_asked_for": "1D"
+    },
+    {
+     "word": "6A",
+     "guess": "DUBAI",
+     "correct": true,
+     "letters_before": ".U...",
+     "reason": "Article says Indian women defended Asia Cup; Asia Cup 2026 final host city, pattern 1:_ 2:U 3:_ 4:_ 5:_ fits Dubai.",
+     "answers": [
+      "Dubai"
+     ],
+     "clue_asked_for": "6A"
+    },
+    {
+     "word": "2D",
+     "guess": "KOHLI",
+     "correct": true,
+     "letters_before": "....I",
+     "reason": "Pattern 5 letters ending in I; Gill's 273 partner in Ahmedabad — Gill and Dhruv? Best guess Jadeja not fitting; plausible answer Rahul? Choose from news knowledge: Gill's double-century partner.",
+     "answers": [
+      "Kohli",
+      "Rahul",
+      "Pandya"
+     ],
+     "clue_asked_for": "2D"
+    },
+    {
+     "word": "7A",
+     "guess": "GOWDA",
+     "correct": true,
+     "letters_before": ".....",
+     "reason": "Article names Deve Gowda as JD(S) patriarch and former PM; grid fits 5 letters.",
+     "answers": [
+      "Deve Gowda",
+      "HD Deve Gowda"
+     ],
+     "clue_asked_for": "7A"
+    },
+    {
+     "word": "5A",
+     "guess": "KHARGE",
+     "correct": true,
+     "letters_before": ".H....",
+     "reason": "Article says Kharge alleged AAP gave Rajya Sabha seats to wealthy businesspeople; 6 letters starting H at position 2.",
+     "answers": [
+      "Kharge",
+      "Mann",
+      "Kejriwal"
+     ],
+     "clue_asked_for": "5A"
+    },
+    {
+     "word": "3D",
+     "guess": "MARVEL",
+     "correct": true,
+     "letters_before": "..R...",
+     "reason": "Avengers film studio with cinematic universe is Marvel; 6 letters fits MARVEL",
+     "answers": [
+      "Marvel",
+      "Marvel Studios"
+     ],
+     "clue_asked_for": "3D"
+    },
+    {
+     "word": "4D",
+     "guess": "DEEPIKA",
+     "correct": true,
+     "letters_before": ".E....A",
+     "reason": "King stars Shah Rukh Khan with Suhana and a leading lady; Deepika Padukone fits 7 letters starting with E at position 2.",
+     "answers": [
+      "Deepika Padukone",
+      "Deepika"
+     ],
+     "clue_asked_for": "4D"
+    },
+    {
+     "word": "8A",
+     "guess": "IRAN",
+     "correct": true,
+     "letters_before": ".R..",
+     "reason": "Articles say Iranian gamers paid around USD 100 for GTA 6 via international digital stores, so Iran fits.",
+     "answers": [
+      "Iran"
+     ],
+     "clue_asked_for": "8A"
+    }
+   ],
+   "solved_by_topic": {
+    "sports": [
+     3,
+     3
+    ],
+    "entertainment": [
+     2,
+     2
+    ],
+    "current_affairs": [
+     3,
+     3
+    ]
+   },
+   "game": "current_affairs_fan, game 3",
+   "cost_usd": 0.002049,
+   "seconds": 13.9
+  },
+  {
+   "persona": "current_affairs_fan",
+   "stop_reason": "no clue left to try",
+   "words_solved": 6,
+   "status": {
+    "1D": "solved",
+    "2D": "solved",
+    "3D": "solved",
+    "4D": "solved",
+    "5A": "missed",
+    "6A": "solved",
+    "7A": "solved",
+    "8A": "missed"
+   },
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "TENDULKAR",
+     "correct": true,
+     "letters_before": ".........",
+     "reason": "Sachin Tendulkar is famously the batter with 100 international centuries; 9 letters fits Tendulkar's 9 letters? Tendulkar has 9 letters.",
+     "answers": [
+      "Tendulkar"
+     ],
+     "clue_asked_for": "1D"
+    },
+    {
+     "word": "6A",
+     "guess": "DUBAI",
+     "correct": true,
+     "letters_before": ".U...",
+     "reason": "Asia Cup women's crown defended by India; city likely Dubai, fits 5 letters with U in position 2.",
+     "answers": [
+      "Dubai"
+     ],
+     "clue_asked_for": "6A"
+    },
+    {
+     "word": "2D",
+     "guess": "KOHLI",
+     "correct": true,
+     "letters_before": "....I",
+     "reason": "Gill's 273 in Ahmedabad; partner who helped add unbroken runs, five letters ending in I, fits Rahul? Best guess Kohli-style name; choose Ashwin? Uncertain.",
+     "answers": [
+      "Kohli",
+      "Rahul",
+      "Jadeja"
+     ],
+     "clue_asked_for": "2D"
+    },
+    {
+     "word": "3D",
+     "guess": "MARVEL",
+     "correct": true,
+     "letters_before": "......",
+     "reason": "Marvel Studios brings the Avengers to the big screen; fits 6 letters.",
+     "answers": [
+      "MARVEL"
+     ],
+     "clue_asked_for": "3D"
+    },
+    {
+     "word": "5A",
+     "guess": "",
+     "correct": false,
+     "letters_before": ".H.R..",
+     "reason": "Pattern _H_R__ suggests SHARMA? No; AAP Rajya Sabha allegation involves Sanjay Singh-era claims, likely 'Chadha' not fitting; best guess Raghav Chadha-linked term 'SHARMA' unsure.",
+     "answers": [
+      "Raghav Chadha"
+     ],
+     "clue_asked_for": "5A"
+    },
+    {
+     "word": "7A",
+     "guess": "GOWDA",
+     "correct": true,
+     "letters_before": ".....",
+     "reason": "JD(S) patriarch former PM is H.D. Deve Gowda, five letters fits DEVE GOWDA? Pattern 5 letters: DEVEGOWDA too long; best fit Deve Gowda's surname GOWDA is 5 letters.",
+     "answers": [
+      "GOWDA",
+      "DEVE GOWDA"
+     ],
+     "clue_asked_for": "7A"
+    },
+    {
+     "word": "4D",
+     "guess": "DEEPIKA",
+     "correct": true,
+     "letters_before": "......A",
+     "reason": "King (2023) stars Shah Rukh Khan with Rani Mukerji and Suhana; Deepika Padukone was rumoured, Deepika fits 7 letters.",
+     "answers": [
+      "Deepika Padukone",
+      "Deepika"
+     ],
+     "clue_asked_for": "4D"
+    },
+    {
+     "word": "5A",
+     "guess": "",
+     "correct": false,
+     "letters_before": ".H.R.E",
+     "reason": "Likely Sanjay Singh, AAP MP who alleged Rajya Sabha seats sold to businesspeople; 6 letters with H at position 2 and R at position 4 fits Sanjay Singh? No, 6 letters: 'Sanjay' is 6 letters but pattern 1:_ 2:H doesn't fit; Sanjay Singh is not matching, so answer uncertain.",
+     "answers": [
+      "SHARMA",
+      "CHADHA",
+      "KUMAR"
+     ],
+     "clue_asked_for": "5A"
+    },
+    {
+     "word": "8A",
+     "guess": "IRAQ",
+     "correct": false,
+     "letters_before": ".R..",
+     "reason": "Pattern _R__ with no news read; guessing a plausible place name for gamers paying USD 100 per copy.",
+     "answers": [
+      "Iraq",
+      "Crete",
+      "Grenada"
+     ],
+     "clue_asked_for": "8A"
+    }
+   ],
+   "solved_by_topic": {
+    "sports": [
+     3,
+     3
+    ],
+    "entertainment": [
+     2,
+     2
+    ],
+    "current_affairs": [
+     1,
+     3
+    ]
+   },
+   "game": "current_affairs_fan, no news",
+   "cost_usd": 0.001037,
+   "seconds": 13.3
+  }
+ ],
+ "cost_usd": 0.025339,
+ "seconds": 144.2
+}

@@ -2,6 +2,8 @@
 
 Its crossings used below: ALBUM (3A) crosses TRAILER (1D), BUDGET (4D) and MEDAL (5D).
 """
+import hashlib
+import inspect
 import json
 import re
 from pathlib import Path
@@ -18,7 +20,7 @@ ARTICLES = [{"topic": topic, "title": f"{topic} headline {n}", "body": f"{topic}
 
 
 class Script:
-    """Stands in for Anthropic. Each reply is (clue ID, guess); it keeps every request."""
+    """Stands in for Anthropic. Each reply is (clue ID, answers...); it keeps every request."""
 
     def __init__(self, *moves):
         self.moves, self.requests = list(moves), []
@@ -26,8 +28,8 @@ class Script:
 
     def create(self, **request):
         self.requests.append(request)
-        clue_id, guess = self.moves.pop(0)
-        text = json.dumps({"reason": "read it", "clue_id": clue_id, "guess": guess})
+        clue_id, *answers = self.moves.pop(0)
+        text = json.dumps({"clue_id": clue_id, "reason": "read it", "answers": answers})
         usage = Obj(input_tokens=10, cache_creation_input_tokens=0, cache_read_input_tokens=0,
                     output_tokens=10)
         return Obj(content=[Obj(type="text", text=text)], usage=usage, stop_reason="end_turn")
@@ -115,43 +117,62 @@ def test_an_interrupted_game_continues_from_its_saved_replies(sample, tmp_path):
     assert again.requests == [] and record["words_solved"] == 8
 
 
-# ----- Moves that break the rules -----
+# ----- Choosing the guess from the player's list -----
 
-def test_a_wrong_length_is_asked_again_and_the_second_guess_counts(sample, tmp_path):
-    script, record, _ = play(sample, tmp_path, ("3A", "ALBUMS"), *[
-        m for m in sorted(solve_all(sample), key=lambda m: m[0] != "3A")])
-    assert "it has 6 letters and the answer has 5" in text_of(script.requests[1])
-    move = record["attempts"][0]
-    assert (move["guess"], move["correct"]) == ("ALBUM", True)
-    assert move["refused"]["guess"] == "ALBUMS"
+def test_letters_are_numbered(sample, tmp_path):
+    assert player.numbered(".R..") == "1:_ 2:R 3:_ 4:_"
+    script, _, _ = play(sample, tmp_path, ("3A", "ALBUM"), ("4D",), ("2D",), ("6D",))
+    assert "6 letters: 1:B 2:_ 3:_ 4:_ 5:_ 6:_)" in text_of(script.requests[1])
 
 
-def test_a_second_bad_guess_counts_as_one_blank(sample, tmp_path):
-    _, record, official = play(sample, tmp_path, ("3A", "ALBUM"), ("4D", "CRICKET"),
-                               ("4D", "CRICKE"), ("2D", ""), ("6D", ""))
+@pytest.mark.parametrize("answers, guess", [
+    (["Iran", "Iraq"], "IRAN"),  # both fit, so the player's own order decides
+    (["PERU", "TEHRAN", "IRAQ"], "IRAQ"),  # wrong letter, wrong length, fits
+    (["PERU", "OMAN", "CUBA", "IRAN"], ""),  # only the first three count
+    (["", "PERU"], ""),
+    ([], ""),
+    (["Republic of Iran"], "IRAN"),  # one word of a longer answer
+    (["Ira N."], "IRAN"),  # the whole answer comes first
+    (["Arun Iran"], "IRAN"),  # both words fit: the last one is used
+    (["Arun-Smith", "Iran"], "ARUN"),  # the best answer's words come before the next answer
+])
+def test_the_first_answer_that_fits_is_used(answers, guess):
+    assert player.first_that_fits(answers, {"letters": ".R.."}) == guess
+
+
+def test_the_code_that_picks_the_guess_never_sees_the_answer(sample, tmp_path, monkeypatch):
+    seen = []
+    real = player.first_that_fits
+    monkeypatch.setattr(player, "first_that_fits",
+                        lambda answers, clue: seen.append(dict(clue)) or real(answers, clue))
+    # QUEEN fits what is showing (nothing) but is wrong. ALBUM is right but listed second.
+    _, record, _ = play(sample, tmp_path, ("3A", "QUEEN", "ALBUM"), ("2D",), ("6D",))
+    assert record["attempts"][0]["guess"] == "QUEEN" and not record["attempts"][0]["correct"]
+    assert set(seen[0]) == {"id", "direction", "row", "col", "length", "clue", "letters",
+                            "solved", "can_play"}
+    assert all("ALBUM" not in json.dumps(clue).upper() for clue in seen)
+
+
+def test_no_fitting_answer_is_a_blank_without_a_second_request(sample, tmp_path):
+    script, record, official = play(sample, tmp_path, ("3A", "ALBUM"), ("4D", "CRICKE", "BAT"),
+                                    ("2D",), ("6D",))
     assert [a["guess"] for a in official["attempts"]] == ["ALBUM", "", "", ""]
-    assert official["gave_up"] is True
-    assert "letters" in record["attempts"][1]["refused"]["problem"]
+    assert len(script.requests) == 4 and official["gave_up"] is True
+    assert record["attempts"][1]["answers"] == ["CRICKE", "BAT"]
 
 
-def test_a_guess_must_fit_the_letters_showing(sample, tmp_path):
-    script, _, official = play(sample, tmp_path, ("3A", "ALBUM"), ("4D", "CRICKE"), ("4D", ""),
-                               ("2D", ""), ("6D", ""))
-    assert "does not fit the letters B....." in text_of(script.requests[2])
-    assert len(official["attempts"]) == 4
-
-
-def test_switching_clue_when_asked_again_is_a_blank_on_the_first_clue(sample, tmp_path):
-    _, _, official = play(sample, tmp_path, ("3A", "TOOLONG"), ("2D", "WICKET"), ("2D", ""),
-                          ("6D", ""))
-    assert official["attempts"][0] == {"word": "3A", "guess": ""}
-
-
-def test_choosing_a_closed_clue_twice_still_costs_a_miss(sample, tmp_path):
-    _, _, official = play(sample, tmp_path, ("99Z", "ALBUM"), ("99Z", "ALBUM"), ("2D", ""),
-                          ("6D", ""))
-    assert len(official["attempts"]) == 3 and official["gave_up"] is True
+def test_choosing_a_closed_clue_costs_a_miss(sample, tmp_path):
+    script, _, official = play(sample, tmp_path, ("99Z", "ALBUM"), ("2D",), ("6D",))
+    assert len(script.requests) == 3 and official["gave_up"] is True
     assert official["attempts"][0]["guess"] == ""
+
+
+def test_counting_misses_where_the_player_named_the_answer(sample, tmp_path):
+    _, record, _ = play(sample, tmp_path, ("3A", "QUEEN", "ALBUM"), ("2D",), ("6D",))
+    record["attempts"][1]["reason"] = "Maybe wicket, but too long"
+    misses, in_reason, in_list = player_trial.named_but_missed([record], sample)
+    assert (len(misses), [m[1] for m in in_reason], [m[1] for m in in_list]) == (
+        3, ["WICKET"], ["ALBUM"])
 
 
 @pytest.mark.parametrize("persona, limit", MISS_LIMITS.items())
@@ -159,6 +180,25 @@ def test_blanks_end_the_game_at_the_persona_limit(sample, tmp_path, persona, lim
     moves = [(w["id"], "") for w in sample["words"]][:limit]
     _, _, official = play(sample, tmp_path, *moves, persona=persona)
     assert len(official["attempts"]) == limit and official["gave_up"] is True
+
+
+# ----- Frozen -----
+
+def test_the_player_is_frozen(sample, tmp_path):
+    """Fails if the prompt, model, settings, persona rules or guess-picking code change.
+
+    Frozen on 31 December 2026, before the first official round. Do not update the value to
+    make this pass: a changed player means every official round has to be run again.
+    """
+    parts = [str(player.MAX_ANSWERS), json.dumps(MISS_LIMITS)]
+    parts += [inspect.getsource(part) for part in (
+        player.AiPlayer, player.news_for, player.turn_text, player.numbered,
+        player.first_that_fits)]
+    for persona in INTERESTS:
+        script, _, _ = play(sample, tmp_path, *solve_all(sample), persona=persona)
+        parts.append(json.dumps(script.requests, sort_keys=True))  # all that Claude is sent
+    fingerprint = hashlib.sha256("".join(parts).encode()).hexdigest()[:16]
+    assert fingerprint == "e1067ee4edf1c793"
 
 
 # ----- The test puzzle -----
