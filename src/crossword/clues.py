@@ -272,6 +272,10 @@ def code_problem(clue, article_text):
     names = [name for name in other_name_parts(clue) if has_word(name, text)]
     if names:
         return f"clue gives another part of the name ({names[0]})"
+    twins = [name for name in other_name_parts(clue) if len(name) == len(answer)]
+    if twins and not re.search(r"\b(surname|first name)\b", text):
+        return (f"{twins[0]} has as many letters as the answer, so the clue must say "
+                '"surname" or "first name"')
     if not has_quote(clue["quote"], article_text):
         return "supporting quote is not in the article"
     return None

@@ -191,6 +191,9 @@ def clue(text="He raised the cup at Wankhede", answer="ROHIT", key="A1", story=1
     ("Deve, a former PM", "GOWDA", "H D Deve Gowda", "another part of the name (Deve)"),
     ("Joey's favourite captain", "ROOT", "Joe Root", "quote is not"),  # Joey is not Joe
     ("Group chaired by a tycoon", "VEDANTA", "Vedanta Group", "quote is not"),  # Group is allowed
+    ("Boxer who changed weight class", "ZAREEN", "Nikhat Zareen", "Nikhat has as many letters"),
+    ("Surname of a boxer who changed class", "ZAREEN", "Nikhat Zareen", "quote is not"),
+    ("First name of a boxer in form", "NIKHAT", "Nikhat Zareen", "quote is not"),
     ("Dubai's towering Burj ___", "KHALIFA", "", "fill-in-the-blank"),
     ("Complete the name: Burj", "KHALIFA", "", "fill-in-the-blank"),
     (" ".join(["word"] * 14), "ROHIT", "", "14 words"),
