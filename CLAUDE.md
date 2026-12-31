@@ -85,7 +85,8 @@ Today's development corpus and official training corpus are distinct. Both the f
 - Python 3.11+.
 - Standard library wherever practical; `pytest` for tests.
 - Centralised LLM provider interface with configurable models and structured request/response validation.
-- newsapi.ai behind a small news-provider interface.
+- Models: the creator and the clue check use `claude-sonnet-5-6`; the player uses `claude-haiku-5-5`.
+- Free News API (freenewsapi.ai) behind a small news-provider interface. The free plan allows 3,000 requests a month and 2 per second, and shows articles 24 hours late.
 - Local JSON or other simple standard-library persistence for playbooks, logs, cached metadata and puzzles.
 - API keys in `.env` or shell environment only; never commit `.env`. Provide `.env.example` containing placeholder names, not secrets.
 - Track tokens and latency where provider responses support them. Do not invent estimated usage if the data is missing.

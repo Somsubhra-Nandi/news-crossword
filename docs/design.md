@@ -22,15 +22,19 @@ The official checker is designed for the fixed assignment specification. Experim
 
 ## News ingestion
 
-Use newsapi.ai through a small provider interface so another source can be substituted without changing the creator or player.
+Use Free News API (freenewsapi.ai) through a small provider interface so another source can be substituted without changing the creator or player.
 
 1. Fetch English-language articles and full bodies for the requested date and configured topics.
 2. Retrieve headline, article body, source URL, topic and original publication timestamp.
-3. Convert the publication timestamp to IST (`Asia/Kolkata`) before determining the article date. If the upstream API filters by UTC date, query the necessary UTC range and filter locally.
+3. Convert the publication timestamp to IST (`Asia/Kolkata`) before determining the article date. If the upstream API filters by UTC date, query the necessary UTC range and filter locally. The API labels all times UTC, but some sites are wrong (The Hindu and India Today run 5.5 hours ahead, CricTracker often 2). Use only sites whose times matched the time readers see on the original pages, and reject times in the future or not taken from the page.
 4. Exclude articles outside the target IST date, unavailable full articles, duplicates, unreliable timestamps and articles without verifiable source URLs.
-5. Require enough real articles to proceed. If the provider or article budget cannot supply them, fail clearly rather than fabricate or silently substitute news.
+5. Require enough real articles to proceed. If the provider or article budget cannot supply them, fail clearly rather than fabricate or silently substitute news. Aim for 10 articles per topic with at most 3 from one site, and stop if any topic has fewer than 6.
 6. Cache fetched news to disk so reruns use the same corpus. Record source IDs, dates and a corpus identifier or hash for reproducibility.
 7. Keep raw article bodies and caches out of the public Git repository. Respect source access and provider terms. Never include API credentials in cached files.
+8. Log every API request and the monthly requests left as reported by the API. Stop clearly before exceeding the free plan's 3,000 requests a month, and send at most 2 per second.
+9. The API has no topic for each article. Take the topic from the section in the article URL and skip articles whose section is unclear.
+10. Skip articles whose text is missing or cut off, shopping guides, gift lists and opinion pieces. Remove trailing "Also read" lists and stray characters before checking for cut-off text.
+11. The free plan shows articles 24 hours late, so fetch a day only once it is fully visible. The exception is 2 January 2027: fetch it from 18:00 IST on 3 January and log the latest article time available.
 
 Do not use final or extra held-out evaluation dates when developing or debugging the news pipeline.
 
