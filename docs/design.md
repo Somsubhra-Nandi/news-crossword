@@ -333,6 +333,28 @@ With saved official training labels, perform a low-cost diagnostic without extra
 
 This is a diagnostic of predictive learning, not proof that the complete creator learns or that human players behave identically. Five rounds provide little data, so avoid strong statistical claims.
 
+### Measures fixed before any final result
+
+Written on 1 January 2027, before any news from a final date was fetched. They do not change after that.
+
+**The games.** On each final date both creators choose from the same saved clue set, with the same seed and search budget. Each persona plays each puzzle 5 times, each time as a new session. Game 1 of the "after" puzzle is the official one that gets submitted. If both creators choose the same puzzle, the report says so; it is played 5 times, not 10, and those games count for both.
+
+**Main: prediction error.** The Brier score of the "before" weights and of the "after" weights, both scored on exactly the same tries: every game of both puzzles on all final dates together. As in training, a clue tried n times counts as one, and untried clues are left out. It is also shown for each date and for each creator's puzzle.
+
+**Second: the target for each persona.** How often each persona lands on 5-6, and the average distance from 5-6 in words (0 for 5 or 6, 1 for 4 or 7, and so on).
+
+**Third: all three together.** How often all three personas land on 5-6. Game 1 of each persona is taken together, then game 2, and so on, so each puzzle gives 5 results.
+
+**Fake feedback test.** Within each persona, the solved/missed results of official training are shuffled between its tries, 200 times with fixed seeds. A result keeps its counting weight (1/n), so each persona's overall solve rate stays the same. Each shuffle is trained from the starting weights through the same five rounds as the real training. The report shows where the real training ranks by prediction error on the final games, and where the starting weights would rank. The 200 sets of weights are made and saved before any final date is fetched.
+
+**When the report may say "clearly better".** Only if the "after" error is lower overall, lower on all three dates, and the real training ranks in the best 5% of the shuffled ones. If it is lower overall but fails either of the other two, the report says "slightly better, but not clearly". Otherwise it says that prediction did not improve. The second and third measures are reported beside it, whatever they show, and everything that got worse is listed.
+
+**Limits.** Three dates give at most 48 different clues. Five games on the same puzzle are not five independent tests, so the number of tries makes the result look more certain than it is. Beating shuffled feedback shows that the real results carried information. It does not show that training beat the starting weights; only the main measure does.
+
+**The fake feedback test is weak evidence.** In free checks before the final dates (fake players, and the six real rehearsal games), the untrained weights also beat all 200 shuffles. So a high rank does not show that training helped. The before/after comparison is the main evidence.
+
+**Deciding on version 2, after 28 and 29 December only.** Training counts as "helped so far" if the prediction error is lower overall and on both dates, and the average distance from 5-6 over all personas is not worse. Anything else counts as "not shown". This only decides whether to look into a version 2. It is not the final result, which needs all three dates.
+
 ### Enjoyability and limitations
 
 - Evaluate whether clues are lively, varied, grounded and fair; passing the structural checker is necessary but insufficient.
