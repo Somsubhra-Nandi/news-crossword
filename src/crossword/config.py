@@ -105,13 +105,14 @@ PRICES = {
 RUN_LIMIT = 0.50  # dollars for one day's creator run
 PLAYER_TRIAL_LIMIT = 0.05  # dollars for one trial of the player
 CREATOR_TRIAL_LIMIT = 0.02  # dollars for one trial of grid selection
+OFFICIAL_LIMIT = 2.20  # dollars for all official training rounds, restarts included
 PROJECT_LIMIT = 5.00  # dollars for the whole project
 CHARACTERS_PER_TOKEN = 2.7  # a little below the 2.8 measured; used before a call is sent
 
 # The most a reply may use, thinking included.
 PICK_MAX_TOKENS = 10_000
-WRITE_MAX_TOKENS = 12_000
-REWRITE_MAX_TOKENS = 7_000
+WRITE_MAX_TOKENS = 16_000  # real replies have used up to 9,200
+REWRITE_MAX_TOKENS = 10_000  # and up to 5,900
 CHECK_MAX_TOKENS = 2_000
 PLAY_MAX_TOKENS = 400  # one move
 POLICY_MAX_TOKENS = 300

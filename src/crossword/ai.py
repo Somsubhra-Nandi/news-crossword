@@ -147,6 +147,13 @@ def usage_of(tag, data_dir=DATA):
     }
 
 
+def spent_under(prefix, data_dir=DATA):
+    """Dollars logged under every tag that starts this way, such as all rounds of one run."""
+    log = data_dir / "ai_log.jsonl"
+    lines = log.read_text(encoding="utf-8").splitlines() if log.exists() else []
+    return sum(e["cost_usd"] for e in map(json.loads, lines) if e.get("tag", "").startswith(prefix))
+
+
 def project_total(data_dir=DATA):
     """Dollars spent by every logged call so far."""
     log = data_dir / "ai_log.jsonl"
