@@ -4,6 +4,7 @@ from datetime import date
 GRID_SIZE = 9
 WORD_COUNT = 8
 MIN_LETTERS = 3
+TARGET_SOLVED = (5, 6)  # used by the creator only; the player is never told
 
 # Persona ID -> how many misses in a row before they give up.
 MISS_LIMITS = {
@@ -102,6 +103,7 @@ PRICES = {
 }
 RUN_LIMIT = 0.50  # dollars for one day's creator run
 PLAYER_TRIAL_LIMIT = 0.05  # dollars for one trial of the player
+CREATOR_TRIAL_LIMIT = 0.02  # dollars for one trial of grid selection
 PROJECT_LIMIT = 5.00  # dollars for the whole project
 CHARACTERS_PER_TOKEN = 2.7  # a little below the 2.8 measured; used before a call is sent
 
@@ -121,3 +123,13 @@ MAX_ANSWERS_PER_TOPIC = 11
 MAX_ANSWERS_PER_STORY = 2  # possible answers; a finished puzzle uses at most one per story
 MAX_CLUE_WORDS = 13
 CLUES_PER_CHECK = 10  # clues sent together in one check
+
+# ----- Choosing the grid: the search budget, the same for every version of the creator -----
+
+GRIDS_TO_BUILD = 300
+GRID_SECONDS = 60  # only a safety stop; normally the number of grids ends the search
+CLUE_CHOICES = 8  # ways to pick clue types that are tried for each grid
+QUICK_GAMES = 40  # pretend games per persona for every option
+SHORTLIST = 40  # the best options, which then get...
+CAREFUL_GAMES = 500  # ...this many pretend games per persona
+REPORT_GAMES = 5000  # fresh pretend games behind the saved predictions
