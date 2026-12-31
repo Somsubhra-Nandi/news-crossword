@@ -15,7 +15,7 @@ from pathlib import Path
 
 from crossword import config, learn
 from crossword.ai import AiError, Claude, project_total, usage_of
-from crossword.choose_grid import START_PLAYBOOK, choose_puzzle
+from crossword.choose_grid import START_PLAYBOOK, choose_puzzle, compare_with_start
 from crossword.clues import load_clue_set
 from crossword.grid import GridError
 from crossword.news import DATA, PROJECT, NewsError, load_day
@@ -83,7 +83,10 @@ def _run_round(name, number, news_date, folder, world, playbook, past_tries, say
     saved = folder / f"round-{number}-predictions.json"
     if not saved.exists():  # chosen once, and saved before anyone plays
         puzzle_id = f"{name}-{number}-{news_date}"
-        puzzle, predictions = choose_puzzle(clue_set, playbook, int(f"{news_date:%Y%m%d}"), puzzle_id)
+        seed = int(f"{news_date:%Y%m%d}")
+        puzzle, predictions = choose_puzzle(clue_set, playbook, seed, puzzle_id)
+        if number > 1 and config.COMPARE_WITH_START:
+            predictions["compared_with_start"] = compare_with_start(clue_set, playbook, seed, predictions)
         save_run(saved, {"label": f"{label}: saved before play", "puzzle": puzzle,
                          "predictions": predictions}, articles)
     before_play = json.loads(saved.read_text(encoding="utf-8"))
@@ -156,7 +159,8 @@ def _change_made(learned):
 
 def _round_text(r):
     learned, predictions = r["learned"], r["predictions"]
-    lines = [f"## Round {r['round']}: {r['news_date']}", "", "**Scores**", ""]
+    lines = [f"## Round {r['round']}: {r['news_date']}", "", "**How learning changed this puzzle**", "",
+             *_learning_effect(predictions), "", "**Scores**", ""]
     for game in r["games"]:
         p = predictions["personas"][game["persona"]]
         untried = [w for w, status in game["status"].items() if status == "not attempted"]
@@ -185,6 +189,8 @@ def _round_text(r):
         lines.append(f"- {_capital(check['what'])}: **{check['result']}**. The share of tried clues solved "
                      f"by {check['metric']} went from {check['before']}% to {check['after']}% "
                      f"({check['tried']} clues tried); it was expected to go {check['direction']}.")
+        if check["result"] == "went as expected":
+            lines.append("- This can happen by chance: an unusual round is often followed by a normal one.")
     else:
         lines.append("- There was none to check.")
     for setting, p in predictions["preferences"].items():
@@ -215,6 +221,30 @@ def _round_text(r):
               f"{r['playbook_before']['version']}, {search['grids']} grids and {search['options']} options "
               f"in {search['seconds']} s, {usage['calls']} AI calls, {usage['input_tokens']} tokens in, "
               f"{usage['output_tokens']} out, {usage['seconds']} s, ${usage['cost_usd']:.4f}.", ""]
+    return lines
+
+
+def _learning_effect(predictions):
+    """In plain words: what the creator now expects, and what it chose differently because of it."""
+    compared = predictions.get("compared_with_start")
+    if not compared:
+        return ["- Nothing has been learned yet, so this is the untrained creator's choice."]
+    lines = []
+    for persona, (before, now) in compared["expected_solved"].items():
+        if abs(now - before) >= 0.2:
+            lines.append(f"- It now expects the {persona.replace('_', ' ')} to solve "
+                         f"{'more' if now > before else 'fewer'}: {now:.1f} words instead of {before:.1f} "
+                         "on the puzzle it would have chosen without learning.")
+    if not lines:
+        lines.append("- Its expectations of the three personas have hardly changed.")
+    different = [f"{after} {name} instead of {before}"
+                 for name, (before, after) in compared["counts"].items() if after != before]
+    if different:
+        lines.append(f"- So it chose {', '.join(different)}.")
+    elif compared["clues_changed"]:
+        lines.append(f"- So it swapped {compared['clues_changed']} of the 8 clues, but kept the same mix.")
+    else:
+        lines.append("- It still chose the same clues.")
     return lines
 
 

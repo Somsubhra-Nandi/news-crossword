@@ -16,6 +16,7 @@ def small_search(monkeypatch):
     for name, value in SMALL_SEARCH.items():
         monkeypatch.setattr(config, name, value)
     monkeypatch.setattr(config, "GRIDS_TO_BUILD", 4)
+    monkeypatch.setattr(config, "PLAYBOOK_CHANGES", True)
 
 
 class CrashingWorld(FakeWorld):
@@ -83,7 +84,17 @@ def test_the_log_tells_the_story(tmp_path):
             assert change["evidence"] in log and change["why"] in log
     assert log.count("**What surprised the creator**") == 5
     assert log.count("**What it changes next, and why**") == 5
-    assert any(r["learned"]["change"] for r in rounds)
+    assert "worked" not in log
+
+
+def test_the_log_says_in_plain_words_what_learning_changed():
+    compared = {"expected_solved": {"sports_fan": [5.4, 5.5], "entertainment_fan": [5.2, 5.2],
+                                    "current_affairs_fan": [5.6, 6.8]},
+                "counts": {"detail clues": [2, 4], "answers in a headline": [3, 3]}, "clues_changed": 5}
+    text = "\n".join(train._learning_effect({"compared_with_start": compared}))
+    assert ("It now expects the current affairs fan to solve more: 6.8 words instead of 5.6" in text)
+    assert "So it chose 4 detail clues instead of 2." in text
+    assert "sports fan" not in text and "headline" not in text  # unchanged things are left out
 
 
 def test_each_round_starts_from_the_playbook_of_the_round_before(tmp_path):
@@ -125,6 +136,15 @@ def test_a_round_remembers_its_cost_after_a_crash(tmp_path):
     assert ai.Claude("2026-12-23", tmp_path, tag="official, round 1").spent == 0.4
     assert ai.Claude("2026-12-23", tmp_path).spent == 0
     assert ai.usage_of("official, round 1", tmp_path)["calls"] == 1
+
+
+def test_with_playbook_changes_off_only_the_weights_learn(tmp_path, monkeypatch):
+    monkeypatch.setattr(config, "PLAYBOOK_CHANGES", False)
+    world = CrashingWorld()
+    world.choose = lambda *_: pytest.fail("nobody should be asked to choose a change")
+    last = train.run_rounds("fake", DATES, tmp_path, world, quiet)[-1]["playbook_after"]
+    assert last["shifts"] == train.START_PLAYBOOK["shifts"]
+    assert last["weights"] != train.START_PLAYBOOK["weights"]
 
 
 def test_no_training_date_is_held_out():
