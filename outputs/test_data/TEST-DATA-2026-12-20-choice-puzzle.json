@@ -1,0 +1,252 @@
+{
+  "puzzle_id": "TEST-DATA-2026-12-20-choice",
+  "news_date": "2026-12-20",
+  "grid": [
+    "##M#####A",
+    "#JAWAN##R",
+    "##N###K#A",
+    "MODI#ROOT",
+    "##H###H#T",
+    "#MARVEL#A",
+    "##N###I#I",
+    "KHARGE###",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "MANDHANA",
+      "clue": "India women's opener who struck 66 against South Africa",
+      "topic": "sports",
+      "source": {
+        "title": "India seal Women's ODI series with 130-run win over South Africa",
+        "url": "https://www.cnbctv18.com/sports/india-seal-womens-odi-series-with-130-run-win-over-south-africa-20057627.htm",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "ARATTAI",
+      "clue": "Not WhatsApp, but apparently testing the very same SIM check",
+      "topic": "current_affairs",
+      "source": {
+        "title": "WhatsApp starts testing SIM Binding in India ahead of January 1 deadline: What changes for users - India TV News",
+        "url": "https://www.indiatvnews.com/technology/news/whatsapp-starts-testing-sim-binding-in-india-ahead-of-january-1-deadline-what-changes-for-users-2026-12-18-1062227",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 2,
+      "answer": "JAWAN",
+      "clue": "Shah Rukh Khan's earlier blockbuster, now being compared with 'King'",
+      "topic": "entertainment",
+      "source": {
+        "title": "Shah Rukh Khan's 'King' Crosses Rs 9 Crore In Advance Booking, Sells 2.5 Lakh Tickets",
+        "url": "https://news.abplive.com/entertainment/celebrities/shah-rukh-khan-s-king-crosses-rs-9-crore-in-advance-booking-sells-2-5-lakh-tickets-ahead-of-release-1880933",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "KOHLI",
+      "clue": "Who helped captain Gill add an unbroken 273 in Ahmedabad?",
+      "topic": "sports",
+      "source": {
+        "title": "Character, conviction: Gambhir breaks silence after ODI series win over Sri Lanka",
+        "url": "https://www.cnbctv18.com/sports/character-conviction-gambhir-breaks-silence-after-odi-series-win-over-sri-lanka-20057658.htm",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "MODI",
+      "clue": "Prime Minister who addressed BJP leaders at the National Executive meeting",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Service to Poor Should Define BJP's Identity Alongside Nationalism: Modi",
+        "url": "https://www.asianage.com/nation/politics/service-to-poor-should-define-bjps-identity-alongside-nationalism-modi-2015707",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 4,
+      "col": 6,
+      "answer": "ROOT",
+      "clue": "England's Test captain, who has just overtaken Ricky Ponting's century tally",
+      "topic": "sports",
+      "source": {
+        "title": "Joe Root will ‘100 percent’ surpass Sachin Tendulkar's Test record: James Anderson says England captain can do it in ‘next 18 months’",
+        "url": "https://www.hindustantimes.com/cricket/joe-root-will-100-percent-surpass-sachin-tendulkars-test-record-james-anderson-says-england-captain-can-do-it-in-next-18-months-101797743541782-amp.html",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 2,
+      "answer": "MARVEL",
+      "clue": "Studio whose cinematic universe brings the Avengers to the big screen",
+      "topic": "entertainment",
+      "source": {
+        "title": "'Avengers: Doomsday' becomes fastest English film to hit ₹150 crore net in India, crosses ₹300 crore overall",
+        "url": "https://www.cnbctv18.com/entertainment/avengers-doomsday-becomes-fastest-english-film-to-hit-rs-150-crore-net-in-india-crosses-%e2%82%b9300-crore-overall-20057660.htm",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "KHARGE",
+      "clue": "Who alleged AAP handed its Rajya Sabha seats to wealthy businesspeople?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Congress Announces Five Guarantees For Punjab, Promises Free Electricity And Interest-Free Loan",
+        "url": "https://news.abplive.com/elections/punjab-assembly-elections-2027-congress-announces-five-guarantees-for-punjab-promises-free-electricity-and-interest-free-loans-1880970",
+        "published_date": "2026-12-20"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "MANDHANA"
+        },
+        {
+          "word": "6A",
+          "guess": "ROOT"
+        },
+        {
+          "word": "4D",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "MARVEL"
+        },
+        {
+          "word": "5A",
+          "guess": "MODI"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "ROOT"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "MARVEL"
+        },
+        {
+          "word": "3A",
+          "guess": "JAWAN"
+        },
+        {
+          "word": "5A",
+          "guess": "MODI"
+        },
+        {
+          "word": "1D",
+          "guess": "MANDHANA"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": "CHADHA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "MODI"
+        },
+        {
+          "word": "6A",
+          "guess": "ROOT"
+        },
+        {
+          "word": "8A",
+          "guess": "KHARGE"
+        },
+        {
+          "word": "1D",
+          "guess": "MANDHANA"
+        },
+        {
+          "word": "2D",
+          "guess": "ARATTAI"
+        },
+        {
+          "word": "7A",
+          "guess": "MARVEL"
+        },
+        {
+          "word": "3A",
+          "guess": "JAWAN"
+        },
+        {
+          "word": "4D",
+          "guess": "KOHLI"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}
