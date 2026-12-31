@@ -67,7 +67,7 @@ Use an LLM to generate news-grounded clue options for candidate answers.
 - The playbook never affects how clues are written, only which answers and clue types are chosen for the grid. So each date's clue set is made once, saved, and reused for training restarts and for the before/after test.
 - A clue asks for exactly what the answer is (a city, not a franchise named after it) and never about the order of a list. For people, use surnames unless the public knows the person by the first name.
 - Never give another part of the answer's name, and never write a fill-in-the-blank clue.
-- Fact check: `claude-haiku-5-5` compares each clue with its article. Every part must be supported.
+- Fact check: `claude-haiku-5-5` compares each clue with its article. Every part must be supported, and something only offered, planned, reported or alleged must not be described as done or proven.
 - Allow at most one rewrite per clue across all the checks together, then drop it.
 - Generate only a bounded number of alternatives and rewrites. Batch independent requests where practical.
 
@@ -224,6 +224,12 @@ Write one entry per official learning round automatically, including:
 If official training is restarted, also record the restart and its reason in the log (see the rehearsal and restart rules in `CLAUDE.md`).
 
 Keep real results distinct from simulated predictions. Never manually edit the results or playbook between rounds.
+
+### Saved runs and replay
+
+- Every real run saves what is needed to replay it without API keys: clue set, grid, predictions, every player move, scores, playbook before and after, reasons for changes, cost and time.
+- These files go in `outputs/` and contain no full article text, prompts, keys or local paths. A test checks this.
+- A replay command comes at the end. It is labelled "REPLAY of saved results", and real runs are labelled "LIVE".
 
 ## Proving the improvement is real
 
