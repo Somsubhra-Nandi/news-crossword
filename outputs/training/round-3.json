@@ -1,0 +1,4448 @@
+{
+ "label": "official round 3",
+ "round": 3,
+ "news_date": "2026-12-25",
+ "corpus_id": "d3d7fed553d4",
+ "clue_set": {
+  "news_date": "2026-12-25",
+  "corpus_id": "d3d7fed553d4",
+  "articles": {
+   "A1": {
+    "title": "Jay Ishan, Jay Kishan as India win",
+    "url": "https://www.millenniumpost.in/sports/jay-ishan-jay-kishan-as-india-win-688225",
+    "story_id": 1,
+    "skip": "none"
+   },
+   "A2": {
+    "title": "'Great Players Deserve Few Lean Innings': Sunil Gavaskar Defends Shreyas Iyer",
+    "url": "https://www.rediff.com/cricket/report/ind-vs-sl-t20i-great-players-deserve-few-lean-innings-sunil-gavaskar-defends-shreyas-iyer-amid-lean-patch-in-white-ball-cricket/20261225.htm",
+    "story_id": 2,
+    "skip": "none"
+   },
+   "A3": {
+    "title": "India Women To Fine-Tune Combinations Against South Africa In T20I Series",
+    "url": "https://www.rediff.com/cricket/report/india-vs-sa-women-t20is-india-women-to-fine-tune-combinations-against-south-africa-ahead-of-champions-trophy/20261225.htm",
+    "story_id": 3,
+    "skip": "none"
+   },
+   "A4": {
+    "title": "After Gukesh’s World Championship setback, Indian stars target glory at World Rapid and Blitz",
+    "url": "https://news24online.com/sports/after-d-gukesh-world-championship-setback-indian-stars-target-glory-at-world-rapid-and-blitz/966112/",
+    "story_id": 4,
+    "skip": "none"
+   },
+   "A5": {
+    "title": "India look to carry ODI momentum into T20 series",
+    "url": "https://www.hindustantimes.com/cricket/india-look-to-carry-odi-momentum-into-t20-series-101798209789966-amp.html",
+    "story_id": 3,
+    "skip": "none"
+   },
+   "A6": {
+    "title": "Relegation-haunted Manchester United seek festive cheer",
+    "url": "https://www.hindustantimes.com/sports/football/relegationhaunted-manchester-united-seek-festive-cheer-101798164575236.html",
+    "story_id": 5,
+    "skip": "none"
+   },
+   "A7": {
+    "title": "Australia recall Todd Murphy and Jake Weatherald for Boxing Day Test; Pat Cummins, Josh Hazlewood back too",
+    "url": "https://www.hindustantimes.com/cricket/australia-recall-todd-murphy-and-jake-weatherald-for-boxing-day-test-pat-cummins-josh-hazlewood-back-too-101798175839911-amp.html",
+    "story_id": 6,
+    "skip": "none"
+   },
+   "A8": {
+    "title": "England's Asa Tribe ruled out of South Africa series due to eye operation - India TV News",
+    "url": "https://www.indiatvnews.com/sports/cricket/england-s-asa-tribe-ruled-out-of-south-africa-series-due-to-eye-operation-2026-12-25-1062852",
+    "story_id": 7,
+    "skip": "none"
+   },
+   "A9": {
+    "title": "Sameer Rizvi breaks Ruturaj Gaikwad's Vijay Hazare Trophy record with 159-run knock against Assam - India TV News",
+    "url": "https://www.indiatvnews.com/sports/cricket/sameer-rizvi-breaks-ruturaj-gaikwad-s-vijay-hazare-trophy-record-with-159-run-knock-against-assam-2026-12-25-1062794",
+    "story_id": 8,
+    "skip": "none"
+   },
+   "A10": {
+    "title": "Another England's playing XI member falls sick, doubtful for second Test against South Africa - India TV News",
+    "url": "https://www.indiatvnews.com/sports/cricket/another-england-s-playing-xi-member-falls-sick-doubtful-for-second-test-against-south-africa-2026-12-25-1062797",
+    "story_id": 7,
+    "skip": "none"
+   },
+   "A11": {
+    "title": "Shah Rukh Khan's ‘King’ collects Rs 99 crore worldwide on opening day",
+    "url": "https://www.millenniumpost.in/entertainment/shah-rukh-khans-king-collects-rs-99-crore-worldwide-on-opening-day-688325",
+    "story_id": 9,
+    "skip": "none"
+   },
+   "A12": {
+    "title": "Music composer Mickey J Meyer announces retirement from Tollywood film industry, says he has fulfilled his purpose in Telugu cinema",
+    "url": "https://www.hindustantimes.com/entertainment/music/music-composer-mickey-j-meyer-announces-retirement-from-tollywood-film-industry-says-he-has-fulfilled-his-purpose-in-telugu-cinema-101798191017008-amp.html",
+    "story_id": 10,
+    "skip": "none"
+   },
+   "A13": {
+    "title": "Naseeruddin Shah Breaks Silence On 'Dhurandhar' Row, Says 'I Offer Two-Finger Salute To those D",
+    "url": "https://news.abplive.com/entertainment/celebrities/naseeruddin-shah-breaks-silence-on-dhurandhar-row-says-i-offer-two-finger-salute-to-those-demanding-apology-watch-1881710",
+    "story_id": 11,
+    "skip": "none"
+   },
+   "A14": {
+    "title": "Bigg Boss 20 winner Yung DSA visits Siddhivinayak Temple, gets mobbed by fans amid Qazi Touqeer controversy; Watch viral video",
+    "url": "https://news24online.com/entertainment/bigg-boss-20-winner-yung-dsa-visits-siddhivinayak-temple-gets-mobbed-by-fans-amid-qazi-touqeer-controversy-watch-viral-video/966101/",
+    "story_id": 12,
+    "skip": "none"
+   },
+   "A15": {
+    "title": "'Your time is here': Kangana Ranaut praises Shraddha Kapoor's performance in Eetha, gets heartwarming reply - India TV News",
+    "url": "https://www.indiatvnews.com/entertainment/news/kangana-ranaut-praises-shraddha-kapoor-performance-in-eetha-gets-heartwarming-reply-your-time-is-here-2026-12-25-1062822",
+    "story_id": 13,
+    "skip": "none"
+   },
+   "A16": {
+    "title": "Eetha Mints Rs 172 Crore Worldwide In 21 Days",
+    "url": "https://www.thehansindia.com/cinema/bollywood/eetha-mints-rs-172-crore-worldwide-in-21-days-1155705",
+    "story_id": 13,
+    "skip": "none"
+   },
+   "A17": {
+    "title": "Alanna Panday welcomes second child with Ivor McCray, reveals baby girl’s face; Ananya Panday calls her ‘perfect’",
+    "url": "https://www.pinkvilla.com/cinema/alanna-panday-welcomes-second-child-with-ivor-mccray-reveals-baby-girls-face-ananya-panday-calls-her-perfect-1407134",
+    "story_id": 14,
+    "skip": "none"
+   },
+   "A18": {
+    "title": "Obsession director Curry Barker says he only sees flaws when looking back at horror hit, would ‘reshoot the entire film today’",
+    "url": "https://www.hindustantimes.com/entertainment/hollywood/obsession-director-curry-barker-says-he-only-sees-flaws-when-looking-back-at-horror-hit-would-reshoot-the-entire-film-today-101798191730096-amp.html",
+    "story_id": 15,
+    "skip": "none"
+   },
+   "A19": {
+    "title": "Dalip Tahil says Naseeruddin Shah is experiencing ‘senior actors' nostalgia dilemma’ amid Dhurandhar row",
+    "url": "https://www.hindustantimes.com/entertainment/bollywood/dalip-tahil-says-naseeruddin-shah-is-experiencing-senior-actors-nostalgia-dilemma-amid-dhurandhar-row-101798188152527-amp.html",
+    "story_id": 11,
+    "skip": "none"
+   },
+   "A20": {
+    "title": "'Don't intimidate me': Anupam Kher hits back after Youth Congress workers deface his office - India TV News",
+    "url": "https://www.indiatvnews.com/entertainment/news/anupam-kher-hits-back-after-youth-congress-workers-deface-his-office-don-t-intimidate-me-2026-12-25-1062810",
+    "story_id": 16,
+    "skip": "violent_crime"
+   },
+   "A21": {
+    "title": "Congress announces first list of 51 candidates for 2027 Punjab Assembly elections",
+    "url": "https://www.cnbctv18.com/india/politics/congress-first-list-51-candidates-punjab-assembly-elections-2027-20060837.htm",
+    "story_id": 17,
+    "skip": "none"
+   },
+   "A22": {
+    "title": "EQT-Backed Straive Seeks Rs 3,000 Crore Via IPO",
+    "url": "https://www.rediff.com/business/report/straive-files-draft-papers-for-rs-3000-crore-ipo/20261225.htm",
+    "story_id": 18,
+    "skip": "none"
+   },
+   "A23": {
+    "title": "OpenAI's Altman warns AI reached turning point, urges stronger federal oversight",
+    "url": "https://www.thehansindia.com/tech/openais-altman-warns-ai-reached-turning-point-urges-stronger-federal-oversight-1155653",
+    "story_id": 19,
+    "skip": "none"
+   },
+   "A24": {
+    "title": "UP CM Yogi To Launch BJP's Jan Ashirwad Yatra In Ayodhya Ahead Of 2027 Assembly Polls",
+    "url": "https://news.abplive.com/elections/up-elections-2027-cm-yogi-to-launch-bjp-s-jan-ashirwad-yatra-in-ayodhya-ahead-of-assembly-polls-1881621",
+    "story_id": 20,
+    "skip": "none"
+   },
+   "A25": {
+    "title": "Stock Market Holiday Today: Are BSE, NSE Closed On Christmas? When Will Trading Resume?",
+    "url": "https://news.abplive.com/business/stock-market-holiday-today-december-25-bse-nse-mcx-christmas-trading-1881637",
+    "story_id": 21,
+    "skip": "weak"
+   },
+   "A26": {
+    "title": "iQOO 16 vs Xiaomi 18 Pro: Here's what makes these January flagships worth watching",
+    "url": "https://www.hindustantimes.com/technology/iqoo-16-vs-xiaomi-18-pro-heres-what-makes-these-january-flagships-worth-watching-101798015483874-amp.html",
+    "story_id": 22,
+    "skip": "none"
+   },
+   "A27": {
+    "title": "Adityanath, counterparts from BJP-ruled states, Union ministers to flag off yatras in poll-bound UP",
+    "url": "https://www.hindustantimes.com/elections/uttar-pradesh-assembly-election/adityanath-counterparts-from-bjp-ruled-states-union-ministers-to-flag-off-yatras-in-poll-bound-up-101798182087545-amp.html",
+    "story_id": 20,
+    "skip": "none"
+   },
+   "A28": {
+    "title": "Delhi and Mumbai among top five cities globally in annual price growth of prime housing: Knight Frank",
+    "url": "https://www.millenniumpost.in/business/delhi-and-mumbai-among-top-five-cities-globally-in-annual-price-growth-of-prime-housing-knight-frank-688327",
+    "story_id": 23,
+    "skip": "none"
+   },
+   "A29": {
+    "title": "New year, new desk setup: The PC accessories to check in Amazon’s year-end flash deals",
+    "url": "https://www.hindustantimes.com/technology/new-year-new-desk-setup-the-pc-accessories-to-check-in-amazon-s-year-end-flash-deals-101798022988682-amp.html",
+    "story_id": 24,
+    "skip": "weak"
+   },
+   "A30": {
+    "title": "UP elections: BJP rolls out 9,500-km Jan Ashirwad Yatra, deploys CMs, Union Ministers for statewide outreach",
+    "url": "https://www.cnbctv18.com/india/politics/up-elections-bjp-rolls-out-9500-km-jan-ashirwad-yatra-deploys-cms-union-ministers-for-statewide-outreach-20060635.htm",
+    "story_id": 20,
+    "skip": "none"
+   }
+  },
+  "answers": [
+   {
+    "answer": "KISHAN",
+    "article_id": "A1",
+    "topic": "sports",
+    "story_id": 1,
+    "quote": "Ishan Kishan batted through the pain barrier to score a match-winning 82",
+    "full_name": "Ishan Kishan",
+    "in_headline": true
+   },
+   {
+    "answer": "CUTTACK",
+    "article_id": "A1",
+    "topic": "sports",
+    "story_id": 1,
+    "quote": "Cuttack: Ishan Kishan batted through the pain barrier to score a match-winning 82",
+    "full_name": "",
+    "in_headline": false
+   },
+   {
+    "answer": "GAVASKAR",
+    "article_id": "A2",
+    "topic": "sports",
+    "story_id": 2,
+    "quote": "Sunil Gavaskar has defended Shreyas Iyer, stating his place in the team should not be questioned",
+    "full_name": "Sunil Gavaskar",
+    "in_headline": true
+   },
+   {
+    "answer": "BENONI",
+    "article_id": "A3",
+    "topic": "sports",
+    "story_id": 3,
+    "quote": "the three-match T20I series against South Africa, beginning in Benoni on Saturday",
+    "full_name": "",
+    "in_headline": false
+   },
+   {
+    "answer": "ERIGAISI",
+    "article_id": "A4",
+    "topic": "sports",
+    "story_id": 4,
+    "quote": "Erigaisi won bronze medals in both rapid and blitz at the previous edition",
+    "full_name": "Arjun Erigaisi",
+    "in_headline": false
+   },
+   {
+    "answer": "PASSPORT",
+    "article_id": "A4",
+    "topic": "sports",
+    "story_id": 4,
+    "quote": "The Indian Grandmaster recently misplaced his passport which also contained his Turkish visa.",
+    "full_name": "",
+    "in_headline": false
+   },
+   {
+    "answer": "EMERY",
+    "article_id": "A6",
+    "topic": "sports",
+    "story_id": 5,
+    "quote": "Unai Emery's Aston Villa are now flying high after taking just one point from their opening four games.",
+    "full_name": "Unai Emery",
+    "in_headline": false
+   },
+   {
+    "answer": "MURPHY",
+    "article_id": "A7",
+    "topic": "sports",
+    "story_id": 6,
+    "quote": "Australia have recalled Todd Murphy and Jake Weatherald for the Boxing Day Test",
+    "full_name": "Todd Murphy",
+    "in_headline": true
+   },
+   {
+    "answer": "RIZVI",
+    "article_id": "A9",
+    "topic": "sports",
+    "story_id": 8,
+    "quote": "Sameer Rizvi smashed 17 sixes in his 159 off 82 balls against Assam",
+    "full_name": "Sameer Rizvi",
+    "in_headline": true
+   },
+   {
+    "answer": "CENTURION",
+    "article_id": "A10",
+    "topic": "sports",
+    "story_id": 7,
+    "quote": "Asa Tribe missed the team’s Christmas Eve practice session at Centurion because of illness.",
+    "full_name": "",
+    "in_headline": false
+   },
+   {
+    "answer": "KING",
+    "article_id": "A11",
+    "topic": "entertainment",
+    "story_id": 9,
+    "quote": "Superstar Shah Rukh Khan has made a strong return to the big screen with his latest film ‘King’",
+    "full_name": "",
+    "in_headline": true
+   },
+   {
+    "answer": "SUHANA",
+    "article_id": "A11",
+    "topic": "entertainment",
+    "story_id": 9,
+    "quote": "his first on-screen collaboration with daughter Suhana Khan.",
+    "full_name": "Suhana Khan",
+    "in_headline": false
+   },
+   {
+    "answer": "TAHIL",
+    "article_id": "A19",
+    "topic": "entertainment",
+    "story_id": 11,
+    "quote": "Veteran actor Dalip Tahil has reacted to Naseeruddin Shah’s recent controversial statement on Dhurandhar.",
+    "full_name": "Dalip Tahil",
+    "in_headline": true
+   },
+   {
+    "answer": "RAPPER",
+    "article_id": "A14",
+    "topic": "entertainment",
+    "story_id": 12,
+    "quote": "While the rapper has been receiving congratulatory messages from fans, several viewers have questioned his win",
+    "full_name": "",
+    "in_headline": false
+   },
+   {
+    "answer": "SHRADDHA",
+    "article_id": "A15",
+    "topic": "entertainment",
+    "story_id": 13,
+    "quote": "Kangana Ranaut praises Shraddha Kapoor's performance in Eetha",
+    "full_name": "Shraddha Kapoor",
+    "in_headline": true
+   },
+   {
+    "answer": "LAVANI",
+    "article_id": "A15",
+    "topic": "entertainment",
+    "story_id": 13,
+    "quote": "inspired by the life of renowned Lavani performer Vithabai Bhau Mang Narayangaonkar",
+    "full_name": "",
+    "in_headline": false
+   },
+   {
+    "answer": "ALANNA",
+    "article_id": "A17",
+    "topic": "entertainment",
+    "story_id": 14,
+    "quote": "Alanna Panday and her husband Ivor McCray have welcomed their second child, a baby girl.",
+    "full_name": "Alanna Panday",
+    "in_headline": true
+   },
+   {
+    "answer": "OBSESSION",
+    "article_id": "A18",
+    "topic": "entertainment",
+    "story_id": 15,
+    "quote": "Obsession was the directorial debut for Curry Barker, who previously worked as a YouTube sketch comedian.",
+    "full_name": "",
+    "in_headline": true
+   },
+   {
+    "answer": "WILLOW",
+    "article_id": "A18",
+    "topic": "entertainment",
+    "story_id": 15,
+    "quote": "uses a cursed novelty object called the ‘One Wish Willow’ to make his longtime crush",
+    "full_name": "One Wish Willow",
+    "in_headline": false
+   },
+   {
+    "answer": "MOGA",
+    "article_id": "A21",
+    "topic": "current_affairs",
+    "story_id": 17,
+    "quote": "Actor Sonu Sood's sister, Malvika Sood, has been fielded from Moga.",
+    "full_name": "",
+    "in_headline": false
+   },
+   {
+    "answer": "KHANNA",
+    "article_id": "A21",
+    "topic": "current_affairs",
+    "story_id": 17,
+    "quote": "grandson of former Punjab chief minister Beant Singh, who has been nominated from Khanna.",
+    "full_name": "",
+    "in_headline": false
+   },
+   {
+    "answer": "SEBI",
+    "article_id": "A22",
+    "topic": "current_affairs",
+    "story_id": 18,
+    "quote": "has filed preliminary papers with market regulator Sebi for a Rs 3,000 crore initial public offering",
+    "full_name": "",
+    "in_headline": false
+   },
+   {
+    "answer": "ALTMAN",
+    "article_id": "A23",
+    "topic": "current_affairs",
+    "story_id": 19,
+    "quote": "OpenAI CEO Sam Altman continues to call for more comprehensive federal oversight",
+    "full_name": "Sam Altman",
+    "in_headline": true
+   },
+   {
+    "answer": "AYODHYA",
+    "article_id": "A24",
+    "topic": "current_affairs",
+    "story_id": 20,
+    "quote": "Yogi Adityanath will launch the Bharatiya Janata Party's (BJP) Jan Ashirwad Yatra campaign in Ayodhya",
+    "full_name": "",
+    "in_headline": true
+   },
+   {
+    "answer": "MANIFESTO",
+    "article_id": "A27",
+    "topic": "current_affairs",
+    "story_id": 20,
+    "quote": "get public suggestions in boxes for inclusion in the party’s Sankalp Patra (manifesto) for assembly elections",
+    "full_name": "",
+    "in_headline": false
+   },
+   {
+    "answer": "PERISCOPE",
+    "article_id": "A26",
+    "topic": "current_affairs",
+    "story_id": 22,
+    "quote": "The periscope camera is particularly interesting. It uses a folded optical arrangement to offer longer-range zoom",
+    "full_name": "",
+    "in_headline": false
+   },
+   {
+    "answer": "XIAOMI",
+    "article_id": "A26",
+    "topic": "current_affairs",
+    "story_id": 22,
+    "quote": "Xiaomi is bringing the Xiaomi 18 Pro to India.",
+    "full_name": "",
+    "in_headline": true
+   },
+   {
+    "answer": "MANILA",
+    "article_id": "A28",
+    "topic": "current_affairs",
+    "story_id": 23,
+    "quote": "Manila topped the list with growth of 16.4 per cent",
+    "full_name": "",
+    "in_headline": false
+   },
+   {
+    "answer": "NAIROBI",
+    "article_id": "A28",
+    "topic": "current_affairs",
+    "story_id": 23,
+    "quote": "followed by Nairobi (10.10 per cent) and Singapore (9.10 per cent).",
+    "full_name": "",
+    "in_headline": false
+   }
+  ],
+  "rejected_answers": [
+   {
+    "answer": "TOLLYWOOD",
+    "article_id": "A12",
+    "reason": "quote is not in the article"
+   }
+  ],
+  "clues": [
+   {
+    "id": "KISHAN-familiar",
+    "type": "familiar",
+    "answer": "KISHAN",
+    "article_id": "A1",
+    "story_id": 1,
+    "full_name": "Ishan Kishan",
+    "clue": "Which batter lost a BCCI contract, then helped India win the T20 World Cup?",
+    "quote": "Kishan, who was left out of the BCCI’s central contracts list before making a strong comeback",
+    "hard": false,
+    "rewritten": true,
+    "problems": {
+     "code": "clue has 14 words; the limit is 13"
+    },
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": null
+    },
+    "guesses": {
+     "no_news": [],
+     "headlines": [],
+     "article": []
+    },
+    "fact_check": null,
+    "first_version": {
+     "clue": "Wicketkeeper who played a key role in India's T20 World Cup triumph",
+     "quote": "making a strong comeback to play a key role in India's T20 World Cup triumph",
+     "hard": false,
+     "problems": {
+      "facts": "article does not support it: Article says Ishan Kishan's 1,343 runs and Indian T20 World Cup triumph; wicketkeeper role not stated in article."
+     },
+     "ranks": {
+      "no_news": null,
+      "headlines": null,
+      "article": 1
+     },
+     "guesses": {
+      "no_news": [
+       "KARTIK",
+       "SAMSON",
+       "BHARAT",
+       "PANDYA"
+      ],
+      "headlines": [
+       "KARTIK",
+       "SAMSON"
+      ],
+      "article": [
+       "KISHAN",
+       "SAMSON",
+       "JURAEL"
+      ]
+     },
+     "fact_check": {
+      "check": "Article says Ishan Kishan's 1,343 runs and Indian T20 World Cup triumph; wicketkeeper role not stated in article.",
+      "supported": false
+     }
+    }
+   },
+   {
+    "id": "KISHAN-detail",
+    "type": "detail",
+    "answer": "KISHAN",
+    "article_id": "A1",
+    "story_id": 1,
+    "full_name": "Ishan Kishan",
+    "clue": "Back spasms struck during whose 54-ball 82 against Sri Lanka?",
+    "quote": "Kishan, who battled back spasms during the latter stages of his innings",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "PANDYA"
+     ],
+     "headlines": [
+      "GAIKWA",
+      "JAISWA"
+     ],
+     "article": [
+      "KISHAN",
+      "CHAKRA"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Kishan battled back spasms during his innings and scored 82 off 54 balls vs Sri Lanka.",
+     "supported": true
+    }
+   },
+   {
+    "id": "CUTTACK-familiar",
+    "type": "familiar",
+    "answer": "CUTTACK",
+    "article_id": "A1",
+    "story_id": 1,
+    "full_name": "",
+    "clue": "City whose Barabati Stadium saw India power past Sri Lanka",
+    "quote": "power India to a record total at the Barabati Stadium",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "CUTTACK",
+      "KOLKATA",
+      "CHENNAI"
+     ],
+     "headlines": [
+      "CUTTACK",
+      "KOLKATA"
+     ],
+     "article": [
+      "CUTTACK",
+      "KOLKATA",
+      "CHENNAI"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says India beat Sri Lanka at Barabati Stadium in Cuttack.",
+     "supported": true
+    }
+   },
+   {
+    "id": "CUTTACK-detail",
+    "type": "detail",
+    "answer": "CUTTACK",
+    "article_id": "A1",
+    "story_id": 1,
+    "full_name": "",
+    "clue": "Where did India grab an unassailable 2-0 lead on Thursday?",
+    "quote": "take an unassailable 2-0 lead in the three-match series here on Thursday",
+    "hard": true,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [],
+     "headlines": [
+      "ODIHOME",
+      "VICTORY",
+      "BENGALS",
+      "NAGPURI"
+     ],
+     "article": [
+      "CUTTACK",
+      "KOLKATA",
+      "CHENNAI"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says India took unassailable 2-0 lead in Cuttack on Thursday.",
+     "supported": true
+    }
+   },
+   {
+    "id": "GAVASKAR-familiar",
+    "type": "familiar",
+    "answer": "GAVASKAR",
+    "article_id": "A2",
+    "story_id": 2,
+    "full_name": "Sunil Gavaskar",
+    "clue": "Batting great and former India captain, now 77",
+    "quote": "The 77-year-old cited the examples of star batters Virat Kohli and Rohit Sharma",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "GAVASKAR"
+     ],
+     "headlines": [
+      "GAVASKAR",
+      "TENDULKA",
+      "KAPILDEV"
+     ],
+     "article": [
+      "GAVASKAR",
+      "GAVASKER"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Gavaskar, former India captain, is a batting great; age 77 stated. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "GAVASKAR-detail",
+    "type": "detail",
+    "answer": "GAVASKAR",
+    "article_id": "A2",
+    "story_id": 2,
+    "full_name": "Sunil Gavaskar",
+    "clue": "Who wants people to be 'a bit lenient' with Shreyas Iyer?",
+    "quote": "people have got to be a bit lenient with him",
+    "hard": false,
+    "rewritten": true,
+    "problems": {
+     "no_news": "a solver without any news guessed it first"
+    },
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "GAVASKAR"
+     ],
+     "headlines": [
+      "GAVASKAR",
+      "PONTINGS"
+     ],
+     "article": [
+      "GAVASKAR",
+      "PATIENCE",
+      "LENIENCE",
+      "SELECTOR"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Gavaskar said people 'have got to be a bit lenient' with Iyer.",
+     "supported": true
+    },
+    "first_version": {
+     "clue": "Who says Kohli and Rohit have 'spoiled us' with their batting?",
+     "quote": "It is just that they have spoiled us because we have seen them bat well",
+     "hard": false,
+     "problems": {
+      "no_news": "a solver without any news guessed it first"
+     },
+     "ranks": {
+      "no_news": 1,
+      "headlines": 1,
+      "article": 1
+     },
+     "guesses": {
+      "no_news": [
+       "GAVASKAR"
+      ],
+      "headlines": [
+       "GAVASKAR"
+      ],
+      "article": [
+       "GAVASKAR"
+      ]
+     },
+     "fact_check": {
+      "check": "Article quotes Gavaskar saying Kohli and Rohit 'have spoiled us'. Supported.",
+      "supported": true
+     }
+    }
+   },
+   {
+    "id": "BENONI-familiar",
+    "type": "familiar",
+    "answer": "BENONI",
+    "article_id": "A3",
+    "story_id": 3,
+    "full_name": "",
+    "clue": "South African city where India's women face the Proteas on Saturday",
+    "quote": "beginning in Benoni on Saturday",
+    "hard": false,
+    "rewritten": true,
+    "problems": {
+     "article": "a solver with the article guessed DURBAN first"
+    },
+    "ranks": {
+     "no_news": 2,
+     "headlines": null,
+     "article": 2
+    },
+    "guesses": {
+     "no_news": [
+      "DURBAN",
+      "BENONI",
+      "CENTUR"
+     ],
+     "headlines": [
+      "DURBAN"
+     ],
+     "article": [
+      "DURBAN",
+      "BENONI"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says India's T20I series against South Africa begins in Benoni on Saturday. Answer Benoni matches.",
+     "supported": true
+    },
+    "first_version": {
+     "clue": "South African venue for Saturday's first India-South Africa women's T20I",
+     "quote": "India take on SA in Benoni on Saturday",
+     "hard": false,
+     "problems": {
+      "code": "supporting quote is not in the article"
+     },
+     "ranks": {
+      "no_news": null,
+      "headlines": null,
+      "article": null
+     },
+     "guesses": {
+      "no_news": [],
+      "headlines": [],
+      "article": []
+     },
+     "fact_check": null
+    }
+   },
+   {
+    "id": "BENONI-detail",
+    "type": "detail",
+    "answer": "BENONI",
+    "article_id": "A3",
+    "story_id": 3,
+    "full_name": "",
+    "clue": "Where do India's women begin their last T20I tune-up before the Champions Trophy?",
+    "quote": "three-match T20I series against South Africa, beginning in Benoni on Saturday",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "NAGPUR",
+      "MUMBAI",
+      "INDORE"
+     ],
+     "headlines": [
+      "DURBAN"
+     ],
+     "article": [
+      "BENONI",
+      "CUTTAK",
+      "MUMBAI",
+      "INDORE"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says India's T20I series against South Africa begins in Benoni on Saturday; matches the answer.",
+     "supported": true
+    }
+   },
+   {
+    "id": "ERIGAISI-familiar",
+    "type": "familiar",
+    "answer": "ERIGAISI",
+    "article_id": "A4",
+    "story_id": 4,
+    "full_name": "Arjun Erigaisi",
+    "clue": "Chess star named among India's medal hopes alongside Praggnanandhaa and Humpy",
+    "quote": "Arjun Erigaisi, R Praggnanandhaa, D. Harika and Koneru Humpy among the main contenders",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "GUKESHDO",
+      "ARJUNERI",
+      "VAISHALI",
+      "NAKAMURA"
+     ],
+     "headlines": [
+      "ARJUNRAM",
+      "ARJUNERI",
+      "VIDITGUJ",
+      "GUKESHDO",
+      "NAKAMURA"
+     ],
+     "article": [
+      "ERIGAISI",
+      "CHITHAMB",
+      "NIHALSAR"
+     ]
+    },
+    "fact_check": {
+     "check": "Article names Arjun Erigaisi among India's medal contenders alongside Praggnanandhaa and Humpy.",
+     "supported": true
+    }
+   },
+   {
+    "id": "ERIGAISI-detail",
+    "type": "detail",
+    "answer": "ERIGAISI",
+    "article_id": "A4",
+    "story_id": 4,
+    "full_name": "Arjun Erigaisi",
+    "clue": "Who took home bronze in both rapid and blitz last time?",
+    "quote": "Erigaisi won bronze medals in both rapid and blitz at the previous edition",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "PRAGGNAN",
+      "VAISHALI",
+      "NAKAMURA"
+     ],
+     "headlines": [],
+     "article": [
+      "ERIGAISI",
+      "PRAGGNAN"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Erigaisi won bronze in both rapid and blitz at the previous edition.",
+     "supported": true
+    }
+   },
+   {
+    "id": "PASSPORT-familiar",
+    "type": "familiar",
+    "answer": "PASSPORT",
+    "article_id": "A4",
+    "story_id": 4,
+    "full_name": "",
+    "clue": "Travel booklet where a player's Turkish visa might sit",
+    "quote": "misplaced his passport which also contained his Turkish visa",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "PASSPORT",
+      "BROCHURE"
+     ],
+     "headlines": [
+      "PASSPORT",
+      "BROCHURE",
+      "HANDBOOK"
+     ],
+     "article": [
+      "PASSPORT",
+      "DOCUMENT",
+      "HANDBOOK"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Nihal Sarin misplaced passport which contained his Turkish visa; clue describes passport as where visa sits.",
+     "supported": true
+    }
+   },
+   {
+    "id": "PASSPORT-detail",
+    "type": "detail",
+    "answer": "PASSPORT",
+    "article_id": "A4",
+    "story_id": 4,
+    "full_name": "",
+    "clue": "Which missing document could keep Nihal Sarin from challenging Carlsen in Istanbul?",
+    "quote": "The Indian Grandmaster recently misplaced his passport which also contained his Turkish visa.",
+    "hard": false,
+    "rewritten": true,
+    "problems": {
+     "no_news": "a solver without any news guessed it first"
+    },
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "PASSPORT",
+      "DOCUMENT"
+     ],
+     "headlines": [
+      "PASSPORT"
+     ],
+     "article": [
+      "PASSPORT",
+      "DOCUMENT"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Nihal Sarin misplaced his passport, which contained his Turkish visa, and his participation is uncertain. Clue implies the passport could keep him out, which is supported.",
+     "supported": true
+    },
+    "first_version": {
+     "clue": "What has Nihal Sarin misplaced, putting his Istanbul trip in doubt?",
+     "quote": "The Indian Grandmaster recently misplaced his passport",
+     "hard": true,
+     "problems": {
+      "no_news": "a solver without any news guessed it first"
+     },
+     "ranks": {
+      "no_news": 1,
+      "headlines": 1,
+      "article": 1
+     },
+     "guesses": {
+      "no_news": [
+       "PASSPORT"
+      ],
+      "headlines": [
+       "PASSPORT",
+       "CHESSSET"
+      ],
+      "article": [
+       "PASSPORT",
+       "DOCUMENT"
+      ]
+     },
+     "fact_check": {
+      "check": "Article says Nihal Sarin recently misplaced his passport, putting participation uncertain.",
+      "supported": true
+     }
+    }
+   },
+   {
+    "id": "EMERY-familiar",
+    "type": "familiar",
+    "answer": "EMERY",
+    "article_id": "A6",
+    "story_id": 5,
+    "full_name": "Unai Emery",
+    "clue": "Manager who has Aston Villa flying high",
+    "quote": "Unai Emery's Aston Villa are now flying high",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "EMERY",
+      "MOYES",
+      "POCHE"
+     ],
+     "headlines": [
+      "EMERY",
+      "SLOTT"
+     ],
+     "article": [
+      "EMERY",
+      "FARKE",
+      "FRANK",
+      "POCHE"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Unai Emery's Aston Villa are flying high.",
+     "supported": true
+    }
+   },
+   {
+    "id": "EMERY-detail",
+    "type": "detail",
+    "answer": "EMERY",
+    "article_id": "A6",
+    "story_id": 5,
+    "full_name": "Unai Emery",
+    "clue": "Who gets the most from his players, better than anybody, says Carragher?",
+    "quote": "I don't think anybody has done that better than Unai Emery",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "KLOPP"
+     ],
+     "headlines": [
+      "KLOPP"
+     ],
+     "article": [
+      "EMERY",
+      "FRANK",
+      "FARKE",
+      "CARRY"
+     ]
+    },
+    "fact_check": {
+     "check": "Carragher says nobody has got more from players than Unai Emery since he came to the Premier League.",
+     "supported": true
+    }
+   },
+   {
+    "id": "MURPHY-familiar",
+    "type": "familiar",
+    "answer": "MURPHY",
+    "article_id": "A7",
+    "story_id": 6,
+    "full_name": "Todd Murphy",
+    "clue": "Off-spinner recalled by Australia for the Boxing Day Test",
+    "quote": "off-spinner Murphy, the local Victorian boy",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "MURPHY"
+     ],
+     "headlines": [
+      "MURPHY",
+      "LYONNE",
+      "KUHNEM",
+      "BOLAND"
+     ],
+     "article": [
+      "MURPHY",
+      "SWEPSO",
+      "KUHNEM",
+      "NATHAN"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Australia recalled off-spinner Todd Murphy for the Boxing Day Test.",
+     "supported": true
+    }
+   },
+   {
+    "id": "MURPHY-detail",
+    "type": "detail",
+    "answer": "MURPHY",
+    "article_id": "A7",
+    "story_id": 6,
+    "full_name": "Todd Murphy",
+    "clue": "Which 'local Victorian boy' is replacing Mitchell Swepson?",
+    "quote": "Murphy will come in for Mitchell Swepson",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [],
+     "headlines": [
+      "MURPHY",
+      "HAZLEW"
+     ],
+     "article": [
+      "MURPHY",
+      "CUMMIN"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Murphy, the local Victorian boy, replaces Swepson; supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "RIZVI-familiar",
+    "type": "familiar",
+    "answer": "RIZVI",
+    "article_id": "A9",
+    "story_id": 8,
+    "full_name": "Sameer Rizvi",
+    "clue": "UP batter who broke Ruturaj Gaikwad's six-hitting record",
+    "quote": "he broke Ruturaj Gaikwad’s Vijay Hazare Trophy record of 16 sixes",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "RINKU",
+      "SINGH"
+     ],
+     "headlines": [
+      "RIZVI",
+      "SAMEE",
+      "KUMAR",
+      "SINGH",
+      "YADAV"
+     ],
+     "article": [
+      "RIZVI",
+      "GOSWA",
+      "NIGAM",
+      "TYAGI",
+      "ANSAR"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Rizvi broke Gaikwad's record of 16 sixes with 17 sixes; supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "RIZVI-detail",
+    "type": "detail",
+    "answer": "RIZVI",
+    "article_id": "A9",
+    "story_id": 8,
+    "full_name": "Sameer Rizvi",
+    "clue": "Who reached fifty off 34 balls without hitting a single four?",
+    "quote": "reaching 50 from 34 balls without finding the boundary for a four",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "KOHLI",
+      "ROHIT",
+      "SURYA"
+     ],
+     "headlines": [
+      "RIZVI",
+      "JUREL"
+     ],
+     "article": [
+      "RIZVI",
+      "GOSWA",
+      "NIGAM"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Rizvi reached 50 from 34 balls without a four; supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "CENTURION-familiar",
+    "type": "familiar",
+    "answer": "CENTURION",
+    "article_id": "A10",
+    "story_id": 7,
+    "full_name": "",
+    "clue": "South African venue for England's second Test",
+    "quote": "ahead of the second Test against South Africa after Asa Tribe missed",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "CENTURION"
+     ],
+     "headlines": [],
+     "article": [
+      "CENTURION"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says England's second Test is at Centurion (Christmas Eve practice at Centurion).",
+     "supported": true
+    }
+   },
+   {
+    "id": "CENTURION-detail",
+    "type": "detail",
+    "answer": "CENTURION",
+    "article_id": "A10",
+    "story_id": 7,
+    "full_name": "",
+    "clue": "Where did England practise on Christmas Eve without the unwell Asa Tribe?",
+    "quote": "Asa Tribe missed the team’s Christmas Eve practice session at Centurion",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "MELBOURNE"
+     ],
+     "headlines": [
+      "CENTURION"
+     ],
+     "article": [
+      "CENTURION",
+      "WANDERERS",
+      "KINGSMEAD"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says England missed/practised Christmas Eve at Centurion while Tribe was ill.",
+     "supported": true
+    }
+   },
+   {
+    "id": "KING-familiar",
+    "type": "familiar",
+    "answer": "KING",
+    "article_id": "A11",
+    "story_id": 9,
+    "full_name": "",
+    "clue": "Shah Rukh Khan's big-screen return after a three-year gap",
+    "quote": "the actor’s return to the big screen after a three-year gap",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "KING",
+      "ZERO"
+     ],
+     "headlines": [
+      "KING",
+      "JAWA",
+      "DUNK",
+      "ZERO"
+     ],
+     "article": [
+      "KING",
+      "PATH",
+      "JAWA",
+      "DUNK"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says King marked Shah Rukh Khan's return to big screen after three-year gap.",
+     "supported": true
+    }
+   },
+   {
+    "id": "KING-detail",
+    "type": "detail",
+    "answer": "KING",
+    "article_id": "A11",
+    "story_id": 9,
+    "full_name": "",
+    "clue": "Which film's release brought cake-cutting outside theatres on Thursday?",
+    "quote": "large gatherings outside theatres, early-morning screenings, music, dancing and cake-cutting",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [],
+     "headlines": [
+      "KING",
+      "DHUR",
+      "OBSE"
+     ],
+     "article": [
+      "KING",
+      "FILM"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says release of King on Thursday saw cake-cutting outside theatres.",
+     "supported": true
+    }
+   },
+   {
+    "id": "SUHANA-familiar",
+    "type": "familiar",
+    "answer": "SUHANA",
+    "article_id": "A11",
+    "story_id": 9,
+    "full_name": "Suhana Khan",
+    "clue": "Daughter of the superstar behind 'Jawan' and 'Pathaan'",
+    "quote": "his first on-screen collaboration with daughter Suhana Khan",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "SUHANA",
+      "KHUSHI"
+     ],
+     "headlines": [
+      "SUHANA",
+      "ALIYAH",
+      "KHUSHI",
+      "ARYAMN"
+     ],
+     "article": [
+      "SUHANA"
+     ]
+    },
+    "fact_check": {
+     "check": "Article names Suhana Khan as daughter, but does not say she is daughter of Jawan/Pathaan star; article only mentions Jawan and Pathaan as his releases; Shah Rukh is father of Suhana, which the article states.",
+     "supported": true
+    }
+   },
+   {
+    "id": "SUHANA-detail",
+    "type": "detail",
+    "answer": "SUHANA",
+    "article_id": "A11",
+    "story_id": 9,
+    "full_name": "Suhana Khan",
+    "clue": "'King' marks Shah Rukh's first on-screen collaboration with whom?",
+    "quote": "his first on-screen collaboration with daughter Suhana Khan",
+    "hard": false,
+    "rewritten": true,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "PREITY"
+     ],
+     "headlines": [],
+     "article": [
+      "SUHANA",
+      "ANANYA"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Suhana Khan is Shah Rukh's daughter and their first on-screen collaboration in King.",
+     "supported": true
+    },
+    "first_version": {
+     "clue": "Whose first screen pairing with her father added to 'King' excitement?",
+     "quote": "The excitement was also fuelled by",
+     "hard": false,
+     "problems": {
+      "no_news": "a solver without any news guessed it first"
+     },
+     "ranks": {
+      "no_news": 1,
+      "headlines": null,
+      "article": 1
+     },
+     "guesses": {
+      "no_news": [
+       "SUHANA",
+       "ANANYA"
+      ],
+      "headlines": [],
+      "article": [
+       "SUHANA",
+       "SHAHRU"
+      ]
+     },
+     "fact_check": {
+      "check": "Article says King was Shah Rukh's first on-screen collaboration with daughter Suhana Khan, fuelling excitement.",
+      "supported": true
+     }
+    }
+   },
+   {
+    "id": "TAHIL-familiar",
+    "type": "familiar",
+    "answer": "TAHIL",
+    "article_id": "A19",
+    "story_id": 11,
+    "full_name": "Dalip Tahil",
+    "clue": "Surname of the veteran who posted a sarcastic video about Naseeruddin Shah",
+    "quote": "The actor took to social media to share a video in which he took a sarcastic dig",
+    "hard": false,
+    "rewritten": true,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "KAPUR",
+      "SINHA",
+      "MEHTA"
+     ],
+     "headlines": [
+      "TAHIL",
+      "MEHRA"
+     ],
+     "article": [
+      "TAHIL",
+      "DALIP",
+      "SINGH"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Dalip Tahil posted a sarcastic video about Naseeruddin Shah; surname Tahil.",
+     "supported": true
+    },
+    "first_version": {
+     "clue": "Veteran actor who calls Naseeruddin Shah his friend",
+     "quote": "my friend, Naseeruddin Shah, has been stricken by the syndrome",
+     "hard": false,
+     "problems": {
+      "code": "Dalip has as many letters as the answer, so the clue must say \"surname\" or \"first name\""
+     },
+     "ranks": {
+      "no_news": null,
+      "headlines": null,
+      "article": null
+     },
+     "guesses": {
+      "no_news": [],
+      "headlines": [],
+      "article": []
+     },
+     "fact_check": null
+    }
+   },
+   {
+    "id": "TAHIL-detail",
+    "type": "detail",
+    "answer": "TAHIL",
+    "article_id": "A19",
+    "story_id": 11,
+    "full_name": "Dalip Tahil",
+    "clue": "Surname of the actor who says he is 'tottering into antiquity'",
+    "quote": "who are tottering into antiquity like myself",
+    "hard": false,
+    "rewritten": true,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "KAPUR",
+      "BACHC",
+      "NANDY"
+     ],
+     "headlines": [
+      "TAHIL",
+      "RANAT"
+     ],
+     "article": [
+      "TAHIL",
+      "KAPUR"
+     ]
+    },
+    "fact_check": {
+     "check": "Article quotes Tahil saying senior actors are 'tottering into antiquity like myself'.",
+     "supported": true
+    },
+    "first_version": {
+     "clue": "Who joked that Naseeruddin had revisited 'Albert Pinto' and got angry again?",
+     "quote": "he has revisited a film that he did many years ago",
+     "hard": false,
+     "problems": {
+      "code": "Dalip has as many letters as the answer, so the clue must say \"surname\" or \"first name\""
+     },
+     "ranks": {
+      "no_news": null,
+      "headlines": null,
+      "article": null
+     },
+     "guesses": {
+      "no_news": [],
+      "headlines": [],
+      "article": []
+     },
+     "fact_check": null
+    }
+   },
+   {
+    "id": "RAPPER-familiar",
+    "type": "familiar",
+    "answer": "RAPPER",
+    "article_id": "A14",
+    "story_id": 12,
+    "full_name": "",
+    "clue": "What kind of music artist is Bigg Boss winner Yung DSA?",
+    "quote": "the rapper has been receiving congratulatory messages from fans",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "RAPPER",
+      "SINGER"
+     ],
+     "headlines": [
+      "RAPPER",
+      "SINGER"
+     ],
+     "article": [
+      "RAPPER",
+      "SINGER",
+      "ARTIST",
+      "MAKERS"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Yung DSA is a rapper; clue matches.",
+     "supported": true
+    }
+   },
+   {
+    "id": "RAPPER-detail",
+    "type": "detail",
+    "answer": "RAPPER",
+    "article_id": "A14",
+    "story_id": 12,
+    "full_name": "",
+    "clue": "Selfie-seekers swarmed what kind of artist outside Siddhivinayak Temple?",
+    "quote": "the rapper stepped outside, where a large group of fans surrounded him",
+    "hard": true,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 2,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "SINGER",
+      "DANCER",
+      "AUTHOR"
+     ],
+     "headlines": [
+      "SINGER",
+      "RAPPER"
+     ],
+     "article": [
+      "RAPPER",
+      "SINGER",
+      "ARTIST"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says fans swarmed Yung, a rapper, outside the temple; clue matches.",
+     "supported": true
+    }
+   },
+   {
+    "id": "SHRADDHA-familiar",
+    "type": "familiar",
+    "answer": "SHRADDHA",
+    "article_id": "A15",
+    "story_id": 13,
+    "full_name": "Shraddha Kapoor",
+    "clue": "Actress whose performance in 'Eetha' won Kangana Ranaut's praise",
+    "quote": "Kangana Ranaut praises Shraddha Kapoor's performance in Eetha",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "PARVATHY",
+      "SAMANTHA"
+     ],
+     "headlines": [
+      "SHRADDHA"
+     ],
+     "article": [
+      "SHRADDHA",
+      "VITHABAI"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Kangana praised Shraddha Kapoor's performance in Eetha; clue matches.",
+     "supported": true
+    }
+   },
+   {
+    "id": "SHRADDHA-detail",
+    "type": "detail",
+    "answer": "SHRADDHA",
+    "article_id": "A15",
+    "story_id": 13,
+    "full_name": "Shraddha Kapoor",
+    "clue": "Who told Kangana, 'Ab main Haq se celebrate karoongi'?",
+    "quote": "She wrote, \"Ab main Haq se celebrate karoongi.",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "HARSHITA"
+     ],
+     "headlines": [
+      "SHRADDHA"
+     ],
+     "article": [
+      "SHRADDHA",
+      "PRIYANKA"
+     ]
+    },
+    "fact_check": {
+     "check": "Article quotes Shraddha writing 'Ab main Haq se celebrate karoongi'; clue matches.",
+     "supported": true
+    }
+   },
+   {
+    "id": "LAVANI-familiar",
+    "type": "familiar",
+    "answer": "LAVANI",
+    "article_id": "A15",
+    "story_id": 13,
+    "full_name": "",
+    "clue": "Vithabai Narayangaonkar was a renowned performer of what?",
+    "quote": "renowned Lavani performer Vithabai Bhau Mang Narayangaonkar",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "LAVANI",
+      "KATHAK",
+      "KIRTAN"
+     ],
+     "headlines": [
+      "LAVANI",
+      "KIRTAN",
+      "POWADA",
+      "BHAJAN"
+     ],
+     "article": [
+      "LAVANI"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Vithabai Bhau Mang Narayangaonkar was a renowned Lavani performer; clue matches.",
+     "supported": true
+    }
+   },
+   {
+    "id": "LAVANI-detail",
+    "type": "detail",
+    "answer": "LAVANI",
+    "article_id": "A15",
+    "story_id": 13,
+    "full_name": "",
+    "clue": "Which style made the woman who inspired Shraddha's 'Eetha' role renowned?",
+    "quote": "inspired by the life of renowned Lavani performer Vithabai Bhau Mang Narayangaonkar",
+    "hard": false,
+    "rewritten": true,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "KATHAK",
+      "ODISSI"
+     ],
+     "headlines": [
+      "KATHAK",
+      "ODISSI"
+     ],
+     "article": [
+      "LAVANI"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Vithabai Bhau Mang Narayangaonkar was a renowned Lavani performer; Eetha is inspired by her life.",
+     "supported": true
+    },
+    "first_version": {
+     "clue": "Randeep Hooda's film 'Eetha' draws on a star of which art?",
+     "quote": "inspired by the life of renowned Lavani performer",
+     "hard": true,
+     "problems": {
+      "article": "a solver with the article had no answer"
+     },
+     "ranks": {
+      "no_news": null,
+      "headlines": null,
+      "article": null
+     },
+     "guesses": {
+      "no_news": [
+       "ASTRON",
+       "THEATR",
+       "SCULPT"
+      ],
+      "headlines": [
+       "CINEMA"
+      ],
+      "article": []
+     },
+     "fact_check": {
+      "check": "Article says Eetha is inspired by Lavani performer Vithabai; clue matches.",
+      "supported": true
+     }
+    }
+   },
+   {
+    "id": "ALANNA-familiar",
+    "type": "familiar",
+    "answer": "ALANNA",
+    "article_id": "A17",
+    "story_id": 14,
+    "full_name": "Alanna Panday",
+    "clue": "First name of the sister of 'Saiyaara' star Ahaan",
+    "quote": "Saiyaara star Ahaan Panday’s sister Alanna Panday",
+    "hard": false,
+    "rewritten": true,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 2,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "ANANYA"
+     ],
+     "headlines": [
+      "ANANYA",
+      "ALANNA"
+     ],
+     "article": [
+      "ALANNA",
+      "ANANYA",
+      "ISHAAN"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Alanna Panday is Ahaan Panday's sister.",
+     "supported": true
+    },
+    "first_version": {
+     "clue": "Ananya's content-creator cousin, now a mother of two",
+     "quote": "The content creator, who is also Ananya Panday’s cousin",
+     "hard": false,
+     "problems": {
+      "code": "Panday has as many letters as the answer, so the clue must say \"surname\" or \"first name\""
+     },
+     "ranks": {
+      "no_news": null,
+      "headlines": null,
+      "article": null
+     },
+     "guesses": {
+      "no_news": [],
+      "headlines": [],
+      "article": []
+     },
+     "fact_check": null
+    }
+   },
+   {
+    "id": "ALANNA-detail",
+    "type": "detail",
+    "answer": "ALANNA",
+    "article_id": "A17",
+    "story_id": 14,
+    "full_name": "Alanna Panday",
+    "clue": "First name of the mum whose son River now has a sister",
+    "quote": "The couple embraced parenthood for the first time in July 2024 with the arrival",
+    "hard": false,
+    "rewritten": true,
+    "problems": {
+     "code": "uses the same fact as the other clue"
+    },
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": null
+    },
+    "guesses": {
+     "no_news": [],
+     "headlines": [],
+     "article": []
+    },
+    "fact_check": null,
+    "first_version": {
+     "clue": "Who announced a Christmas arrival with just two words, 'She's here'?",
+     "quote": "the new mother kept her caption short and sweet, writing, \"She's here\"",
+     "hard": false,
+     "problems": {
+      "code": "Panday has as many letters as the answer, so the clue must say \"surname\" or \"first name\""
+     },
+     "ranks": {
+      "no_news": null,
+      "headlines": null,
+      "article": null
+     },
+     "guesses": {
+      "no_news": [],
+      "headlines": [],
+      "article": []
+     },
+     "fact_check": null
+    }
+   },
+   {
+    "id": "OBSESSION-familiar",
+    "type": "familiar",
+    "answer": "OBSESSION",
+    "article_id": "A18",
+    "story_id": 15,
+    "full_name": "",
+    "clue": "Curry Barker's psychological horror hit",
+    "quote": "Obsession was the directorial debut for Curry Barker",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "LOVEHURTS",
+      "FIRSTRATE",
+      "HOLLOWING",
+      "NIGHTMARE"
+     ],
+     "headlines": [
+      "OBSESSION",
+      "POSSESSED",
+      "NIGHTMARE",
+      "CURSEDOUT"
+     ],
+     "article": [
+      "OBSESSION",
+      "POSSESSED",
+      "NIGHTMARE",
+      "BEWITCHED"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Obsession is Curry Barker's psychological horror film, a box-office hit; clue matches.",
+     "supported": true
+    }
+   },
+   {
+    "id": "OBSESSION-detail",
+    "type": "detail",
+    "answer": "OBSESSION",
+    "article_id": "A18",
+    "story_id": 15,
+    "full_name": "",
+    "clue": "Which smash would its own director probably 'reshoot' from start to finish?",
+    "quote": "If I could go back, I would probably reshoot the entire film.",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [],
+     "headlines": [
+      "OBSESSION"
+     ],
+     "article": [
+      "OBSESSION",
+      "FILMOBSES"
+     ]
+    },
+    "fact_check": {
+     "check": "Article quotes Barker saying he would probably reshoot the entire film; clue matches.",
+     "supported": true
+    }
+   },
+   {
+    "id": "WILLOW-familiar",
+    "type": "familiar",
+    "answer": "WILLOW",
+    "article_id": "A18",
+    "story_id": 15,
+    "full_name": "One Wish Willow",
+    "clue": "Tree name carried by the cursed novelty in 'Obsession'",
+    "quote": "a cursed novelty object called the ‘One Wish Willow’",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [],
+     "headlines": [
+      "WILLOW"
+     ],
+     "article": [
+      "WILLOW",
+      "CEDARS",
+      "BIRCHE",
+      "ASPENS"
+     ]
+    },
+    "fact_check": {
+     "check": "Article names the cursed novelty object as the 'One Wish Willow'; clue matches.",
+     "supported": true
+    }
+   },
+   {
+    "id": "WILLOW-detail",
+    "type": "detail",
+    "answer": "WILLOW",
+    "article_id": "A18",
+    "story_id": 15,
+    "full_name": "One Wish Willow",
+    "clue": "Final word in the name of Bear's cursed love-seeking novelty",
+    "quote": "uses a cursed novelty object called the ‘One Wish Willow’",
+    "hard": true,
+    "rewritten": true,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "DREAMS",
+      "BRIDGE",
+      "VANITY",
+      "SEEKER"
+     ],
+     "headlines": [
+      "LOVERS"
+     ],
+     "article": [
+      "WILLOW",
+      "WISHES",
+      "CURSED"
+     ]
+    },
+    "fact_check": {
+     "check": "Article names the cursed object 'One Wish Willow'; final word is Willow.",
+     "supported": true
+    },
+    "first_version": {
+     "clue": "Bear turns to a cursed what to make Nikki love him?",
+     "quote": "to make his longtime crush and colleague Nikki fall in love with him",
+     "hard": true,
+     "problems": {
+      "article": "a solver with the article guessed BARTHO first"
+     },
+     "ranks": {
+      "no_news": null,
+      "headlines": null,
+      "article": null
+     },
+     "guesses": {
+      "no_news": [
+       "KOALAS",
+       "BEARDS",
+       "PANDAS",
+       "LAVISH",
+       "CHARMS"
+      ],
+      "headlines": [
+       "BRIDGE",
+       "CHARMS",
+       "SPELLS",
+       "CRAVES",
+       "SONNET"
+      ],
+      "article": [
+       "BARTHO",
+       "BENDER",
+       "BREWER",
+       "BLAKER",
+       "BUTLER"
+      ]
+     },
+     "fact_check": {
+      "check": "Article says Bear uses the cursed 'One Wish Willow' to make Nikki fall in love with him; clue matches.",
+      "supported": true
+     }
+    }
+   },
+   {
+    "id": "MOGA-familiar",
+    "type": "familiar",
+    "answer": "MOGA",
+    "article_id": "A21",
+    "story_id": 17,
+    "full_name": "",
+    "clue": "Punjab seat where Sonu Sood's sister is the Congress candidate",
+    "quote": "Actor Sonu Sood's sister, Malvika Sood, has been fielded from Moga.",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "ARTI",
+      "MALA",
+      "RANI"
+     ],
+     "headlines": [
+      "MOGA",
+      "AMRI",
+      "SANG",
+      "PATI",
+      "DASU"
+     ],
+     "article": [
+      "MOGA",
+      "ZIRA",
+      "GILL"
+     ]
+    },
+    "fact_check": {
+     "check": "Article lists Malvika Sood fielded from Moga; she is Sonu Sood's sister. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "MOGA-detail",
+    "type": "detail",
+    "answer": "MOGA",
+    "article_id": "A21",
+    "story_id": 17,
+    "full_name": "",
+    "clue": "Where is Malvika Sood trying again after losing in 2022?",
+    "quote": "She had contested the 2022 Punjab Assembly elections from the same constituency but lost.",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "MISS",
+      "GOLF"
+     ],
+     "headlines": [],
+     "article": [
+      "MOGA",
+      "ZIRA"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says she contested 2022 from Moga and lost; she is now fielded there. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "KHANNA-familiar",
+    "type": "familiar",
+    "answer": "KHANNA",
+    "article_id": "A21",
+    "story_id": 17,
+    "full_name": "",
+    "clue": "Punjab constituency where Congress has fielded Gurkirat Singh",
+    "quote": "Gurkirat Singh, grandson of former Punjab chief minister Beant Singh",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "LUDHIA",
+      "AMRITS",
+      "PATIAL",
+      "JALAND",
+      "ANANDP"
+     ],
+     "headlines": [
+      "BATHIN",
+      "JALAND",
+      "PATIAL",
+      "AMRITS"
+     ],
+     "article": [
+      "KHANNA"
+     ]
+    },
+    "fact_check": {
+     "check": "Article lists Gurkirat Singh nominated from Khanna. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "KHANNA-detail",
+    "type": "detail",
+    "answer": "KHANNA",
+    "article_id": "A21",
+    "story_id": 17,
+    "full_name": "",
+    "clue": "Beant Singh's grandson will fight the 2027 election from which seat?",
+    "quote": "grandson of former Punjab chief minister Beant Singh, who has been nominated from Khanna",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "JAIPUR",
+      "PATIAL",
+      "BHATHE",
+      "AMRITS",
+      "KHADUR"
+     ],
+     "headlines": [
+      "JALAND",
+      "GURDAS",
+      "AMRITS",
+      "MOHALI",
+      "BATALA"
+     ],
+     "article": [
+      "KHANNA",
+      "DIRBAS",
+      "MOGASH",
+      "GILLES",
+      "BALLAR"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Gurkirat Singh is Beant Singh's grandson, nominated from Khanna. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "SEBI-familiar",
+    "type": "familiar",
+    "answer": "SEBI",
+    "article_id": "A22",
+    "story_id": 18,
+    "full_name": "",
+    "clue": "India's market regulator, known by a short name",
+    "quote": "filed preliminary papers with market regulator Sebi",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "SEBI",
+      "TRAI",
+      "ASCI"
+     ],
+     "headlines": [
+      "SEBI",
+      "IRDA"
+     ],
+     "article": [
+      "SEBI"
+     ]
+    },
+    "fact_check": {
+     "check": "Article names Sebi as the market regulator; the clue's 'short name' is consistent. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "SEBI-detail",
+    "type": "detail",
+    "answer": "SEBI",
+    "article_id": "A22",
+    "story_id": 18,
+    "full_name": "",
+    "clue": "EQT's plan to cash in on Straive landed on whose desk?",
+    "quote": "Straive has filed preliminary papers with market regulator Sebi",
+    "hard": false,
+    "rewritten": true,
+    "problems": {
+     "article": "a solver with the article guessed DESK first"
+    },
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 2
+    },
+    "guesses": {
+     "no_news": [
+      "DESK",
+      "HEAD",
+      "TEAM",
+      "BOSS"
+     ],
+     "headlines": [
+      "DESK"
+     ],
+     "article": [
+      "DESK",
+      "SEBI"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Straive's IPO papers were filed with Sebi, the regulator, for the EQT offer.",
+     "supported": true
+    },
+    "first_version": {
+     "clue": "Who received Straive's draft papers for a Rs 3,000 crore share sale?",
+     "quote": "Straive has filed preliminary papers with market regulator Sebi for a Rs 3,000 crore",
+     "hard": false,
+     "problems": {
+      "no_news": "a solver without any news guessed it first"
+     },
+     "ranks": {
+      "no_news": 1,
+      "headlines": 1,
+      "article": 1
+     },
+     "guesses": {
+      "no_news": [
+       "SEBI"
+      ],
+      "headlines": [
+       "SEBI"
+      ],
+      "article": [
+       "SEBI",
+       "AXIS",
+       "IIFL",
+       "BOFA"
+      ]
+     },
+     "fact_check": {
+      "check": "Article says Straive filed DRHP with Sebi for Rs 3,000 crore IPO. Supported.",
+      "supported": true
+     }
+    }
+   },
+   {
+    "id": "ALTMAN-familiar",
+    "type": "familiar",
+    "answer": "ALTMAN",
+    "article_id": "A23",
+    "story_id": 19,
+    "full_name": "Sam Altman",
+    "clue": "The chief executive of OpenAI",
+    "quote": "OpenAI CEO Sam Altman continues to call for more comprehensive federal oversight",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "ALTMAN",
+      "SAMALT"
+     ],
+     "headlines": [
+      "ALTMAN",
+      "SAMALT",
+      "BROCKM",
+      "SUTSKE",
+      "MURATI"
+     ],
+     "article": [
+      "ALTMAN",
+      "AMODEI"
+     ]
+    },
+    "fact_check": {
+     "check": "Article identifies Sam Altman as OpenAI CEO. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "ALTMAN-detail",
+    "type": "detail",
+    "answer": "ALTMAN",
+    "article_id": "A23",
+    "story_id": 19,
+    "full_name": "Sam Altman",
+    "clue": "Who says AI is now 'smarter than people in some important ways'?",
+    "quote": "\"Models are now smarter than people in some important ways",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 2,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "HINTON",
+      "ALTMAN",
+      "AMODEI"
+     ],
+     "headlines": [
+      "ALTMAN",
+      "HINTON",
+      "BENGIO"
+     ],
+     "article": [
+      "ALTMAN",
+      "AMODEI"
+     ]
+    },
+    "fact_check": {
+     "check": "Article quotes Altman writing that models are smarter than people in some important ways. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "AYODHYA-familiar",
+    "type": "familiar",
+    "answer": "AYODHYA",
+    "article_id": "A24",
+    "story_id": 20,
+    "full_name": "",
+    "clue": "City where you would find the Shri Ram Janmabhoomi Mandir",
+    "quote": "visited Ayodhya, where he inaugurated the Hutatma Smarak",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "AYODHYA",
+      "MATHURA"
+     ],
+     "headlines": [
+      "AYODHYA",
+      "LUCKNOW",
+      "MATHURA"
+     ],
+     "article": [
+      "AYODHYA",
+      "MATHURA",
+      "LUCKNOW"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Shri Ram Janmabhoomi Mandir visited in Ayodhya; clue asks city where it is found. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "AYODHYA-detail",
+    "type": "detail",
+    "answer": "AYODHYA",
+    "article_id": "A24",
+    "story_id": 20,
+    "full_name": "",
+    "clue": "In which city was Yogi Adityanath to launch the Jan Ashirwad campaign?",
+    "quote": "will launch the Bharatiya Janata Party's (BJP) Jan Ashirwad Yatra campaign in Ayodhya",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 3,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "LUCKNOW",
+      "MATHURA",
+      "AYODHYA"
+     ],
+     "headlines": [
+      "AYODHYA",
+      "LUCKNOW",
+      "MATHURA"
+     ],
+     "article": [
+      "AYODHYA",
+      "MATHURA",
+      "LUCKNOW"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Yogi Adityanath launches Jan Ashirwad Yatra in Ayodhya on Friday. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "MANIFESTO-familiar",
+    "type": "familiar",
+    "answer": "MANIFESTO",
+    "article_id": "A27",
+    "story_id": 20,
+    "full_name": "",
+    "clue": "The BJP's 'Sankalp Patra' is better known as what?",
+    "quote": "the party’s Sankalp Patra (manifesto) for assembly elections",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "MANIFESTO",
+      "GUARANTEE"
+     ],
+     "headlines": [
+      "MANIFESTO",
+      "PROGRAMME",
+      "ASSURANCE"
+     ],
+     "article": [
+      "MANIFESTO",
+      "PROPOSALS"
+     ]
+    },
+    "fact_check": {
+     "check": "Article calls Sankalp Patra the party's manifesto. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "MANIFESTO-detail",
+    "type": "detail",
+    "answer": "MANIFESTO",
+    "article_id": "A27",
+    "story_id": 20,
+    "full_name": "",
+    "clue": "Public suggestions gathered during Uttar Pradesh yatras are meant for BJP's what?",
+    "quote": "get public suggestions in boxes for inclusion in the party’s Sankalp Patra (manifesto)",
+    "hard": false,
+    "rewritten": true,
+    "problems": {
+     "no_news": "a solver without any news guessed it first"
+    },
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "MANIFESTO"
+     ],
+     "headlines": [
+      "MANIFESTO"
+     ],
+     "article": [
+      "MANIFESTO",
+      "PROGRAMME"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says BJP workers collect public suggestions for the Sankalp Patra (manifesto) during the yatras.",
+     "supported": true
+    },
+    "first_version": {
+     "clue": "Ideas dropped into boxes along BJP's yatras may shape what?",
+     "quote": "BJP workers have been asked to get public suggestions in boxes for inclusion",
+     "hard": true,
+     "problems": {
+      "no_news": "a solver without any news guessed it first"
+     },
+     "ranks": {
+      "no_news": 1,
+      "headlines": 1,
+      "article": 1
+     },
+     "guesses": {
+      "no_news": [
+       "MANIFESTO",
+       "CAMPAIGNS"
+      ],
+      "headlines": [
+       "MANIFESTO"
+      ],
+      "article": [
+       "MANIFESTO",
+       "PROGRAMME",
+       "MANIFESTS"
+      ]
+     },
+     "fact_check": {
+      "check": "Article says public suggestions collected in boxes for inclusion in the Sankalp Patra manifesto. Supported.",
+      "supported": true
+     }
+    }
+   },
+   {
+    "id": "PERISCOPE-familiar",
+    "type": "familiar",
+    "answer": "PERISCOPE",
+    "article_id": "A26",
+    "story_id": 22,
+    "full_name": "",
+    "clue": "Phone camera design that folds its optics for longer zoom",
+    "quote": "It uses a folded optical arrangement to offer longer-range zoom",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "PERISCOPE",
+      "TELEPHOTO",
+      "PRISMLENS"
+     ],
+     "headlines": [
+      "PERISCOPE",
+      "TELEPHOTO"
+     ],
+     "article": [
+      "PERISCOPE",
+      "TELEPHOTO"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Xiaomi 18 Pro's periscope camera folds optics for longer zoom; clue refers to periscope. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "PERISCOPE-detail",
+    "type": "detail",
+    "answer": "PERISCOPE",
+    "article_id": "A26",
+    "story_id": 22,
+    "full_name": "",
+    "clue": "What kind of 200MP telephoto camera is expected on Xiaomi 18 Pro?",
+    "quote": "a 200MP periscope telephoto camera with OIS",
+    "hard": false,
+    "rewritten": true,
+    "problems": {
+     "no_news": "a solver without any news guessed it first"
+    },
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "PERISCOPE",
+      "TELEPHOTO",
+      "SUPERZOOM"
+     ],
+     "headlines": [
+      "PERISCOPE",
+      "TELEPHOTO"
+     ],
+     "article": [
+      "PERISCOPE",
+      "TELEPHOTO"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says the 200MP periscope telephoto camera uses a folded optical arrangement; answer is PERISCOPE.",
+     "supported": true
+    },
+    "first_version": {
+     "clue": "Concert snappers may welcome which kind of camera on Xiaomi's flagship?",
+     "quote": "For people who photograph concerts, distant subjects or travel landmarks, this could be useful.",
+     "hard": true,
+     "problems": {
+      "article": "a solver with the article guessed TELEPHOTO first"
+     },
+     "ranks": {
+      "no_news": 3,
+      "headlines": 4,
+      "article": 2
+     },
+     "guesses": {
+      "no_news": [
+       "TELEPHOTO",
+       "ULTRAWIDE",
+       "PERISCOPE"
+      ],
+      "headlines": [
+       "TELEPHOTO",
+       "ZOOMLENSE",
+       "ULTRAWIDE",
+       "PERISCOPE"
+      ],
+      "article": [
+       "TELEPHOTO",
+       "PERISCOPE",
+       "ULTRAWIDE"
+      ]
+     },
+     "fact_check": {
+      "check": "Article says periscope camera useful for concerts and distant subjects. Supported.",
+      "supported": true
+     }
+    }
+   },
+   {
+    "id": "XIAOMI-familiar",
+    "type": "familiar",
+    "answer": "XIAOMI",
+    "article_id": "A26",
+    "story_id": 22,
+    "full_name": "",
+    "clue": "Phone maker behind the HyperOS software",
+    "quote": "The Xiaomi 18 Pro is expected to run Android 17-based HyperOS 4.",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "XIAOMI"
+     ],
+     "headlines": [
+      "XIAOMI",
+      "HUAWEI",
+      "REALME"
+     ],
+     "article": [
+      "XIAOMI",
+      "HUAWEI"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Xiaomi 18 Pro expected to run HyperOS 4; clue asks maker of HyperOS. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "XIAOMI-detail",
+    "type": "detail",
+    "answer": "XIAOMI",
+    "article_id": "A26",
+    "story_id": 22,
+    "full_name": "",
+    "clue": "Whose January flagship is expected to sport a screen on its back?",
+    "quote": "The Xiaomi 18 Pro's rear display gives it a more recognisable design.",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "GALAXY",
+      "PIXELS",
+      "NOKIAS",
+      "SAMSUN",
+      "APPLES"
+     ],
+     "headlines": [
+      "XIAOMI",
+      "PHONES",
+      "CAMERA",
+      "DEVICE"
+     ],
+     "article": [
+      "XIAOMI",
+      "HUAWEI",
+      "REALME"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Xiaomi 18 Pro expected to have a 2.7-inch rear secondary display. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "MANILA-familiar",
+    "type": "familiar",
+    "answer": "MANILA",
+    "article_id": "A28",
+    "story_id": 23,
+    "full_name": "",
+    "clue": "Ahead of Mumbai over five years: Dubai, Tokyo and which city?",
+    "quote": "Dubai, Tokyo and Manila led five-year price growth.",
+    "hard": false,
+    "rewritten": true,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "LONDON",
+      "SYDNEY",
+      "BERLIN",
+      "MADRID"
+     ],
+     "headlines": [
+      "LONDON",
+      "SYDNEY"
+     ],
+     "article": [
+      "MANILA"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Dubai, Tokyo and Manila led five-year price growth; Mumbai ranked fourth. Clue answer Manila matches.",
+     "supported": true
+    },
+    "first_version": {
+     "clue": "Which city joins Dubai and Tokyo as five-year luxury price leaders?",
+     "quote": "Dubai, Tokyo and Manila led five-year price growth.",
+     "hard": false,
+     "problems": {
+      "article": "a solver with the article guessed MUMBAI first"
+     },
+     "ranks": {
+      "no_news": null,
+      "headlines": null,
+      "article": 2
+     },
+     "guesses": {
+      "no_news": [
+       "LONDON",
+       "ZURICH",
+       "MUMBAI"
+      ],
+      "headlines": [
+       "MUMBAI",
+       "LONDON",
+       "SYDNEY"
+      ],
+      "article": [
+       "MUMBAI",
+       "MANILA",
+       "SINGAP"
+      ]
+     },
+     "fact_check": {
+      "check": "Article says Manila topped five-year price growth with Dubai and Tokyo; Manila listed as leader, not explicitly 'joins' but implied. Supported.",
+      "supported": true
+     }
+    }
+   },
+   {
+    "id": "MANILA-detail",
+    "type": "detail",
+    "answer": "MANILA",
+    "article_id": "A28",
+    "story_id": 23,
+    "full_name": "",
+    "clue": "Where did posh home prices climb 16.4%, double New Delhi's pace?",
+    "quote": "Manila topped the list with growth of 16.4 per cent",
+    "hard": true,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "MUMBAI",
+      "BENGAL",
+      "PUNJAB"
+     ],
+     "headlines": [
+      "MUMBAI",
+      "BOSTON",
+      "LONDON"
+     ],
+     "article": [
+      "MANILA",
+      "MUMBAI"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Manila topped growth at 16.4%, New Delhi 8.2%, roughly double. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "NAIROBI-familiar",
+    "type": "familiar",
+    "answer": "NAIROBI",
+    "article_id": "A28",
+    "story_id": 23,
+    "full_name": "",
+    "clue": "Which city's prime homes outpaced Singapore's in yearly price growth?",
+    "quote": "followed by Nairobi (10.10 per cent) and Singapore (9.10 per cent)",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "BANGKOK"
+     ],
+     "headlines": [],
+     "article": [
+      "NAIROBI"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Nairobi 10.10% growth, below Singapore's 9.10%? Nairobi was above Singapore; clue asks which city outpaced Singapore, Nairobi did (10.10 vs 9.10), but Manila also outpaced; answer Nairobi is a valid outpacer.",
+     "supported": true
+    }
+   },
+   {
+    "id": "NAIROBI-detail",
+    "type": "detail",
+    "answer": "NAIROBI",
+    "article_id": "A28",
+    "story_id": 23,
+    "full_name": "",
+    "clue": "Luxury home prices rose 10.10 per cent in which city?",
+    "quote": "followed by Nairobi (10.10 per cent)",
+    "hard": true,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "CHENNAI"
+     ],
+     "headlines": [],
+     "article": [
+      "NAIROBI"
+     ]
+    },
+    "fact_check": {
+     "check": "Article gives Nairobi 10.10 per cent prime residential price growth; article says 'prime residential' not luxury, but plainly equivalent.",
+     "supported": true
+    }
+   }
+  ]
+ },
+ "puzzle": {
+  "puzzle_id": "official-3-2026-12-25",
+  "news_date": "2026-12-25",
+  "grid": [
+   "S#B#A####",
+   "EMERY#S#E",
+   "B#N#O#U#R",
+   "I#O#D#H#I",
+   "##N#H#A#G",
+   "##I#Y#N#A",
+   "###LAVANI",
+   "########S",
+   "##NAIROBI"
+  ],
+  "words": [
+   {
+    "id": "1D",
+    "direction": "down",
+    "row": 1,
+    "col": 1,
+    "answer": "SEBI",
+    "clue": "India's market regulator, known by a short name",
+    "topic": "current_affairs",
+    "source": {
+     "title": "EQT-Backed Straive Seeks Rs 3,000 Crore Via IPO",
+     "url": "https://www.rediff.com/business/report/straive-files-draft-papers-for-rs-3000-crore-ipo/20261225.htm",
+     "published_date": "2026-12-25"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 1,
+    "col": 3,
+    "answer": "BENONI",
+    "clue": "Where do India's women begin their last T20I tune-up before the Champions Trophy?",
+    "topic": "sports",
+    "source": {
+     "title": "India Women To Fine-Tune Combinations Against South Africa In T20I Series",
+     "url": "https://www.rediff.com/cricket/report/india-vs-sa-women-t20is-india-women-to-fine-tune-combinations-against-south-africa-ahead-of-champions-trophy/20261225.htm",
+     "published_date": "2026-12-25"
+    }
+   },
+   {
+    "id": "3D",
+    "direction": "down",
+    "row": 1,
+    "col": 5,
+    "answer": "AYODHYA",
+    "clue": "City where you would find the Shri Ram Janmabhoomi Mandir",
+    "topic": "current_affairs",
+    "source": {
+     "title": "UP CM Yogi To Launch BJP's Jan Ashirwad Yatra In Ayodhya Ahead Of 2027 Assembly Polls",
+     "url": "https://news.abplive.com/elections/up-elections-2027-cm-yogi-to-launch-bjp-s-jan-ashirwad-yatra-in-ayodhya-ahead-of-assembly-polls-1881621",
+     "published_date": "2026-12-25"
+    }
+   },
+   {
+    "id": "4A",
+    "direction": "across",
+    "row": 2,
+    "col": 1,
+    "answer": "EMERY",
+    "clue": "Manager who has Aston Villa flying high",
+    "topic": "sports",
+    "source": {
+     "title": "Relegation-haunted Manchester United seek festive cheer",
+     "url": "https://www.hindustantimes.com/sports/football/relegationhaunted-manchester-united-seek-festive-cheer-101798164575236.html",
+     "published_date": "2026-12-25"
+    }
+   },
+   {
+    "id": "5D",
+    "direction": "down",
+    "row": 2,
+    "col": 7,
+    "answer": "SUHANA",
+    "clue": "'King' marks Shah Rukh's first on-screen collaboration with whom?",
+    "topic": "entertainment",
+    "source": {
+     "title": "Shah Rukh Khan's ‘King’ collects Rs 99 crore worldwide on opening day",
+     "url": "https://www.millenniumpost.in/entertainment/shah-rukh-khans-king-collects-rs-99-crore-worldwide-on-opening-day-688325",
+     "published_date": "2026-12-25"
+    }
+   },
+   {
+    "id": "6D",
+    "direction": "down",
+    "row": 2,
+    "col": 9,
+    "answer": "ERIGAISI",
+    "clue": "Chess star named among India's medal hopes alongside Praggnanandhaa and Humpy",
+    "topic": "sports",
+    "source": {
+     "title": "After Gukesh’s World Championship setback, Indian stars target glory at World Rapid and Blitz",
+     "url": "https://news24online.com/sports/after-d-gukesh-world-championship-setback-indian-stars-target-glory-at-world-rapid-and-blitz/966112/",
+     "published_date": "2026-12-25"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 7,
+    "col": 4,
+    "answer": "LAVANI",
+    "clue": "Vithabai Narayangaonkar was a renowned performer of what?",
+    "topic": "entertainment",
+    "source": {
+     "title": "'Your time is here': Kangana Ranaut praises Shraddha Kapoor's performance in Eetha, gets heartwarming reply - India TV News",
+     "url": "https://www.indiatvnews.com/entertainment/news/kangana-ranaut-praises-shraddha-kapoor-performance-in-eetha-gets-heartwarming-reply-your-time-is-here-2026-12-25-1062822",
+     "published_date": "2026-12-25"
+    }
+   },
+   {
+    "id": "8A",
+    "direction": "across",
+    "row": 9,
+    "col": 3,
+    "answer": "NAIROBI",
+    "clue": "Luxury home prices rose 10.10 per cent in which city?",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Delhi and Mumbai among top five cities globally in annual price growth of prime housing: Knight Frank",
+     "url": "https://www.millenniumpost.in/business/delhi-and-mumbai-among-top-five-cities-globally-in-annual-price-growth-of-prime-housing-knight-frank-688327",
+     "published_date": "2026-12-25"
+    }
+   }
+  ]
+ },
+ "predictions": {
+  "puzzle_id": "official-3-2026-12-25",
+  "playbook": {
+   "version": 2,
+   "weights": {
+    "always": -0.9166887234882926,
+    "detail_clue": -0.7049435996847795,
+    "own_topic": 2.5336655248537814,
+    "in_headline": 0.762107799604443,
+    "no_news_rank": 1.213607184892369,
+    "headlines_rank": 1.6060551565258596,
+    "letters_shown": 2.8670756460956017,
+    "sports_fan": 0.06858461628503852,
+    "entertainment_fan": 0.040442666744826244,
+    "current_affairs_fan": -0.025716006518157253
+   },
+   "shifts": {
+    "headline_answers": 0,
+    "detail_clues": 0,
+    "well_known_answers": 0,
+    "sports": 0,
+    "entertainment": 0,
+    "current_affairs": 0
+   },
+   "last_change": null,
+   "pointed_to": [
+    [
+     "headline_answers",
+     1
+    ],
+    [
+     "detail_clues",
+     -1
+    ],
+    [
+     "sports",
+     1
+    ],
+    [
+     "entertainment",
+     1
+    ],
+    [
+     "current_affairs",
+     1
+    ]
+   ],
+   "lessons": [
+    "Scores sports_fan 7, entertainment_fan 8, current_affairs_fan 7.",
+    "Scores sports_fan 4, entertainment_fan 4, current_affairs_fan 4."
+   ]
+  },
+  "seed": 20261225,
+  "search": {
+   "grids": 300,
+   "options": 2400,
+   "topics": [
+    {
+     "sports": 2,
+     "entertainment": 3,
+     "current_affairs": 3
+    },
+    {
+     "sports": 3,
+     "entertainment": 2,
+     "current_affairs": 3
+    },
+    {
+     "sports": 3,
+     "entertainment": 3,
+     "current_affairs": 2
+    }
+   ],
+   "seconds": 24.7
+  },
+  "preferences": {},
+  "chance_all_on_target": 0.316,
+  "personas": {
+   "sports_fan": {
+    "chance_on_target": 0.645,
+    "average_solved": 6.04,
+    "score_chances": {
+     "0": 0.0,
+     "1": 0.0,
+     "2": 0.001,
+     "3": 0.006,
+     "4": 0.044,
+     "5": 0.196,
+     "6": 0.449,
+     "7": 0.265,
+     "8": 0.039
+    }
+   },
+   "entertainment_fan": {
+    "chance_on_target": 0.718,
+    "average_solved": 5.47,
+    "score_chances": {
+     "0": 0.0,
+     "1": 0.0,
+     "2": 0.002,
+     "3": 0.019,
+     "4": 0.119,
+     "5": 0.383,
+     "6": 0.335,
+     "7": 0.126,
+     "8": 0.016
+    }
+   },
+   "current_affairs_fan": {
+    "chance_on_target": 0.682,
+    "average_solved": 5.49,
+    "score_chances": {
+     "0": 0.0,
+     "1": 0.0,
+     "2": 0.002,
+     "3": 0.016,
+     "4": 0.147,
+     "5": 0.334,
+     "6": 0.348,
+     "7": 0.138,
+     "8": 0.015
+    }
+   }
+  },
+  "clues": [
+   {
+    "word": "1D",
+    "answer": "SEBI",
+    "type": "familiar",
+    "topic": "current_affairs",
+    "story_id": 18,
+    "in_headline": false,
+    "well_known": true,
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "personas": {
+     "sports_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 0.0,
+       "own_topic": 0.0,
+       "in_headline": 0.0,
+       "no_news_rank": 1.0,
+       "headlines_rank": 1.0,
+       "sports_fan": 1.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.878,
+       0.936
+      ],
+      "chance_solved_by_the_end": 0.939
+     },
+     "entertainment_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 0.0,
+       "own_topic": 0.0,
+       "in_headline": 0.0,
+       "no_news_rank": 1.0,
+       "headlines_rank": 1.0,
+       "sports_fan": 0.0,
+       "entertainment_fan": 1.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.875,
+       0.935
+      ],
+      "chance_solved_by_the_end": 0.93
+     },
+     "current_affairs_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 0.0,
+       "own_topic": 1.0,
+       "in_headline": 0.0,
+       "no_news_rank": 1.0,
+       "headlines_rank": 1.0,
+       "sports_fan": 0.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 1.0
+      },
+      "chance_by_letters_shown": [
+       0.988,
+       0.994
+      ],
+      "chance_solved_by_the_end": 0.993
+     }
+    }
+   },
+   {
+    "word": "2D",
+    "answer": "BENONI",
+    "type": "detail",
+    "topic": "sports",
+    "story_id": 3,
+    "in_headline": false,
+    "well_known": false,
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "personas": {
+     "sports_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 1.0,
+       "own_topic": 1.0,
+       "in_headline": 0.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 0.0,
+       "sports_fan": 1.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.727,
+       0.811
+      ],
+      "chance_solved_by_the_end": 0.804
+     },
+     "entertainment_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 1.0,
+       "own_topic": 0.0,
+       "in_headline": 0.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 0.0,
+       "sports_fan": 0.0,
+       "entertainment_fan": 1.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.171,
+       0.249
+      ],
+      "chance_solved_by_the_end": 0.248
+     },
+     "current_affairs_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 1.0,
+       "own_topic": 0.0,
+       "in_headline": 0.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 0.0,
+       "sports_fan": 0.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 1.0
+      },
+      "chance_by_letters_shown": [
+       0.161,
+       0.237
+      ],
+      "chance_solved_by_the_end": 0.226
+     }
+    }
+   },
+   {
+    "word": "3D",
+    "answer": "AYODHYA",
+    "type": "familiar",
+    "topic": "current_affairs",
+    "story_id": 20,
+    "in_headline": true,
+    "well_known": true,
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "personas": {
+     "sports_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 0.0,
+       "own_topic": 0.0,
+       "in_headline": 1.0,
+       "no_news_rank": 1.0,
+       "headlines_rank": 1.0,
+       "sports_fan": 1.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.939,
+       0.959,
+       0.972
+      ],
+      "chance_solved_by_the_end": 0.973
+     },
+     "entertainment_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 0.0,
+       "own_topic": 0.0,
+       "in_headline": 1.0,
+       "no_news_rank": 1.0,
+       "headlines_rank": 1.0,
+       "sports_fan": 0.0,
+       "entertainment_fan": 1.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.937,
+       0.958,
+       0.971
+      ],
+      "chance_solved_by_the_end": 0.969
+     },
+     "current_affairs_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 0.0,
+       "own_topic": 1.0,
+       "in_headline": 1.0,
+       "no_news_rank": 1.0,
+       "headlines_rank": 1.0,
+       "sports_fan": 0.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 1.0
+      },
+      "chance_by_letters_shown": [
+       0.994,
+       0.996,
+       0.998
+      ],
+      "chance_solved_by_the_end": 0.998
+     }
+    }
+   },
+   {
+    "word": "4A",
+    "answer": "EMERY",
+    "type": "familiar",
+    "topic": "sports",
+    "story_id": 5,
+    "in_headline": false,
+    "well_known": true,
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "personas": {
+     "sports_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 0.0,
+       "own_topic": 1.0,
+       "in_headline": 0.0,
+       "no_news_rank": 1.0,
+       "headlines_rank": 1.0,
+       "sports_fan": 1.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.989,
+       0.994,
+       0.997,
+       0.998
+      ],
+      "chance_solved_by_the_end": 0.997
+     },
+     "entertainment_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 0.0,
+       "own_topic": 0.0,
+       "in_headline": 0.0,
+       "no_news_rank": 1.0,
+       "headlines_rank": 1.0,
+       "sports_fan": 0.0,
+       "entertainment_fan": 1.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.875,
+       0.925,
+       0.956,
+       0.975
+      ],
+      "chance_solved_by_the_end": 0.955
+     },
+     "current_affairs_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 0.0,
+       "own_topic": 0.0,
+       "in_headline": 0.0,
+       "no_news_rank": 1.0,
+       "headlines_rank": 1.0,
+       "sports_fan": 0.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 1.0
+      },
+      "chance_by_letters_shown": [
+       0.867,
+       0.921,
+       0.954,
+       0.973
+      ],
+      "chance_solved_by_the_end": 0.957
+     }
+    }
+   },
+   {
+    "word": "5D",
+    "answer": "SUHANA",
+    "type": "detail",
+    "topic": "entertainment",
+    "story_id": 9,
+    "in_headline": false,
+    "well_known": true,
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "personas": {
+     "sports_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 1.0,
+       "own_topic": 0.0,
+       "in_headline": 0.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 0.0,
+       "sports_fan": 1.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.175,
+       0.254
+      ],
+      "chance_solved_by_the_end": 0.262
+     },
+     "entertainment_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 1.0,
+       "own_topic": 1.0,
+       "in_headline": 0.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 0.0,
+       "sports_fan": 0.0,
+       "entertainment_fan": 1.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.722,
+       0.807
+      ],
+      "chance_solved_by_the_end": 0.81
+     },
+     "current_affairs_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 1.0,
+       "own_topic": 0.0,
+       "in_headline": 0.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 0.0,
+       "sports_fan": 0.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 1.0
+      },
+      "chance_by_letters_shown": [
+       0.161,
+       0.237
+      ],
+      "chance_solved_by_the_end": 0.231
+     }
+    }
+   },
+   {
+    "word": "6D",
+    "answer": "ERIGAISI",
+    "type": "familiar",
+    "topic": "sports",
+    "story_id": 4,
+    "in_headline": false,
+    "well_known": false,
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "personas": {
+     "sports_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 0.0,
+       "own_topic": 1.0,
+       "in_headline": 0.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 0.0,
+       "sports_fan": 1.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.844,
+       0.885,
+       0.917
+      ],
+      "chance_solved_by_the_end": 0.885
+     },
+     "entertainment_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 0.0,
+       "own_topic": 0.0,
+       "in_headline": 0.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 0.0,
+       "sports_fan": 0.0,
+       "entertainment_fan": 1.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.294,
+       0.373,
+       0.46
+      ],
+      "chance_solved_by_the_end": 0.38
+     },
+     "current_affairs_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 0.0,
+       "own_topic": 0.0,
+       "in_headline": 0.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 0.0,
+       "sports_fan": 0.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 1.0
+      },
+      "chance_by_letters_shown": [
+       0.28,
+       0.358,
+       0.444
+      ],
+      "chance_solved_by_the_end": 0.406
+     }
+    }
+   },
+   {
+    "word": "7A",
+    "answer": "LAVANI",
+    "type": "familiar",
+    "topic": "entertainment",
+    "story_id": 13,
+    "in_headline": false,
+    "well_known": true,
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "personas": {
+     "sports_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 0.0,
+       "own_topic": 0.0,
+       "in_headline": 0.0,
+       "no_news_rank": 1.0,
+       "headlines_rank": 1.0,
+       "sports_fan": 1.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.878,
+       0.921,
+       0.949,
+       0.968
+      ],
+      "chance_solved_by_the_end": 0.947
+     },
+     "entertainment_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 0.0,
+       "own_topic": 1.0,
+       "in_headline": 0.0,
+       "no_news_rank": 1.0,
+       "headlines_rank": 1.0,
+       "sports_fan": 0.0,
+       "entertainment_fan": 1.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.989,
+       0.993,
+       0.996,
+       0.997
+      ],
+      "chance_solved_by_the_end": 0.994
+     },
+     "current_affairs_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 0.0,
+       "own_topic": 0.0,
+       "in_headline": 0.0,
+       "no_news_rank": 1.0,
+       "headlines_rank": 1.0,
+       "sports_fan": 0.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 1.0
+      },
+      "chance_by_letters_shown": [
+       0.867,
+       0.913,
+       0.944,
+       0.965
+      ],
+      "chance_solved_by_the_end": 0.927
+     }
+    }
+   },
+   {
+    "word": "8A",
+    "answer": "NAIROBI",
+    "type": "detail",
+    "topic": "current_affairs",
+    "story_id": 23,
+    "in_headline": false,
+    "well_known": false,
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "personas": {
+     "sports_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 1.0,
+       "own_topic": 0.0,
+       "in_headline": 0.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 0.0,
+       "sports_fan": 1.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.175,
+       0.242
+      ],
+      "chance_solved_by_the_end": 0.231
+     },
+     "entertainment_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 1.0,
+       "own_topic": 0.0,
+       "in_headline": 0.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 0.0,
+       "sports_fan": 0.0,
+       "entertainment_fan": 1.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.171,
+       0.237
+      ],
+      "chance_solved_by_the_end": 0.183
+     },
+     "current_affairs_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 1.0,
+       "own_topic": 1.0,
+       "in_headline": 0.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 0.0,
+       "sports_fan": 0.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 1.0
+      },
+      "chance_by_letters_shown": [
+       0.708,
+       0.785
+      ],
+      "chance_solved_by_the_end": 0.747
+     }
+    }
+   }
+  ],
+  "compared_with_start": {
+   "expected_solved": {
+    "sports_fan": [
+     5.66,
+     6.07
+    ],
+    "entertainment_fan": [
+     5.32,
+     5.85
+    ],
+    "current_affairs_fan": [
+     5.56,
+     5.92
+    ]
+   },
+   "counts": {
+    "detail clues": [
+     4,
+     3
+    ],
+    "answers in a headline": [
+     2,
+     1
+    ],
+    "well-known answers": [
+     3,
+     5
+    ],
+    "sports answers": [
+     3,
+     3
+    ],
+    "entertainment answers": [
+     2,
+     2
+    ],
+    "current affairs answers": [
+     3,
+     3
+    ]
+   },
+   "clues_changed": 4
+  }
+ },
+ "games": [
+  {
+   "persona": "sports_fan",
+   "stop_reason": "no clue left to try",
+   "words_solved": 6,
+   "status": {
+    "1D": "solved",
+    "2D": "solved",
+    "3D": "solved",
+    "4A": "solved",
+    "5D": "solved",
+    "6D": "solved",
+    "7A": "missed",
+    "8A": "missed"
+   },
+   "attempts": [
+    {
+     "word": "4A",
+     "guess": "EMERY",
+     "correct": true,
+     "letters_before": ".....",
+     "reason": "Articles say Unai Emery has Aston Villa flying high; 5 letters.",
+     "answers": [
+      "Emery"
+     ],
+     "clue_asked_for": "4A"
+    },
+    {
+     "word": "1D",
+     "guess": "SEBI",
+     "correct": true,
+     "letters_before": ".E..",
+     "reason": "Indian market regulator, four letters starting with E-second letter: SEBI has S; EMERY is not it, but 1D needs 1:_ 2:E 3:_ 4:_ -- ",
+     "answers": [
+      "SEBI"
+     ],
+     "clue_asked_for": "1D"
+    },
+    {
+     "word": "2D",
+     "guess": "BENONI",
+     "correct": true,
+     "letters_before": ".E....",
+     "reason": "Articles say India's women begin the T20I series against South Africa in Benoni on Saturday.",
+     "answers": [
+      "Benoni"
+     ],
+     "clue_asked_for": "2D"
+    },
+    {
+     "word": "3D",
+     "guess": "AYODHYA",
+     "correct": true,
+     "letters_before": ".Y.....",
+     "reason": "Ayodhya hosts the Shri Ram Janmabhoomi Mandir; 7 letters with Y in position 2 fits Ayodhya.",
+     "answers": [
+      "Ayodhya"
+     ],
+     "clue_asked_for": "3D"
+    },
+    {
+     "word": "6D",
+     "guess": "ERIGAISI",
+     "correct": true,
+     "letters_before": "........",
+     "reason": "Article names Arjun Erigaisi, Praggnanandhaa, Harika, Humpy as medal contenders; 8 letters fits Erigaisi.",
+     "answers": [
+      "Erigaisi",
+      "Arjun Erigaisi"
+     ],
+     "clue_asked_for": "6D"
+    },
+    {
+     "word": "5D",
+     "guess": "SUHANA",
+     "correct": true,
+     "letters_before": "......",
+     "reason": "Shah Rukh Khan's King film pairing; likely Suhana Khan, six letters fits Suhana.",
+     "answers": [
+      "Suhana Khan",
+      "Suhana"
+     ],
+     "clue_asked_for": "5D"
+    },
+    {
+     "word": "7A",
+     "guess": "",
+     "correct": false,
+     "letters_before": ".A.A.I",
+     "reason": "Vithabai Narayangaonkar was a famous Indian Tamasha performer, a folk theatre form from Maharashtra.",
+     "answers": [
+      "Tamasha"
+     ],
+     "clue_asked_for": "7A"
+    },
+    {
+     "word": "8A",
+     "guess": "",
+     "correct": false,
+     "letters_before": "......I",
+     "reason": "Knight Frank prime housing price growth article mentions Delhi and Mumbai; Mumbai fits 7 letters.",
+     "answers": [
+      "Mumbai",
+      "Delhi"
+     ],
+     "clue_asked_for": "8A"
+    }
+   ],
+   "solved_by_topic": {
+    "current_affairs": [
+     2,
+     3
+    ],
+    "sports": [
+     3,
+     3
+    ],
+    "entertainment": [
+     1,
+     2
+    ]
+   },
+   "game": "official, round 3",
+   "cost_usd": 0.003548,
+   "seconds": 9.9
+  },
+  {
+   "persona": "entertainment_fan",
+   "stop_reason": "no clue left to try",
+   "words_solved": 5,
+   "status": {
+    "1D": "solved",
+    "2D": "missed",
+    "3D": "solved",
+    "4A": "solved",
+    "5D": "solved",
+    "6D": "missed",
+    "7A": "solved",
+    "8A": "missed"
+   },
+   "attempts": [
+    {
+     "word": "5D",
+     "guess": "SUHANA",
+     "correct": true,
+     "letters_before": "......",
+     "reason": "Article says King marks Shah Rukh's first on-screen collaboration with daughter Suhana Khan; 6 letters fits Suhana.",
+     "answers": [
+      "Suhana"
+     ],
+     "clue_asked_for": "5D"
+    },
+    {
+     "word": "4A",
+     "guess": "EMERY",
+     "correct": true,
+     "letters_before": ".....",
+     "reason": "Aston Villa manager is Unai Emery; 5 letters with pattern _ _ _ _ _ in 4A fits EMERY.",
+     "answers": [
+      "Emery",
+      "Unai Emery"
+     ],
+     "clue_asked_for": "4A"
+    },
+    {
+     "word": "1D",
+     "guess": "SEBI",
+     "correct": true,
+     "letters_before": ".E..",
+     "reason": "Four letters, E in second place; SEBI is India's market regulator, known by its short name.",
+     "answers": [
+      "SEBI"
+     ],
+     "clue_asked_for": "1D"
+    },
+    {
+     "word": "6D",
+     "guess": "",
+     "correct": false,
+     "letters_before": "........",
+     "reason": "Chess star among India's medal hopes with Praggnanandhaa and Humpy, 8 letters; Gukesh fits.",
+     "answers": [
+      "Gukesh D",
+      "Gukesh"
+     ],
+     "clue_asked_for": "6D"
+    },
+    {
+     "word": "7A",
+     "guess": "LAVANI",
+     "correct": true,
+     "letters_before": "...A..",
+     "reason": "Articles say Vithabai Narayangaonkar was a Tamasha and Lavani artist, so 6 letters ending in A fits Lavani.",
+     "answers": [
+      "Lavani"
+     ],
+     "clue_asked_for": "7A"
+    },
+    {
+     "word": "3D",
+     "guess": "AYODHYA",
+     "correct": true,
+     "letters_before": ".Y....A",
+     "reason": "Shri Ram Janmabhoomi Mandir is in Ayodhya, a 7-letter city fitting Y at position 2.",
+     "answers": [
+      "Ayodhya"
+     ],
+     "clue_asked_for": "3D"
+    },
+    {
+     "word": "2D",
+     "guess": "",
+     "correct": false,
+     "letters_before": ".E....",
+     "reason": "Clue asks for India women's last T20I warm-up; 6 letters with E second, likely the venue or series name from news headlines.",
+     "answers": [
+      "Nagpur",
+      "Lucknow",
+      "Indore"
+     ],
+     "clue_asked_for": "2D"
+    },
+    {
+     "word": "8A",
+     "guess": "",
+     "correct": false,
+     "letters_before": ".......",
+     "reason": "Knight Frank report named Delhi and Mumbai among top cities for prime housing price growth; 7 letters fits Mumbai? Mumbai has 6, so Delhi-NCR fits none; Mumbai is best-known.",
+     "answers": [
+      "Mumbai",
+      "Delhi",
+      "Bengaluru"
+     ],
+     "clue_asked_for": "8A"
+    },
+    {
+     "word": "6D",
+     "guess": "",
+     "correct": false,
+     "letters_before": ".....I..",
+     "reason": "Chess star among India's rapid/blitz medal hopes; Gukesh fits 8 letters with I at position 6.",
+     "answers": [
+      "Gukesh",
+      "Gukesh D",
+      "Vaishali"
+     ],
+     "clue_asked_for": "6D"
+    }
+   ],
+   "solved_by_topic": {
+    "current_affairs": [
+     2,
+     3
+    ],
+    "sports": [
+     1,
+     3
+    ],
+    "entertainment": [
+     2,
+     2
+    ]
+   },
+   "game": "official, round 3",
+   "cost_usd": 0.003659,
+   "seconds": 13.6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "stop_reason": "no clue left to try",
+   "words_solved": 5,
+   "status": {
+    "1D": "solved",
+    "2D": "missed",
+    "3D": "solved",
+    "4A": "solved",
+    "5D": "missed",
+    "6D": "missed",
+    "7A": "solved",
+    "8A": "solved"
+   },
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "SEBI",
+     "correct": true,
+     "letters_before": "....",
+     "reason": "Securities regulator Sebi is in the Straive article; 4 letters fits SEBI.",
+     "answers": [
+      "SEBI"
+     ],
+     "clue_asked_for": "1D"
+    },
+    {
+     "word": "4A",
+     "guess": "EMERY",
+     "correct": true,
+     "letters_before": "E....",
+     "reason": "Aston Villa manager in 2026 is Unai Emery; 5 letters starting with E fits Emery.",
+     "answers": [
+      "Emery"
+     ],
+     "clue_asked_for": "4A"
+    },
+    {
+     "word": "2D",
+     "guess": "",
+     "correct": false,
+     "letters_before": ".E....",
+     "reason": "Indian women's last T20I tune-up before Champions Trophy; 6 letters starting E, likely England series name, but question says India vs Europe warmup; answer EXPOSE? Best guess: ENGLAN... unsure",
+     "answers": [
+      "ENGLAND"
+     ],
+     "clue_asked_for": "2D"
+    },
+    {
+     "word": "3D",
+     "guess": "AYODHYA",
+     "correct": true,
+     "letters_before": ".Y.....",
+     "reason": "Ayodhya hosts the Shri Ram Janmabhoomi Mandir, and the grid fits 7 letters starting Y at position 2.",
+     "answers": [
+      "Ayodhya"
+     ],
+     "clue_asked_for": "3D"
+    },
+    {
+     "word": "8A",
+     "guess": "NAIROBI",
+     "correct": true,
+     "letters_before": ".......",
+     "reason": "Knight Frank article: Nairobi 10.10% growth; luxury/prime home prices rose 10.10% in Nairobi, seven letters.",
+     "answers": [
+      "Nairobi"
+     ],
+     "clue_asked_for": "8A"
+    },
+    {
+     "word": "7A",
+     "guess": "LAVANI",
+     "correct": true,
+     "letters_before": ".A....",
+     "reason": "Vithabai Narayangaonkar was a renowned Lavani performer; 6 letters with A in second position fits LAVANI.",
+     "answers": [
+      "Lavani"
+     ],
+     "clue_asked_for": "7A"
+    },
+    {
+     "word": "6D",
+     "guess": "",
+     "correct": false,
+     "letters_before": ".....I.I",
+     "reason": "Chess star among India's medal hopes with Praggnanandhaa and Humpy; Gukesh fits 8 letters with I at 6 and 8.",
+     "answers": [
+      "Gukesh",
+      "Divya Deshmukh",
+      "Vidit Gujrathi"
+     ],
+     "clue_asked_for": "6D"
+    },
+    {
+     "word": "5D",
+     "guess": "",
+     "correct": false,
+     "letters_before": ".....A",
+     "reason": "Crossword 5D is 6 letters ending in A; Shah Rukh's King collaboration with Suhana? Likely Deepika? Unsure; guessing Suhana not 6 letters. Answer candidate: Deepika is 7; Anushka is 7; Kajol 5; Sridevi... Best fit guess ARJUNA? Honestly low confidence.",
+     "answers": [
+      "Kajol",
+      "Anushka",
+      "Deepika"
+     ],
+     "clue_asked_for": "5D"
+    }
+   ],
+   "solved_by_topic": {
+    "current_affairs": [
+     3,
+     3
+    ],
+    "sports": [
+     1,
+     3
+    ],
+    "entertainment": [
+     1,
+     2
+    ]
+   },
+   "game": "official, round 3",
+   "cost_usd": 0.004189,
+   "seconds": 16.5
+  }
+ ],
+ "playbook_before": {
+  "version": 2,
+  "weights": {
+   "always": -0.9166887234882926,
+   "detail_clue": -0.7049435996847795,
+   "own_topic": 2.5336655248537814,
+   "in_headline": 0.762107799604443,
+   "no_news_rank": 1.213607184892369,
+   "headlines_rank": 1.6060551565258596,
+   "letters_shown": 2.8670756460956017,
+   "sports_fan": 0.06858461628503852,
+   "entertainment_fan": 0.040442666744826244,
+   "current_affairs_fan": -0.025716006518157253
+  },
+  "shifts": {
+   "headline_answers": 0,
+   "detail_clues": 0,
+   "well_known_answers": 0,
+   "sports": 0,
+   "entertainment": 0,
+   "current_affairs": 0
+  },
+  "last_change": null,
+  "pointed_to": [
+   [
+    "headline_answers",
+    1
+   ],
+   [
+    "detail_clues",
+    -1
+   ],
+   [
+    "sports",
+    1
+   ],
+   [
+    "entertainment",
+    1
+   ],
+   [
+    "current_affairs",
+    1
+   ]
+  ],
+  "lessons": [
+   "Scores sports_fan 7, entertainment_fan 8, current_affairs_fan 7.",
+   "Scores sports_fan 4, entertainment_fan 4, current_affairs_fan 4."
+  ]
+ },
+ "learned": {
+  "scores": {
+   "sports_fan": 6,
+   "entertainment_fan": 5,
+   "current_affairs_fan": 5
+  },
+  "solve_rates": {
+   "all": {
+    "solved": 16,
+    "tried": 24
+   },
+   "sports_fan": {
+    "solved": 6,
+    "tried": 8
+   },
+   "entertainment_fan": {
+    "solved": 5,
+    "tried": 8
+   },
+   "current_affairs_fan": {
+    "solved": 5,
+    "tried": 8
+   }
+  },
+  "prediction_error": 0.1022,
+  "surprises": [
+   {
+    "persona": "sports_fan",
+    "answer": "LAVANI",
+    "chance": 0.97,
+    "solved": false
+   },
+   {
+    "persona": "sports_fan",
+    "answer": "SUHANA",
+    "chance": 0.17,
+    "solved": true
+   }
+  ],
+  "weight_changes": {
+   "always": [
+    -0.917,
+    -1.048
+   ],
+   "detail_clue": [
+    -0.705,
+    -0.553
+   ],
+   "own_topic": [
+    2.534,
+    2.834
+   ],
+   "in_headline": [
+    0.762,
+    0.849
+   ],
+   "no_news_rank": [
+    1.214,
+    1.133
+   ],
+   "headlines_rank": [
+    1.606,
+    1.569
+   ],
+   "letters_shown": [
+    2.867,
+    2.594
+   ],
+   "sports_fan": [
+    0.069,
+    0.08
+   ],
+   "entertainment_fan": [
+    0.04,
+    -0.016
+   ],
+   "current_affairs_fan": [
+    -0.026,
+    -0.112
+   ]
+  },
+  "previous_change": null,
+  "menu": [],
+  "change": null,
+  "note": "Playbook settings stay the same, because playbook changes are turned off."
+ },
+ "playbook_after": {
+  "version": 3,
+  "weights": {
+   "always": -1.0475880715988115,
+   "detail_clue": -0.5532669613271174,
+   "own_topic": 2.834409190862628,
+   "in_headline": 0.8494012471425125,
+   "no_news_rank": 1.1332826131593914,
+   "headlines_rank": 1.5692374942200353,
+   "letters_shown": 2.5938322040830113,
+   "sports_fan": 0.08016894216669017,
+   "entertainment_fan": -0.015539487495500173,
+   "current_affairs_fan": -0.11221752627000131
+  },
+  "shifts": {
+   "headline_answers": 0,
+   "detail_clues": 0,
+   "well_known_answers": 0,
+   "sports": 0,
+   "entertainment": 0,
+   "current_affairs": 0
+  },
+  "last_change": null,
+  "pointed_to": [],
+  "lessons": [
+   "Scores sports_fan 7, entertainment_fan 8, current_affairs_fan 7.",
+   "Scores sports_fan 4, entertainment_fan 4, current_affairs_fan 4.",
+   "Scores sports_fan 6, entertainment_fan 5, current_affairs_fan 5."
+  ]
+ },
+ "usage": {
+  "calls": 66,
+  "input_tokens": 702047,
+  "output_tokens": 34826,
+  "seconds": 254.5,
+  "cost_usd": 0.359718
+ }
+}

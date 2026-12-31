@@ -1,0 +1,260 @@
+{
+  "puzzle_id": "official-1-2026-12-23",
+  "news_date": "2026-12-23",
+  "grid": [
+    "########V",
+    "####JIGRA",
+    "########N",
+    "O#######G",
+    "P##S#UREA",
+    "E##H##O##",
+    "N#RAJKOT#",
+    "A##M##T##",
+    "INDIGO###"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "VANGA",
+      "clue": "Surname of who suggested some newcomers think connections alone bring success?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Sandeep Reddy Vanga takes dig at Naseeruddin Shah amid Dhurandhar row, calls actors ‘attention-seeking’",
+        "url": "https://news24online.com/entertainment/sandeep-reddy-vanga-takes-dig-at-naseeruddin-shah-amid-dhurandhar-row-calls-actors-attention-seeking/965603/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 5,
+      "answer": "JIGRA",
+      "clue": "Along with Cannes, Samay teased his premiere guest about which film?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Alia Bhatt was ‘easiest guest to work with’ says Samay Raina as he dismisses claims about her ‘controlling’ India's Got Latent 2 episode",
+        "url": "https://www.hindustantimes.com/entertainment/bollywood/alia-bhatt-was-easiest-guest-to-work-with-says-samay-raina-as-he-dismisses-claims-about-her-controlling-indias-got-latent-2-episode-101797996147519-amp.html",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "OPENAI",
+      "clue": "Which AI company now requires approved safety cases for internal research?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "OpenAI Sounds Alarm On AI Safety, Reveals 41 Model Pauses After Security Incident",
+        "url": "https://news.abplive.com/technology/openai-tightens-ai-safety-rules-after-hugging-face-security-incident-1881337",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 5,
+      "col": 4,
+      "answer": "SHAMI",
+      "clue": "Pressed about elections, which cricketer said, \"Talk about cricket\"?",
+      "topic": "sports",
+      "source": {
+        "title": "PM Modi hugs Shami at Hapur rally, pacer keeps cards close on contesting UP polls",
+        "url": "https://www.cnbctv18.com/sports/pm-modi-hugs-shami-at-hapur-rally-pacer-keeps-cards-close-on-contesting-up-polls-20059848.htm",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 6,
+      "answer": "UREA",
+      "clue": "Which fertiliser's stocks stood at 8.04 million tonnes, according to Sitharaman?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Parliament approves Rs 1.10 lakh crore additional spending for FY27 amid rising fertiliser subsidy burden",
+        "url": "https://www.thehansindia.com/business/parliament-approves-rs-110-lakh-crore-additional-spending-for-fy27-amid-rising-fertiliser-subsidy-burden-1154928",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 7,
+      "answer": "ROOT",
+      "clue": "Who followed a first-innings 19 at the Wanderers with a stunning 148?",
+      "topic": "sports",
+      "source": {
+        "title": "66-year first for England: Joe Root, Ollie Robinson top latest ICC Test batting and bowling rankings",
+        "url": "https://www.hindustantimes.com/cricket/66year-first-for-england-joe-root-ollie-robinson-top-latest-icc-test-batting-and-bowling-rankings-101798022243188.html",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "RAJKOT",
+      "clue": "In which city is Axar Patel's home cricket ground?",
+      "topic": "sports",
+      "source": {
+        "title": "India vs SL, 1st T20 Win: Why Rajkot is special for Axar Patel",
+        "url": "https://www.rediff.com/cricket/report/india-vs-sl-1st-t20-win-why-rajkot-is-special-for-axar-patel/20261223.htm",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "INDIGO",
+      "clue": "Whose cancellations did an MP cite alongside bank fraud and data leaks?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "TMC MP Menaka Flags Cybersecurity Threats, Demands Urgent Government Action",
+        "url": "https://www.asianage.com/nation/politics/tmc-mp-menaka-guruswamy-flags-cybersecurity-threats-demands-urgent-government-action-2016688",
+        "published_date": "2026-12-23"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "ROOT"
+        },
+        {
+          "word": "1D",
+          "guess": "VANGA"
+        },
+        {
+          "word": "4D",
+          "guess": "SHAMI"
+        },
+        {
+          "word": "7A",
+          "guess": "RAJKOT"
+        },
+        {
+          "word": "5A",
+          "guess": "UREA"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": "OPENAI"
+        },
+        {
+          "word": "8A",
+          "guess": "INDIGO"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": "JIGRA"
+        },
+        {
+          "word": "1D",
+          "guess": "VANGA"
+        },
+        {
+          "word": "7A",
+          "guess": "RAJKOT"
+        },
+        {
+          "word": "3D",
+          "guess": "OPENAI"
+        },
+        {
+          "word": "5A",
+          "guess": "UREA"
+        },
+        {
+          "word": "4D",
+          "guess": "SHAMI"
+        },
+        {
+          "word": "8A",
+          "guess": "INDIGO"
+        },
+        {
+          "word": "6D",
+          "guess": "ROOT"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "UREA"
+        },
+        {
+          "word": "3D",
+          "guess": "OPENAI"
+        },
+        {
+          "word": "7A",
+          "guess": "RAJKOT"
+        },
+        {
+          "word": "8A",
+          "guess": "INDIGO"
+        },
+        {
+          "word": "4D",
+          "guess": "SHAMI"
+        },
+        {
+          "word": "6D",
+          "guess": "ROOT"
+        },
+        {
+          "word": "1D",
+          "guess": "VANGA"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

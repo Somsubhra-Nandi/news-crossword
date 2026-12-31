@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "official-2-2026-12-24",
+  "news_date": "2026-12-24",
+  "grid": [
+    "#S###BEDI",
+    "#I#A###R#",
+    "#P#KHARE#",
+    "#A#H#D#S#",
+    "QAZI#A#S#",
+    "#R#L#N#A#",
+    "#A#E#I#G#",
+    "###S###E#",
+    "#SUHANA##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "SIPAARA",
+      "clue": "Arbaaz and Sshura's little girl, whose face fans can now see",
+      "topic": "entertainment",
+      "source": {
+        "title": "Arbaaz Khan, Sshura Reveal Daughter Sipaara’s Face On Third Wedding Anniversary | POST Inside",
+        "url": "https://news.abplive.com/entertainment/celebrities/arbaaz-khan-sshura-reveal-daughter-sipaara-s-face-on-third-wedding-anniversary-post-inside-1881526",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 1,
+      "col": 6,
+      "answer": "BEDI",
+      "clue": "Former India captain whose maiden-over feat Phil Simmons matched",
+      "topic": "sports",
+      "source": {
+        "title": "Sajana Sajeevan scripts history with 9 maiden overs and a hat-trick",
+        "url": "https://www.cnbctv18.com/sports/sajana-sajeevan-scripts-history-with-9-maiden-overs-and-a-hat-trick-20060254.htm",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "DRESSAGE",
+      "clue": "Astride GO FOR IT TC, a teenager scored 73.52 per cent in what?",
+      "topic": "sports",
+      "source": {
+        "title": "Stasya Pandya wins individual gold and team silver at Junior National Equestrian Championship",
+        "url": "https://www.hindustantimes.com/sports/others/stasya-pandya-wins-individual-gold-and-team-silver-at-junior-national-equestrian-championship-101798117797260.html",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 4,
+      "answer": "AKHILESH",
+      "clue": "Which leader heads the Samajwadi Party?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Rahul Gandhi doubles down on 'traitor' remark amid Akhilesh Yadav's objection, says 'I don't care'",
+        "url": "https://www.cnbctv18.com/india/politics/rahul-gandhi-doubles-down-on-traitor-remark-amid-akhilesh-yadavs-objection-says-i-dont-care-20060322.htm",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 4,
+      "answer": "KHARE",
+      "clue": "Surname of the official promising easier gold checks within three months",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Gold Purity Test: BIS Has Not Approved GoldSense Device",
+        "url": "https://www.rediff.com/business/report/gold-purity-gadgets-unreliable-goldsense-not-bis-approved/20261224.htm",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "answer": "ADANI",
+      "clue": "Whose critics, like Modi's, are 'impure' to the BJP, Rahul claims?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Rahul Gandhi on Shuddhikaran Row: Proud to Be Called 'Impure' by BJP-RSS",
+        "url": "https://www.asianage.com/nation/politics/rahul-gandhi-on-shuddhikaran-row-proud-to-be-called-impure-by-bjp-rss-2017080",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "QAZI",
+      "clue": "Whose forehead did Farah Khan kiss at a recent success party?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Qazi Touqeer reveals he is singing a song in Salman Khan's next film Monster, says Bigg Boss 20 changed his life",
+        "url": "https://www.hindustantimes.com/entertainment/bollywood/qazi-touqeer-reveals-he-is-singing-a-song-in-salman-khan-next-film-monster-says-bigg-boss-20-changed-his-life-101798128253996.html",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "SUHANA",
+      "clue": "Whose martial arts training adds punch to the action, per News24's review?",
+      "topic": "entertainment",
+      "source": {
+        "title": "KING movie review: Shah Rukh Khan rules the big screen, Suhana Khan emerges as major surprise",
+        "url": "https://news24online.com/entertainment/king-movie-review-shah-rukh-khan-rules-the-big-screen-suhana-khan-emerges-as-major-surprise/965820/",
+        "published_date": "2026-12-24"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "BEDI"
+        },
+        {
+          "word": "1D",
+          "guess": "SIPAARA"
+        },
+        {
+          "word": "3D",
+          "guess": "DRESSAGE"
+        },
+        {
+          "word": "4D",
+          "guess": "AKHILESH"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": "RAHUL"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "SIPAARA"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "QAZI"
+        },
+        {
+          "word": "8A",
+          "guess": "SUHANA"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": "AKHILESH"
+        },
+        {
+          "word": "5A",
+          "guess": "KUMAR"
+        },
+        {
+          "word": "6D",
+          "guess": "RAHUL"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "AKHILESH"
+        },
+        {
+          "word": "1D",
+          "guess": "SIPAARA"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": "KHARE"
+        },
+        {
+          "word": "6D",
+          "guess": "ADANI"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

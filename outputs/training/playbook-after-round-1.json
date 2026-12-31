@@ -1,0 +1,33 @@
+{
+ "version": 1,
+ "weights": {
+  "always": -0.6051678309364585,
+  "detail_clue": -0.34509292157429455,
+  "own_topic": 2.0336655248537814,
+  "in_headline": 0.8718264274304839,
+  "no_news_rank": 1.1595309295420357,
+  "headlines_rank": 1.2229657086457493,
+  "letters_shown": 3.117447494863977,
+  "sports_fan": 0.11336925142778952,
+  "entertainment_fan": 0.1331337728426083,
+  "current_affairs_fan": 0.1483291447931438
+ },
+ "shifts": {
+  "headline_answers": 0,
+  "detail_clues": 0,
+  "well_known_answers": 0,
+  "sports": 0,
+  "entertainment": 0,
+  "current_affairs": 0
+ },
+ "last_change": null,
+ "pointed_to": [
+  [
+   "headline_answers",
+   -1
+  ]
+ ],
+ "lessons": [
+  "Scores sports_fan 7, entertainment_fan 8, current_affairs_fan 7."
+ ]
+}

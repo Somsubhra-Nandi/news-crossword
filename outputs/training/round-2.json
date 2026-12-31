@@ -1,0 +1,4488 @@
+{
+ "label": "official round 2",
+ "round": 2,
+ "news_date": "2026-12-24",
+ "corpus_id": "176b0f4766ce",
+ "clue_set": {
+  "news_date": "2026-12-24",
+  "corpus_id": "176b0f4766ce",
+  "articles": {
+   "A1": {
+    "title": "India look to seal series against Lanka",
+    "url": "https://www.thehansindia.com/sports/india-look-to-seal-series-against-lanka-1155145",
+    "story_id": 1,
+    "skip": "none"
+   },
+   "A2": {
+    "title": "IPL in a league of its own, PSL owners should avoid tall claims: Mushtaq Ahmed",
+    "url": "https://www.rediff.com/cricket/report/mushtaq-ahmed-on-ipls-dominance-over-psl-and-indian-crickets-growth-ipl-in-a-league-of-its-own/20261224.htm",
+    "story_id": 2,
+    "skip": "none"
+   },
+   "A3": {
+    "title": "Ishan Kishan Breaks Pakistan Star Mohammad Rizwan's Five-Year-Old T20I Record",
+    "url": "https://news.abplive.com/sports/cricket/ishan-kishan-breaks-mohammad-rizwan-t20i-most-runs-calendar-year-record-ind-vs-sl-1881587",
+    "story_id": 1,
+    "skip": "none"
+   },
+   "A4": {
+    "title": "David Warner joins PSL side Rawalpindiz: Report",
+    "url": "https://www.millenniumpost.in/sports/david-warner-joins-psl-side-rawalpindiz-report-688219",
+    "story_id": 2,
+    "skip": "none"
+   },
+   "A5": {
+    "title": "Stasya Pandya wins individual gold and team silver at Junior National Equestrian Championship",
+    "url": "https://www.hindustantimes.com/sports/others/stasya-pandya-wins-individual-gold-and-team-silver-at-junior-national-equestrian-championship-101798117797260.html",
+    "story_id": 3,
+    "skip": "none"
+   },
+   "A6": {
+    "title": "Vijay Hazare Trophy Round-up: UP's Sameer Rizvi Smashes Record 17 Sixes in Vijay Hazare Trophy Win",
+    "url": "https://www.rediff.com/cricket/report/vijay-hazare-trophy-round-up-sameer-rizvi-smashes-record-17-sixes-in-vijay-hazare-trophy-win/20261224.htm",
+    "story_id": 4,
+    "skip": "none"
+   },
+   "A7": {
+    "title": "'From Grooming Kits To Grand Delusions': Venkatesh Prasad Slams PSL's Attempts To Poach IPL Players",
+    "url": "https://www.rediff.com/cricket/report/from-grooming-kits-to-grand-delusions-venkatesh-prasad-slams-psls-attempts-to-poach-ipl-players/20261224.htm",
+    "story_id": 2,
+    "skip": "none"
+   },
+   "A8": {
+    "title": "Sajana Sajeevan scripts history with 9 maiden overs and a hat-trick",
+    "url": "https://www.cnbctv18.com/sports/sajana-sajeevan-scripts-history-with-9-maiden-overs-and-a-hat-trick-20060254.htm",
+    "story_id": 5,
+    "skip": "none"
+   },
+   "A9": {
+    "title": "IND vs SL: Ishan Kishan's Record 82, Arshdeep's Double Strike Help India Seal Series In Cuttack",
+    "url": "https://news.abplive.com/sports/cricket/ind-vs-sl-2nd-t20i-highlights-match-report-india-beat-sri-lanka-30-runs-ishan-kishan-arshdeep-singh-1881596",
+    "story_id": 1,
+    "skip": "none"
+   },
+   "A10": {
+    "title": "Devdutt Padikkal has to keep scoring amid massive competition: Shane Watson",
+    "url": "https://www.hindustantimes.com/cricket/devdutt-padikkal-has-to-keep-scoring-amid-massive-competition-shane-watson-101798101374280.html",
+    "story_id": 6,
+    "skip": "none"
+   },
+   "A11": {
+    "title": "Balaji Telefilms Firing: Accused Tushar Shot In Encounter After Assault On Police Van Driver",
+    "url": "https://news.abplive.com/entertainment/balaji-telefilms-firing-case-accused-tushar-shot-in-encounter-after-alleged-assault-on-police-van-driver-1881464",
+    "story_id": 7,
+    "skip": "violent_crime"
+   },
+   "A12": {
+    "title": "'King' LIVE Box Office Collection: Shah Rukh Khan's Film Opens At Rs 2.67 Cr",
+    "url": "https://news.abplive.com/entertainment/movies/king-live-box-office-collection-shah-rukh-khan-suhana-khan-film-opens-at-rs-2-67-cr-fans-celebrate-with-cakes-and-dhols-1881461",
+    "story_id": 8,
+    "skip": "none"
+   },
+   "A13": {
+    "title": "Inside Anil Kapoor’s 70th birthday bash: Shah Rukh Khan hugs King co-star, Akshay Kumar and R Madhavan crack up guests as they arrive with balloons",
+    "url": "https://www.hindustantimes.com/entertainment/bollywood/inside-anil-kapoor-70th-birthday-bash-shah-rukh-khan-hugs-king-co-star-akshay-kumar-and-r-madhavan-crack-up-guests-as-they-arrive-with-balloons-101798076273837.html",
+    "story_id": 9,
+    "skip": "none"
+   },
+   "A14": {
+    "title": "Sunny Leone receives extortion threat demanding Rs. 10 crores, caller claims to be member of Lawrence Bishnoi gang: Report",
+    "url": "https://www.bollywoodhungama.com/news/bollywood/sunny-leone-receives-extortion-threat-demanding-rs-10-crores-caller-claims-to-be-member-of-lawrence-bishnoi-gang-report/",
+    "story_id": 7,
+    "skip": "violent_crime"
+   },
+   "A15": {
+    "title": "Arbaaz Khan, Sshura Reveal Daughter Sipaara’s Face On Third Wedding Anniversary | POST Inside",
+    "url": "https://news.abplive.com/entertainment/celebrities/arbaaz-khan-sshura-reveal-daughter-sipaara-s-face-on-third-wedding-anniversary-post-inside-1881526",
+    "story_id": 10,
+    "skip": "none"
+   },
+   "A16": {
+    "title": "Samay Raina calls Medha Shankr 'very good friend' on Koffee With Karan 9 amid dating rumours, says he prefers keeping relationships private",
+    "url": "https://www.hindustantimes.com/entertainment/bollywood/samay-raina-calls-medha-shankr-very-good-friend-on-koffee-with-karan-9-amid-dating-rumours-says-he-prefers-keeping-relationships-private-101798083144276-amp.html",
+    "story_id": 11,
+    "skip": "none"
+   },
+   "A17": {
+    "title": "Qazi Touqeer reveals he is singing a song in Salman Khan's next film Monster, says Bigg Boss 20 changed his life",
+    "url": "https://www.hindustantimes.com/entertainment/bollywood/qazi-touqeer-reveals-he-is-singing-a-song-in-salman-khan-next-film-monster-says-bigg-boss-20-changed-his-life-101798128253996.html",
+    "story_id": 12,
+    "skip": "none"
+   },
+   "A18": {
+    "title": "Anil Kapoor turns 70: Jr NTR's Dragon makers unveil striking new poster of actor as Raghuveer Rathod - India TV News",
+    "url": "https://www.indiatvnews.com/entertainment/regional-cinema/anil-kapoor-turns-70-jr-ntr-dragon-makers-unveil-striking-new-poster-of-actor-as-raghuveer-rathod-2026-12-24-1062757",
+    "story_id": 9,
+    "skip": "none"
+   },
+   "A19": {
+    "title": "KING movie review: Shah Rukh Khan rules the big screen, Suhana Khan emerges as major surprise",
+    "url": "https://news24online.com/entertainment/king-movie-review-shah-rukh-khan-rules-the-big-screen-suhana-khan-emerges-as-major-surprise/965820/",
+    "story_id": 8,
+    "skip": "none"
+   },
+   "A20": {
+    "title": "Fans celebrate Shah Rukh Khan's return to big screen with 'King' after three years",
+    "url": "https://www.thehansindia.com/cinema/fans-celebrate-shah-rukh-khans-return-to-big-screen-with-king-after-three-years-1155303",
+    "story_id": 8,
+    "skip": "none"
+   },
+   "A21": {
+    "title": "Rahul Gandhi doubles down on 'traitor' remark amid Akhilesh Yadav's objection, says 'I don't care'",
+    "url": "https://www.cnbctv18.com/india/politics/rahul-gandhi-doubles-down-on-traitor-remark-amid-akhilesh-yadavs-objection-says-i-dont-care-20060322.htm",
+    "story_id": 13,
+    "skip": "none"
+   },
+   "A22": {
+    "title": "Air India to expand Mumbai international airport network to 43 routes from April 2027",
+    "url": "https://www.hindustantimes.com/business/air-india-to-expand-mumbai-international-airport-network-to-43-routes-from-april-2027-101798101996729.html",
+    "story_id": 14,
+    "skip": "none"
+   },
+   "A23": {
+    "title": "Meta AI Smart Glasses May Face Ban in Netherlands Over Privacy Concerns",
+    "url": "https://www.thehansindia.com/tech/meta-ai-smart-glasses-may-face-ban-in-netherlands-over-privacy-concerns-1155299",
+    "story_id": 15,
+    "skip": "court_accusation"
+   },
+   "A24": {
+    "title": "Rahul Gandhi on Shuddhikaran Row: Proud to Be Called 'Impure' by BJP-RSS",
+    "url": "https://www.asianage.com/nation/politics/rahul-gandhi-on-shuddhikaran-row-proud-to-be-called-impure-by-bjp-rss-2017080",
+    "story_id": 16,
+    "skip": "none"
+   },
+   "A25": {
+    "title": "Carlsberg India shares make strong debut on bourses, list at 20% premium over issue price - India TV News",
+    "url": "https://www.indiatvnews.com/business/markets/carlsberg-india-shares-make-strong-debut-on-bourses-list-at-20-premium-over-issue-price-2026-12-24-1062700",
+    "story_id": 17,
+    "skip": "none"
+   },
+   "A26": {
+    "title": "Singapore to charge Megaspeed on Dec 28 over alleged criminal proceeds",
+    "url": "https://www.cnbctv18.com/technology/singapore-to-charge-megaspeed-on-dec-28-over-alleged-criminal-proceeds-20060398.htm",
+    "story_id": 18,
+    "skip": "court_accusation"
+   },
+   "A27": {
+    "title": "MNS Workers Vandalise BJP Chief’s Office Over Raj Thackeray Remarks",
+    "url": "https://www.asianage.com/nation/politics/mns-workers-storm-mumbai-bjp-chiefs-office-over-remarks-against-raj-thackeray-2017065",
+    "story_id": 19,
+    "skip": "violent_crime"
+   },
+   "A28": {
+    "title": "Gold Purity Test: BIS Has Not Approved GoldSense Device",
+    "url": "https://www.rediff.com/business/report/gold-purity-gadgets-unreliable-goldsense-not-bis-approved/20261224.htm",
+    "story_id": 20,
+    "skip": "none"
+   },
+   "A29": {
+    "title": "Govt Begins Consultations On Online Safety; Revenge Porn, Child Abuse Among Key Concerns",
+    "url": "https://news.abplive.com/technology/govt-begins-consultations-on-online-safety-revenge-porn-child-abuse-among-key-concerns-ashwini-vaishnaw-1881572",
+    "story_id": 21,
+    "skip": "none"
+   },
+   "A30": {
+    "title": "NC Challenges LG’s Nomination of 5 MLAs in J&K HC, Calls It Abuse of Power",
+    "url": "https://www.asianage.com/nation/politics/nc-moves-jk-high-court-against-lgs-nomination-of-5-mlas-calls-it-colourable-exercise-of-power-2017057",
+    "story_id": 22,
+    "skip": "court_accusation"
+   }
+  },
+  "answers": [
+   {
+    "answer": "CUTTACK",
+    "article_id": "A9",
+    "topic": "sports",
+    "story_id": 1,
+    "quote": "the second match at Barabati Stadium in Cuttack on Thursday, December 24",
+    "full_name": "",
+    "in_headline": true
+   },
+   {
+    "answer": "ARSHDEEP",
+    "article_id": "A9",
+    "topic": "sports",
+    "story_id": 1,
+    "quote": "Arshdeep Singh and Shivam Dube picked up two wickets each",
+    "full_name": "Arshdeep Singh",
+    "in_headline": true
+   },
+   {
+    "answer": "TRIMMERS",
+    "article_id": "A7",
+    "topic": "sports",
+    "story_id": 2,
+    "quote": "For a league that gives Hair dryer and trimmers as Player of the match prizes",
+    "full_name": "",
+    "in_headline": false
+   },
+   {
+    "answer": "WARNER",
+    "article_id": "A4",
+    "topic": "sports",
+    "story_id": 2,
+    "quote": "Power-hitter David Warner has become the latest Australian to sign a big-money deal",
+    "full_name": "David Warner",
+    "in_headline": true
+   },
+   {
+    "answer": "DRESSAGE",
+    "article_id": "A5",
+    "topic": "sports",
+    "story_id": 3,
+    "quote": "individual gold and the team silver in the Children 1 Dressage category",
+    "full_name": "",
+    "in_headline": false
+   },
+   {
+    "answer": "CHHEDA",
+    "article_id": "A5",
+    "topic": "sports",
+    "story_id": 3,
+    "quote": "training under Hriday Chheda, India's Asian Games gold medallist in equestrian sport",
+    "full_name": "Hriday Chheda",
+    "in_headline": false
+   },
+   {
+    "answer": "RIZVI",
+    "article_id": "A6",
+    "topic": "sports",
+    "story_id": 4,
+    "quote": "Uttar Pradesh batter Sameer Rizvi smashed a record 17 sixes",
+    "full_name": "Sameer Rizvi",
+    "in_headline": true
+   },
+   {
+    "answer": "SAJANA",
+    "article_id": "A8",
+    "topic": "sports",
+    "story_id": 5,
+    "quote": "Sajana won the Player of the Match Award.",
+    "full_name": "Sajana Sajeevan",
+    "in_headline": true
+   },
+   {
+    "answer": "BEDI",
+    "article_id": "A8",
+    "topic": "sports",
+    "story_id": 5,
+    "quote": "the best figures belonged to former India men's team captain Bishan Singh Bedi",
+    "full_name": "Bishan Singh Bedi",
+    "in_headline": false
+   },
+   {
+    "answer": "PADIKKAL",
+    "article_id": "A10",
+    "topic": "sports",
+    "story_id": 6,
+    "quote": "Watson praised Padikkal's batting technique and his ability to play both defensive and attacking shots.",
+    "full_name": "Devdutt Padikkal",
+    "in_headline": true
+   },
+   {
+    "answer": "WATSON",
+    "article_id": "A10",
+    "topic": "sports",
+    "story_id": 6,
+    "quote": "Former Australian all-rounder Shane Watson heaped praise on India's Test No. 3",
+    "full_name": "Shane Watson",
+    "in_headline": true
+   },
+   {
+    "answer": "SUHANA",
+    "article_id": "A19",
+    "topic": "entertainment",
+    "story_id": 8,
+    "quote": "One of the biggest talking points is Suhana Khan.",
+    "full_name": "Suhana Khan",
+    "in_headline": true
+   },
+   {
+    "answer": "LOOKALIKE",
+    "article_id": "A20",
+    "topic": "entertainment",
+    "story_id": 8,
+    "quote": "A Shah Rukh lookalike, sporting grey hair and a beard, sunglasses",
+    "full_name": "",
+    "in_headline": false
+   },
+   {
+    "answer": "BANDHGALA",
+    "article_id": "A13",
+    "topic": "entertainment",
+    "story_id": 9,
+    "quote": "Anil looked dapper in a black bandhgala.",
+    "full_name": "",
+    "in_headline": false
+   },
+   {
+    "answer": "DRAGON",
+    "article_id": "A18",
+    "topic": "entertainment",
+    "story_id": 9,
+    "quote": "the makers of Jr NTR's Dragon made his milestone birthday a little more special",
+    "full_name": "",
+    "in_headline": true
+   },
+   {
+    "answer": "SIPAARA",
+    "article_id": "A15",
+    "topic": "entertainment",
+    "story_id": 10,
+    "quote": "have shared the first pictures of their daughter, Sipaara",
+    "full_name": "",
+    "in_headline": true
+   },
+   {
+    "answer": "ARBAAZ",
+    "article_id": "A15",
+    "topic": "entertainment",
+    "story_id": 10,
+    "quote": "Actor Arbaaz Khan and his wife, Sshura Khan",
+    "full_name": "Arbaaz Khan",
+    "in_headline": true
+   },
+   {
+    "answer": "MEDHA",
+    "article_id": "A16",
+    "topic": "entertainment",
+    "story_id": 11,
+    "quote": "Medha Shankr is an actor and trained Hindustani classical singer",
+    "full_name": "Medha Shankr",
+    "in_headline": true
+   },
+   {
+    "answer": "SAMAY",
+    "article_id": "A16",
+    "topic": "entertainment",
+    "story_id": 11,
+    "quote": "Samay Raina is still keeping fans guessing about his relationship",
+    "full_name": "Samay Raina",
+    "in_headline": true
+   },
+   {
+    "answer": "MONSTER",
+    "article_id": "A17",
+    "topic": "entertainment",
+    "story_id": 12,
+    "quote": "he is singing a song in Salman's upcoming film Monster",
+    "full_name": "",
+    "in_headline": true
+   },
+   {
+    "answer": "QAZI",
+    "article_id": "A17",
+    "topic": "entertainment",
+    "story_id": 12,
+    "quote": "Qazi also opened up about his Bigg Boss 20 journey",
+    "full_name": "Qazi Touqeer",
+    "in_headline": true
+   },
+   {
+    "answer": "MUMBAI",
+    "article_id": "A22",
+    "topic": "current_affairs",
+    "story_id": 14,
+    "quote": "Air India plans to more than double its international network from Mumbai from April 2027",
+    "full_name": "",
+    "in_headline": true
+   },
+   {
+    "answer": "BOEING",
+    "article_id": "A22",
+    "topic": "current_affairs",
+    "story_id": 14,
+    "quote": "along with five additional Boeing 787 aircraft",
+    "full_name": "",
+    "in_headline": false
+   },
+   {
+    "answer": "AKHILESH",
+    "article_id": "A21",
+    "topic": "current_affairs",
+    "story_id": 13,
+    "quote": "despite reported objections from Samajwadi Party chief Akhilesh Yadav",
+    "full_name": "Akhilesh Yadav",
+    "in_headline": true
+   },
+   {
+    "answer": "GANGA",
+    "article_id": "A24",
+    "topic": "current_affairs",
+    "story_id": 16,
+    "quote": "BJP workers and supporters on Wednesday sprinkled Ganga jal on the road",
+    "full_name": "",
+    "in_headline": false
+   },
+   {
+    "answer": "ADANI",
+    "article_id": "A24",
+    "topic": "current_affairs",
+    "story_id": 16,
+    "quote": "anyone who says anything against (Prime Minister Narendra) Modi and (Gautam) Adani",
+    "full_name": "Gautam Adani",
+    "in_headline": false
+   },
+   {
+    "answer": "CARLSBERG",
+    "article_id": "A25",
+    "topic": "current_affairs",
+    "story_id": 17,
+    "quote": "Shares of Carlsberg India Ltd, the Indian arm of Danish brewing giant Carlsberg",
+    "full_name": "",
+    "in_headline": true
+   },
+   {
+    "answer": "RHENIUM",
+    "article_id": "A28",
+    "topic": "current_affairs",
+    "story_id": 20,
+    "quote": "Rhenium has a very high melting point.",
+    "full_name": "",
+    "in_headline": false
+   },
+   {
+    "answer": "KHARE",
+    "article_id": "A28",
+    "topic": "current_affairs",
+    "story_id": 20,
+    "quote": "Consumer Affairs Secretary Nidhi Khare said on Thursday",
+    "full_name": "Nidhi Khare",
+    "in_headline": false
+   },
+   {
+    "answer": "VAISHNAW",
+    "article_id": "A29",
+    "topic": "current_affairs",
+    "story_id": 21,
+    "quote": "Union Electronics and IT Minister Ashwini Vaishnaw said on Thursday",
+    "full_name": "Ashwini Vaishnaw",
+    "in_headline": false
+   }
+  ],
+  "rejected_answers": [],
+  "clues": [
+   {
+    "id": "CUTTACK-familiar",
+    "type": "familiar",
+    "answer": "CUTTACK",
+    "article_id": "A9",
+    "story_id": 1,
+    "full_name": "",
+    "clue": "Which city is home to the Barabati Stadium?",
+    "quote": "at Barabati Stadium in Cuttack",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "CUTTACK",
+      "BHUBANE",
+      "ROURKEL",
+      "SAMBALP"
+     ],
+     "headlines": [
+      "CUTTACK",
+      "CHENNAI",
+      "KOLKATA"
+     ],
+     "article": [
+      "CUTTACK",
+      "KOLKATA"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says second T20I was at Barabati Stadium in Cuttack. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "CUTTACK-detail",
+    "type": "detail",
+    "answer": "CUTTACK",
+    "article_id": "A9",
+    "story_id": 1,
+    "full_name": "",
+    "clue": "Where did Tharindu Ratnayake's unbeaten fifty go in vain? Name the city.",
+    "quote": "the second match at Barabati Stadium in Cuttack",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "COLOMBO"
+     ],
+     "headlines": [
+      "CUTTACK",
+      "COLOMBO"
+     ],
+     "article": [
+      "CUTTACK",
+      "KOLKATA"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Ratnayake's unbeaten 50 was in Cuttack, but the answer is a city name in a 'in vain' clue; the match was in Cuttack and Sri Lanka lost. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "ARSHDEEP-familiar",
+    "type": "familiar",
+    "answer": "ARSHDEEP",
+    "article_id": "A9",
+    "story_id": 1,
+    "full_name": "Arshdeep Singh",
+    "clue": "Indian bowler whose double strike helped seal the Sri Lanka series",
+    "quote": "Arshdeep's Double Strike Help India Seal Series In Cuttack",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 2,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "AVESHKHA",
+      "ARSHDEEP",
+      "KULDEEPS"
+     ],
+     "headlines": [
+      "ARSHDEEP"
+     ],
+     "article": [
+      "ARSHDEEP",
+      "PRINCEYA",
+      "SHIVAMDU",
+      "VARUNCHA",
+      "NAMANDHI"
+     ]
+    },
+    "fact_check": {
+     "check": "Arshdeep Singh and Shivam Dube each took two wickets; the clue names only Arshdeep as the double-strike bowler, which fits, but Dube also claimed two, so the clue is ambiguous. Article supports Arshdeep's double strike.",
+     "supported": true
+    }
+   },
+   {
+    "id": "ARSHDEEP-detail",
+    "type": "detail",
+    "answer": "ARSHDEEP",
+    "article_id": "A9",
+    "story_id": 1,
+    "full_name": "Arshdeep Singh",
+    "clue": "Whose safe hands completed the catch that sent Kamindu Mendis back?",
+    "quote": "before being dismissed by Naman Dhir. Arshdeep Singh completed the catch.",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [],
+     "headlines": [],
+     "article": [
+      "ARSHDEEP"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Arshdeep Singh completed the catch to dismiss Kamindu Mendis. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "TRIMMERS-familiar",
+    "type": "familiar",
+    "answer": "TRIMMERS",
+    "article_id": "A7",
+    "story_id": 2,
+    "full_name": "",
+    "clue": "Gadgets in the 'grooming kits' that Venkatesh Prasad mocked, besides dryers",
+    "quote": "Prasad referred to hair dryers and trimmers",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "TRIMMERS",
+      "CLIPPERS"
+     ],
+     "headlines": [
+      "TRIMMERS",
+      "STRAIGHT",
+      "CLIPPERS"
+     ],
+     "article": [
+      "TRIMMERS",
+      "BLENDERS",
+      "CLIPPERS"
+     ]
+    },
+    "fact_check": {
+     "check": "Article mentions hair dryers and trimmers as prizes; clue asks for gadgets besides dryers. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "TRIMMERS-detail",
+    "type": "detail",
+    "answer": "TRIMMERS",
+    "article_id": "A7",
+    "story_id": 2,
+    "full_name": "",
+    "clue": "Prasad says PSL match stars have won which beard-tidying gadgets?",
+    "quote": "a league that gives Hair dryer and trimmers as Player of the match prizes",
+    "hard": true,
+    "rewritten": true,
+    "problems": {
+     "no_news": "a solver without any news guessed it first"
+    },
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "TRIMMERS",
+      "DRYSHAVE",
+      "CLIPPERS",
+      "GROOMERS"
+     ],
+     "headlines": [
+      "TRIMMERS",
+      "GROOMERS",
+      "CLIPPERS"
+     ],
+     "article": [
+      "TRIMMERS",
+      "CLIPPERS",
+      "GROOMERS"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says PSL gave hair dryers and trimmers as player-of-the-match prizes; clue asks which beard-tidying gadgets, answer trimmers, though trimmers are not stated to be beard-tidying specifically.",
+     "supported": true
+    },
+    "first_version": {
+     "clue": "Smash a match-winning show in the PSL, and you might pocket what?",
+     "quote": "a league that gives Hair dryer and trimmers as Player of the match prizes",
+     "hard": true,
+     "problems": {
+      "article": "a solver with the article guessed PAYCHECK first"
+     },
+     "ranks": {
+      "no_news": null,
+      "headlines": null,
+      "article": null
+     },
+     "guesses": {
+      "no_news": [
+       "TROPHIES",
+       "WINNINGS",
+       "EARNINGS"
+      ],
+      "headlines": [
+       "TROPHIES",
+       "BONUSPAY"
+      ],
+      "article": [
+       "PAYCHECK",
+       "BOUNTIES",
+       "WINNINGS"
+      ]
+     },
+     "fact_check": {
+      "check": "Article says PSL gives hair dryers and trimmers as Player of the Match prizes; clue's wording about pocketing them is a fair paraphrase. Supported.",
+      "supported": true
+     }
+    }
+   },
+   {
+    "id": "WARNER-familiar",
+    "type": "familiar",
+    "answer": "WARNER",
+    "article_id": "A4",
+    "story_id": 2,
+    "full_name": "David Warner",
+    "clue": "Power-hitter who is the IPL's highest-scoring overseas batter ever",
+    "quote": "Warner is the IPL’s highest scoring overseas batter of all time",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "HOOPER"
+     ],
+     "headlines": [
+      "PARTAB"
+     ],
+     "article": [
+      "WARNER"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Warner is the IPL's highest-scoring overseas batter with 6565 runs, but calls him a power-hitter.",
+     "supported": true
+    }
+   },
+   {
+    "id": "WARNER-detail",
+    "type": "detail",
+    "answer": "WARNER",
+    "article_id": "A4",
+    "story_id": 2,
+    "full_name": "David Warner",
+    "clue": "Who is swapping Karachi Kings for rivals Rawalpindiz?",
+    "quote": "he has now joined rivals Rawalpindiz on a one-year deal",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "RIZWAN"
+     ],
+     "headlines": [
+      "WARNER",
+      "SHAFIQ",
+      "RIZWAN",
+      "AFRIDI"
+     ],
+     "article": [
+      "WARNER"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Warner captained Karachi Kings last season and joined rivals Rawalpindiz for 2027, so the clue is supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "DRESSAGE-familiar",
+    "type": "familiar",
+    "answer": "DRESSAGE",
+    "article_id": "A5",
+    "story_id": 3,
+    "full_name": "",
+    "clue": "Equestrian discipline in which Stasya Pandya is India's under-14 No. 1",
+    "quote": "India's No. 1 Dressage Rider in the U-14 category",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "DRESSAGE",
+      "EVENTING",
+      "VAULTING"
+     ],
+     "headlines": [
+      "DRESSAGE",
+      "SHOWJUMP",
+      "EVENTING"
+     ],
+     "article": [
+      "DRESSAGE",
+      "EVENTING",
+      "SHOWJUMP",
+      "POLOPLAY"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Stasya is India's No. 1 U-14 Dressage Rider; clue asks the discipline. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "DRESSAGE-detail",
+    "type": "detail",
+    "answer": "DRESSAGE",
+    "article_id": "A5",
+    "story_id": 3,
+    "full_name": "",
+    "clue": "Astride GO FOR IT TC, a teenager scored 73.52 per cent in what?",
+    "quote": "Stasya scored 73.52 per cent, demonstrating technical precision, composure, and harmony",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [],
+     "headlines": [],
+     "article": [
+      "DRESSAGE",
+      "EVENTING"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Stasya scored 73.52 per cent astride GO FOR IT TC in Dressage. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "CHHEDA-familiar",
+    "type": "familiar",
+    "answer": "CHHEDA",
+    "article_id": "A5",
+    "story_id": 3,
+    "full_name": "Hriday Chheda",
+    "clue": "Surname of India's equestrian gold medallist from the Asian Games",
+    "quote": "Hriday Chheda, India's Asian Games gold medallist in equestrian sport",
+    "hard": false,
+    "rewritten": true,
+    "problems": {
+     "article": "a solver with the article guessed PANDYA first"
+    },
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": null
+    },
+    "guesses": {
+     "no_news": [
+      "BINDRA"
+     ],
+     "headlines": [
+      "CHEEMA"
+     ],
+     "article": [
+      "PANDYA",
+      "SHARMA",
+      "SINGHA",
+      "GUPTAS",
+      "MISHRA"
+     ]
+    },
+    "fact_check": {
+     "check": "Article names Hriday Chheda as Asian Games gold medallist; the answer is CHHEDA, matching surname, but the clue asks for the surname of India's equestrian gold medallist, which the article supports.",
+     "supported": true
+    },
+    "first_version": {
+     "clue": "India's Asian Games equestrian gold medallist who helped train Stasya Pandya",
+     "quote": "training under Hriday Chheda, India's Asian Games gold medallist in equestrian sport",
+     "hard": false,
+     "problems": {
+      "code": "Hriday has as many letters as the answer, so the clue must say \"surname\" or \"first name\""
+     },
+     "ranks": {
+      "no_news": null,
+      "headlines": null,
+      "article": null
+     },
+     "guesses": {
+      "no_news": [],
+      "headlines": [],
+      "article": []
+     },
+     "fact_check": null
+    }
+   },
+   {
+    "id": "CHHEDA-detail",
+    "type": "detail",
+    "answer": "CHHEDA",
+    "article_id": "A5",
+    "story_id": 3,
+    "full_name": "Hriday Chheda",
+    "clue": "Besides Tshering, who trained Stasya for the Junior Nationals? Surname, please",
+    "quote": "Stasya had prepared for the competition while training under Hriday Chheda",
+    "hard": false,
+    "rewritten": true,
+    "problems": {
+     "article": "a solver with the article guessed PANDYA first"
+    },
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 2
+    },
+    "guesses": {
+     "no_news": [
+      "SHARMA"
+     ],
+     "headlines": [
+      "PANDYA",
+      "SHARMA"
+     ],
+     "article": [
+      "PANDYA",
+      "CHHEDA"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Stasya trained under Hriday Chheda alongside Tshering; surname matches.",
+     "supported": true
+    },
+    "first_version": {
+     "clue": "Who trained Mumbai's new junior champion alongside her regular coach Tshering?",
+     "quote": "while training under Hriday Chheda",
+     "hard": false,
+     "problems": {
+      "code": "Hriday has as many letters as the answer, so the clue must say \"surname\" or \"first name\""
+     },
+     "ranks": {
+      "no_news": null,
+      "headlines": null,
+      "article": null
+     },
+     "guesses": {
+      "no_news": [],
+      "headlines": [],
+      "article": []
+     },
+     "fact_check": null
+    }
+   },
+   {
+    "id": "RIZVI-familiar",
+    "type": "familiar",
+    "answer": "RIZVI",
+    "article_id": "A6",
+    "story_id": 4,
+    "full_name": "Sameer Rizvi",
+    "clue": "UP batter who smashed a record 17 sixes against Assam",
+    "quote": "Uttar Pradesh batter Sameer Rizvi smashed a record 17 sixes",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "RINKU",
+      "KALAM",
+      "BHATT"
+     ],
+     "headlines": [
+      "RIZVI",
+      "SINGH",
+      "YADAV",
+      "KUMAR"
+     ],
+     "article": [
+      "RIZVI",
+      "KUNAL",
+      "ABHAY",
+      "DHRUV"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Sameer Rizvi smashed 17 sixes against Assam. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "RIZVI-detail",
+    "type": "detail",
+    "answer": "RIZVI",
+    "article_id": "A6",
+    "story_id": 4,
+    "full_name": "Sameer Rizvi",
+    "clue": "Walking in at No 7 with his side wobbling, who blasted 159?",
+    "quote": "Coming in at No 7 with Uttar Pradesh reeling at 115/5",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "KOHLI"
+     ],
+     "headlines": [
+      "RIZVI",
+      "RAHUL"
+     ],
+     "article": [
+      "RIZVI",
+      "TAMIL"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Rizvi came in at No 7 and smashed 159 off 82 balls. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "SAJANA-familiar",
+    "type": "familiar",
+    "answer": "SAJANA",
+    "article_id": "A8",
+    "story_id": 5,
+    "full_name": "Sajana Sajeevan",
+    "clue": "Kerala all-rounder who bowled nine maidens and grabbed a hat-trick",
+    "quote": "bowling nine consecutive maiden overs and claiming a hat-trick",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [],
+     "headlines": [
+      "SAJANA",
+      "VISHNU"
+     ],
+     "article": [
+      "SAJANA",
+      "SAJEEV",
+      "KERALA",
+      "NAZIYA"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Sajana Sajeevan bowled nine maidens and took a hat-trick. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "SAJANA-detail",
+    "type": "detail",
+    "answer": "SAJANA",
+    "article_id": "A8",
+    "story_id": 5,
+    "full_name": "Sajana Sajeevan",
+    "clue": "Who slammed 47 off 42 balls before Uttarakhand crumbled to 40?",
+    "quote": "Sajeevan slammed 47 off 42 deliveries.",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "YUVRAJ",
+      "PUJARA",
+      "SAURAV"
+     ],
+     "headlines": [
+      "SAMEER",
+      "KISHAN",
+      "PANDYA",
+      "WARNER"
+     ],
+     "article": [
+      "SAJANA",
+      "KERALA",
+      "SOBHAN",
+      "SAJEEV"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Sajeevan scored 47 off 42 deliveries; Kerala ended at 188 and Uttarakhand were bundled out for 40. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "BEDI-familiar",
+    "type": "familiar",
+    "answer": "BEDI",
+    "article_id": "A8",
+    "story_id": 5,
+    "full_name": "Bishan Singh Bedi",
+    "clue": "Former India captain whose maiden-over feat Phil Simmons matched",
+    "quote": "West Indies' Phil Simmons also matched the achievement in 1992",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [],
+     "headlines": [],
+     "article": [
+      "BEDI"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Phil Simmons matched Bishan Singh Bedi's eight maidens, but Bedi's maiden-over feat is about bowling eight maidens, and the clue calls him a former India captain, which the article states. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "BEDI-detail",
+    "type": "detail",
+    "answer": "BEDI",
+    "article_id": "A8",
+    "story_id": 5,
+    "full_name": "Bishan Singh Bedi",
+    "clue": "Who bowled eight maidens against East Africa at a World Cup?",
+    "quote": "eight maiden overs during the 1975 World Cup match against East Africa",
+    "hard": true,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [],
+     "headlines": [],
+     "article": [
+      "BEDI"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Bedi bowled eight maiden overs against East Africa in the 1975 World Cup. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "PADIKKAL-familiar",
+    "type": "familiar",
+    "answer": "PADIKKAL",
+    "article_id": "A10",
+    "story_id": 6,
+    "full_name": "Devdutt Padikkal",
+    "clue": "Karnataka batter who made his Test debut against England in 2024",
+    "quote": "The left-handed batter made his Test debut against England in 2024",
+    "hard": false,
+    "rewritten": true,
+    "problems": {},
+    "ranks": {
+     "no_news": 3,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "KARUNNAI",
+      "KRISHNAN",
+      "PADIKKAL"
+     ],
+     "headlines": [
+      "PADDIKAL"
+     ],
+     "article": [
+      "PADIKKAL"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Padikkal debuted vs England in 2024, Karnataka batter; answer PADIKKAL matches.",
+     "supported": true
+    },
+    "first_version": {
+     "clue": "India's left-handed Test No. 3, praised as 'silky smooth'",
+     "quote": "India's Test No. 3 Devdutt Padikkal for his 'silky smooth' batting",
+     "hard": false,
+     "problems": {
+      "article": "a solver with the article guessed LEFTHAND first"
+     },
+     "ranks": {
+      "no_news": null,
+      "headlines": 1,
+      "article": 2
+     },
+     "guesses": {
+      "no_news": [
+       "GAVASKAR"
+      ],
+      "headlines": [
+       "PADIKKAL"
+      ],
+      "article": [
+       "LEFTHAND",
+       "PADIKKAL",
+       "OPENINGS"
+      ]
+     },
+     "fact_check": {
+      "check": "Article calls Padikkal a left-handed Test No. 3 praised as 'silky smooth'. Supported.",
+      "supported": true
+     }
+    }
+   },
+   {
+    "id": "PADIKKAL-detail",
+    "type": "detail",
+    "answer": "PADIKKAL",
+    "article_id": "A10",
+    "story_id": 6,
+    "full_name": "Devdutt Padikkal",
+    "clue": "Who averages 72.25 after six Tests, with a best of 167?",
+    "quote": "scoring 578 runs in six matches at an average of 72.25",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [],
+     "headlines": [],
+     "article": [
+      "PADIKKAL"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Padikkal averages 72.25 in six Tests with highest score 167. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "WATSON-familiar",
+    "type": "familiar",
+    "answer": "WATSON",
+    "article_id": "A10",
+    "story_id": 6,
+    "full_name": "Shane Watson",
+    "clue": "Former Australian all-rounder who showered praise on India's Test No. 3",
+    "quote": "Former Australian all-rounder Shane Watson heaped praise on India's Test No. 3",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "HAYDEN"
+     ],
+     "headlines": [
+      "WATSON",
+      "WARNER",
+      "HAYDEN"
+     ],
+     "article": [
+      "WATSON",
+      "HAYDEN",
+      "KASPRO",
+      "LEHMAN"
+     ]
+    },
+    "fact_check": {
+     "check": "Former Australian all-rounder Shane Watson praised Padikkal. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "WATSON-detail",
+    "type": "detail",
+    "answer": "WATSON",
+    "article_id": "A10",
+    "story_id": 6,
+    "full_name": "Shane Watson",
+    "clue": "Who warned that 'someone knocking on the door' awaits any failing batter?",
+    "quote": "there's someone knocking on the door",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "PANDYA",
+      "SEHWAG"
+     ],
+     "headlines": [
+      "WATSON",
+      "PRASAD",
+      "SEHWAG",
+      "KUMBLE"
+     ],
+     "article": [
+      "WATSON",
+      "RAHANE",
+      "BUMRAH"
+     ]
+    },
+    "fact_check": {
+     "check": "Watson said if you miss out, 'there's someone knocking on the door'. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "SUHANA-familiar",
+    "type": "familiar",
+    "answer": "SUHANA",
+    "article_id": "A19",
+    "story_id": 8,
+    "full_name": "Suhana Khan",
+    "clue": "SRK's daughter, who shares the big screen with him in 'King'",
+    "quote": "Their real-life father-daughter bond translates into an engaging on-screen dynamic.",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "SUHANA",
+      "AMBANI",
+      "ANANYA"
+     ],
+     "headlines": [
+      "SUHANA",
+      "ANANYA"
+     ],
+     "article": [
+      "SUHANA",
+      "NAYANT",
+      "ANANYA"
+     ]
+    },
+    "fact_check": {
+     "check": "Suhana Khan is SRK's daughter sharing screen in King; clue matches.",
+     "supported": true
+    }
+   },
+   {
+    "id": "SUHANA-detail",
+    "type": "detail",
+    "answer": "SUHANA",
+    "article_id": "A19",
+    "story_id": 8,
+    "full_name": "Suhana Khan",
+    "clue": "Whose martial arts training adds punch to the action, per News24's review?",
+    "quote": "Her martial arts training also adds to the impact of the action sequences.",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "VIDYUT"
+     ],
+     "headlines": [
+      "AKSHAY",
+      "VIDYUT"
+     ],
+     "article": [
+      "SUHANA"
+     ]
+    },
+    "fact_check": {
+     "check": "Review praises Suhana's martial arts training adding to action sequences; clue matches.",
+     "supported": true
+    }
+   },
+   {
+    "id": "LOOKALIKE-familiar",
+    "type": "familiar",
+    "answer": "LOOKALIKE",
+    "article_id": "A20",
+    "story_id": 8,
+    "full_name": "",
+    "clue": "Not SRK, but styled to pass for him at 'King' celebrations",
+    "quote": "A Shah Rukh lookalike, sporting grey hair and a beard, sunglasses",
+    "hard": false,
+    "rewritten": true,
+    "problems": {
+     "article": "a solver with the article guessed DUPLICATE first"
+    },
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 2
+    },
+    "guesses": {
+     "no_news": [
+      "LOOKALIKE"
+     ],
+     "headlines": [
+      "LOOKALIKE"
+     ],
+     "article": [
+      "DUPLICATE",
+      "LOOKALIKE",
+      "IMPERSONA",
+      "IMITATORS",
+      "FANBOYISH"
+     ]
+    },
+    "fact_check": {
+     "check": "Article describes a Shah Rukh lookalike at King celebrations; answer LOOKALIKE matches.",
+     "supported": true
+    },
+    "first_version": {
+     "clue": "At the 'King' party, he could almost pass for Shah Rukh",
+     "quote": "A Shah Rukh lookalike, sporting grey hair and a beard",
+     "hard": false,
+     "problems": {
+      "article": "a solver with the article had no answer"
+     },
+     "ranks": {
+      "no_news": null,
+      "headlines": null,
+      "article": null
+     },
+     "guesses": {
+      "no_news": [
+       "KARTIKAAR"
+      ],
+      "headlines": [
+       "ANILKAPOR",
+       "KUNALKAPO"
+      ],
+      "article": []
+     },
+     "fact_check": {
+      "check": "Article describes lookalike at Fun Republic celebrations with grey hair, beard, sunglasses, King-inspired outfit; supported.",
+      "supported": true
+     }
+    }
+   },
+   {
+    "id": "LOOKALIKE-detail",
+    "type": "detail",
+    "answer": "LOOKALIKE",
+    "article_id": "A20",
+    "story_id": 8,
+    "full_name": "",
+    "clue": "Who turned up at Fun Republic with grey hair, beard and sunglasses?",
+    "quote": "sporting grey hair and a beard, sunglasses and an outfit inspired",
+    "hard": true,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [],
+     "headlines": [],
+     "article": [
+      "LOOKALIKE"
+     ]
+    },
+    "fact_check": {
+     "check": "Same lookalike detail at Fun Republic with grey hair, beard and sunglasses; supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "BANDHGALA-familiar",
+    "type": "familiar",
+    "answer": "BANDHGALA",
+    "article_id": "A13",
+    "story_id": 9,
+    "full_name": "",
+    "clue": "Smart closed-collar outfit, worn in black at a 70th birthday bash",
+    "quote": "Anil looked dapper in a black bandhgala",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "BANDHGALA"
+     ],
+     "headlines": [
+      "BANDHGALA"
+     ],
+     "article": [
+      "BANDHGALA"
+     ]
+    },
+    "fact_check": {
+     "check": "Anil Kapoor wore a black bandhgala at his party. Clue describes it as a closed-collar outfit, consistent with article. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "BANDHGALA-detail",
+    "type": "detail",
+    "answer": "BANDHGALA",
+    "article_id": "A13",
+    "story_id": 9,
+    "full_name": "",
+    "clue": "For his 70th birthday party, Anil Kapoor looked dapper in what?",
+    "quote": "Anil looked dapper in a black bandhgala",
+    "hard": true,
+    "rewritten": true,
+    "problems": {
+     "no_news": "a solver without any news guessed it first"
+    },
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "BANDHGALA"
+     ],
+     "headlines": [
+      "BANDHGALA",
+      "KURTAPYJA"
+     ],
+     "article": [
+      "BANDHGALA",
+      "DHOTIPANT"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Anil Kapoor wore a black bandhgala at the party; matches.",
+     "supported": true
+    },
+    "first_version": {
+     "clue": "SRK picked a pinstripe blazer; what did his birthday host wear?",
+     "quote": "Anil looked dapper in a black bandhgala.",
+     "hard": true,
+     "problems": {
+      "article": "a solver with the article guessed PINSTRIPE first",
+      "no_news": "a solver without any news guessed it first"
+     },
+     "ranks": {
+      "no_news": 1,
+      "headlines": 1,
+      "article": 2
+     },
+     "guesses": {
+      "no_news": [
+       "BANDHGALA"
+      ],
+      "headlines": [
+       "BANDHGALA"
+      ],
+      "article": [
+       "PINSTRIPE",
+       "BANDHGALA",
+       "BLACKSUIT"
+      ]
+     },
+     "fact_check": {
+      "check": "Article says Anil looked dapper in a black bandhgala, the host, while SRK wore pinstripe blazer. Supported.",
+      "supported": true
+     }
+    }
+   },
+   {
+    "id": "DRAGON-familiar",
+    "type": "familiar",
+    "answer": "DRAGON",
+    "article_id": "A18",
+    "story_id": 9,
+    "full_name": "",
+    "clue": "Prashanth Neel's action entertainer headlined by Jr NTR",
+    "quote": "The makers of Jr NTR's Dragon",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "SALAAR"
+     ],
+     "headlines": [
+      "DRAGON",
+      "SALAAR"
+     ],
+     "article": [
+      "DRAGON"
+     ]
+    },
+    "fact_check": {
+     "check": "Dragon is directed by Prashanth Neel and headlined by NTR; clue matches.",
+     "supported": true
+    }
+   },
+   {
+    "id": "DRAGON-detail",
+    "type": "detail",
+    "answer": "DRAGON",
+    "article_id": "A18",
+    "story_id": 9,
+    "full_name": "",
+    "clue": "Which film takes Anil Kapoor into 1967's murky opium trade?",
+    "quote": "Set in 1967 India, Dragon takes audiences into the murky world of the opium trade",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "SHEHER",
+      "JUGAAD"
+     ],
+     "headlines": [
+      "DRAGON",
+      "MIRAGE"
+     ],
+     "article": [
+      "DRAGON",
+      "PATHAN"
+     ]
+    },
+    "fact_check": {
+     "check": "Dragon is set in 1967 India's opium trade; article says Anil Kapoor is in it, clue fits.",
+     "supported": true
+    }
+   },
+   {
+    "id": "SIPAARA-familiar",
+    "type": "familiar",
+    "answer": "SIPAARA",
+    "article_id": "A15",
+    "story_id": 10,
+    "full_name": "",
+    "clue": "Arbaaz and Sshura's little girl, whose face fans can now see",
+    "quote": "Arbaaz Khan and Sshura Khan reveal their daughter Sipaara’s face",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "SAMAIRA"
+     ],
+     "headlines": [
+      "SIPAARA"
+     ],
+     "article": [
+      "SIPAARA"
+     ]
+    },
+    "fact_check": {
+     "check": "Sipaara is Arbaaz and Sshura's daughter whose face was revealed. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "SIPAARA-detail",
+    "type": "detail",
+    "answer": "SIPAARA",
+    "article_id": "A15",
+    "story_id": 10,
+    "full_name": "",
+    "clue": "Whose first public pictures drew an affectionate 'SMALLLIE' from Arhaan?",
+    "quote": "Arhaan Khan, Arbaaz’s son from his previous marriage to Malaika Arora, also reacted",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [],
+     "headlines": [
+      "SIPAARA"
+     ],
+     "article": [
+      "SIPAARA",
+      "SMALLIE"
+     ]
+    },
+    "fact_check": {
+     "check": "Arhaan commented 'SMALLLIEEE' on Sipaara's pictures. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "ARBAAZ-familiar",
+    "type": "familiar",
+    "answer": "ARBAAZ",
+    "article_id": "A15",
+    "story_id": 10,
+    "full_name": "Arbaaz Khan",
+    "clue": "Actor who was married to Malaika Arora for 19 years",
+    "quote": "Arbaaz Khan and Malaika Arora ended their 19-year marriage in 2017.",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "ARBAAZ",
+      "SALMAN",
+      "SANJAY"
+     ],
+     "headlines": [
+      "ARBAAZ",
+      "SALMAN",
+      "SOHAIL"
+     ],
+     "article": [
+      "ARBAAZ",
+      "SALMAN",
+      "FARHAN"
+     ]
+    },
+    "fact_check": {
+     "check": "Arbaaz and Malaika's marriage lasted 19 years, ended 2017. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "ARBAAZ-detail",
+    "type": "detail",
+    "answer": "ARBAAZ",
+    "article_id": "A15",
+    "story_id": 10,
+    "full_name": "Arbaaz Khan",
+    "clue": "Whose little girl's face was finally revealed on his third wedding anniversary?",
+    "quote": "Arbaaz Khan and Sshura Khan reveal their daughter Sipaara’s face on their third wedding anniversary",
+    "hard": false,
+    "rewritten": true,
+    "problems": {
+     "article": "a solver with the article guessed SHURRA first"
+    },
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": null
+    },
+    "guesses": {
+     "no_news": [
+      "SACHIN",
+      "HARDIK"
+     ],
+     "headlines": [
+      "ARBAAZ",
+      "SSHURA",
+      "ARHAAN"
+     ],
+     "article": [
+      "SHURRA",
+      "SSHURA",
+      "ARHAAN"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Arbaaz and Sshura shared daughter Sipaara's face on anniversary; answer ARBAAZ is the father, fits.",
+     "supported": true
+    },
+    "first_version": {
+     "clue": "Who reportedly found love with a make-up artist on 'Patna Shuklla' sets?",
+     "quote": "Arbaaz later met Sshura on the sets of Patna Shuklla",
+     "hard": false,
+     "problems": {
+      "article": "a solver with the article guessed SSHURA first"
+     },
+     "ranks": {
+      "no_news": null,
+      "headlines": null,
+      "article": 2
+     },
+     "guesses": {
+      "no_news": [],
+      "headlines": [
+       "ANANYA",
+       "SHRUTI"
+      ],
+      "article": [
+       "SSHURA",
+       "ARBAAZ",
+       "KHANNA",
+       "MAKEUP"
+      ]
+     },
+     "fact_check": {
+      "check": "Arbaaz reportedly met Sshura, a make-up artist, on Patna Shuklla sets and dated her. Supported.",
+      "supported": true
+     }
+    }
+   },
+   {
+    "id": "MEDHA-familiar",
+    "type": "familiar",
+    "answer": "MEDHA",
+    "article_id": "A16",
+    "story_id": 11,
+    "full_name": "Medha Shankr",
+    "clue": "'12th Fail' actress who is also a trained Hindustani classical singer",
+    "quote": "Medha Shankr is an actor and trained Hindustani classical singer",
+    "hard": false,
+    "rewritten": true,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [],
+     "headlines": [
+      "MEDHA",
+      "SANYA",
+      "ANITA"
+     ],
+     "article": [
+      "MEDHA",
+      "SHRAD",
+      "NIDHI",
+      "TARAN"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Medha Shankr is a trained Hindustani classical singer who starred in 12th Fail.",
+     "supported": true
+    },
+    "first_version": {
+     "clue": "She shot to fame playing Shraddha Joshi in '12th Fail'",
+     "quote": "shot to fame with her role as Shraddha Joshi",
+     "hard": false,
+     "problems": {
+      "article": "a solver with the article guessed SHRAD first"
+     },
+     "ranks": {
+      "no_news": 1,
+      "headlines": 1,
+      "article": 2
+     },
+     "guesses": {
+      "no_news": [
+       "MEDHA",
+       "SHREE",
+       "NIKHA"
+      ],
+      "headlines": [
+       "MEDHA",
+       "ANANT",
+       "SANYA",
+       "MRIDU",
+       "NIDHI"
+      ],
+      "article": [
+       "SHRAD",
+       "MEDHA",
+       "SHANK",
+       "RICHA"
+      ]
+     },
+     "fact_check": {
+      "check": "Article says Medha Shankr played Shraddha Joshi in 12th Fail; clue matches.",
+      "supported": true
+     }
+    }
+   },
+   {
+    "id": "MEDHA-detail",
+    "type": "detail",
+    "answer": "MEDHA",
+    "article_id": "A16",
+    "story_id": 11,
+    "full_name": "Medha Shankr",
+    "clue": "Whom did Farah Khan say Samay 'should be dating'?",
+    "quote": "\"She's such a cute girl; you should be dating her,\"",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [],
+     "headlines": [
+      "MEDHA",
+      "SAMAY",
+      "KARAN"
+     ],
+     "article": [
+      "MEDHA",
+      "KARAN",
+      "FARAH"
+     ]
+    },
+    "fact_check": {
+     "check": "Farah Khan said 'you should be dating her' about Medha; clue matches.",
+     "supported": true
+    }
+   },
+   {
+    "id": "SAMAY-familiar",
+    "type": "familiar",
+    "answer": "SAMAY",
+    "article_id": "A16",
+    "story_id": 11,
+    "full_name": "Samay Raina",
+    "clue": "First name of the comedian whose show is 'India's Got Latent'",
+    "quote": "Medha appeared on the second season of Samay's show India's Got Latent",
+    "hard": false,
+    "rewritten": true,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "SAMAY",
+      "VIKAS",
+      "ROHAN",
+      "RAHUL"
+     ],
+     "headlines": [
+      "SAMAY",
+      "VARUN"
+     ],
+     "article": [
+      "SAMAY",
+      "SUMIT"
+     ]
+    },
+    "fact_check": {
+     "check": "Article does not name India's Got Latent host's first name as Samay in the clue's sense; it says Samay Raina hosts the show, so answer matches.",
+     "supported": true
+    },
+    "first_version": {
+     "clue": "Comedian behind the show 'India's Got Latent'",
+     "quote": "Samay's show India's Got Latent",
+     "hard": false,
+     "problems": {
+      "code": "Raina has as many letters as the answer, so the clue must say \"surname\" or \"first name\""
+     },
+     "ranks": {
+      "no_news": null,
+      "headlines": null,
+      "article": null
+     },
+     "guesses": {
+      "no_news": [],
+      "headlines": [],
+      "article": []
+     },
+     "fact_check": null
+    }
+   },
+   {
+    "id": "SAMAY-detail",
+    "type": "detail",
+    "answer": "SAMAY",
+    "article_id": "A16",
+    "story_id": 11,
+    "full_name": "Samay Raina",
+    "clue": "Who joked his December tour would delay a rumoured wedding? First name",
+    "quote": "joking that his December India tour would mean putting the wedding on hold",
+    "hard": false,
+    "rewritten": true,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "RAHUL",
+      "ANGUS",
+      "VIRAT",
+      "ELTON"
+     ],
+     "headlines": [
+      "KOHLI",
+      "RAHUL",
+      "DHONI"
+     ],
+     "article": [
+      "SAMAY",
+      "KARAN",
+      "FARAH",
+      "MEDHA"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Samay joked his December India tour would put the wedding on hold; matches.",
+     "supported": true
+    },
+    "first_version": {
+     "clue": "Who shot back 'What kind of a question is this?' at Karan?",
+     "quote": "the comedian shot back, \"What kind of a question is this?\"",
+     "hard": false,
+     "problems": {
+      "code": "Raina has as many letters as the answer, so the clue must say \"surname\" or \"first name\""
+     },
+     "ranks": {
+      "no_news": null,
+      "headlines": null,
+      "article": null
+     },
+     "guesses": {
+      "no_news": [],
+      "headlines": [],
+      "article": []
+     },
+     "fact_check": null
+    }
+   },
+   {
+    "id": "MONSTER-familiar",
+    "type": "familiar",
+    "answer": "MONSTER",
+    "article_id": "A17",
+    "story_id": 12,
+    "full_name": "",
+    "clue": "Salman Khan's next movie, with a rather beastly title",
+    "quote": "Salman sir ki agli film ka naam hai Monster.",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "KICKASS",
+      "RADHEYA",
+      "DABANGG"
+     ],
+     "headlines": [
+      "MONSTER",
+      "BEASTLY"
+     ],
+     "article": [
+      "MONSTER",
+      "BEASTLY"
+     ]
+    },
+    "fact_check": {
+     "check": "Article confirms Monster is Salman Khan's next film; clue matches the title.",
+     "supported": true
+    }
+   },
+   {
+    "id": "MONSTER-detail",
+    "type": "detail",
+    "answer": "MONSTER",
+    "article_id": "A17",
+    "story_id": 12,
+    "full_name": "",
+    "clue": "Which film has handed Qazi Touqeer a chance to sing?",
+    "quote": "Monster film mein mujhe mauka mil raha hai gaana gaane ka",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [],
+     "headlines": [
+      "MONSTER"
+     ],
+     "article": [
+      "MONSTER",
+      "KINGDOM"
+     ]
+    },
+    "fact_check": {
+     "check": "Qazi said he got the chance to sing in Monster; clue matches.",
+     "supported": true
+    }
+   },
+   {
+    "id": "QAZI-familiar",
+    "type": "familiar",
+    "answer": "QAZI",
+    "article_id": "A17",
+    "story_id": 12,
+    "full_name": "Qazi Touqeer",
+    "clue": "Singer who won 'Fame Gurukul' alongside Ruprekha Banerjee",
+    "quote": "shot to fame after winning Fame Gurukul alongside Ruprekha Banerjee in 2005",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "ANUJ",
+      "ARKO",
+      "AMIT"
+     ],
+     "headlines": [
+      "RAVI"
+     ],
+     "article": [
+      "QAZI",
+      "YUNG"
+     ]
+    },
+    "fact_check": {
+     "check": "Qazi won Fame Gurukul alongside Ruprekha Banerjee in 2005; clue matches.",
+     "supported": true
+    }
+   },
+   {
+    "id": "QAZI-detail",
+    "type": "detail",
+    "answer": "QAZI",
+    "article_id": "A17",
+    "story_id": 12,
+    "full_name": "Qazi Touqeer",
+    "clue": "Whose forehead did Farah Khan kiss at a recent success party?",
+    "quote": "Farah Khan came up to him and gave him a kiss on his forehead",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "SHAH",
+      "AJAY"
+     ],
+     "headlines": [
+      "SHAH",
+      "KING"
+     ],
+     "article": [
+      "QAZI",
+      "YUNG"
+     ]
+    },
+    "fact_check": {
+     "check": "Farah Khan kissed Qazi on the forehead at the success party; clue matches.",
+     "supported": true
+    }
+   },
+   {
+    "id": "MUMBAI-familiar",
+    "type": "familiar",
+    "answer": "MUMBAI",
+    "article_id": "A22",
+    "story_id": 14,
+    "full_name": "",
+    "clue": "City that was Air India's headquarters before the move to Delhi",
+    "quote": "Mumbai, which historically served as Air India's headquarters",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "MUMBAI",
+      "KOLKAT",
+      "DELHIX",
+      "CHENNA",
+      "BOMBAY"
+     ],
+     "headlines": [
+      "MUMBAI"
+     ],
+     "article": [
+      "MUMBAI",
+      "PUNJAB"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Mumbai historically served as Air India's headquarters before shifting to Delhi; supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "MUMBAI-detail",
+    "type": "detail",
+    "answer": "MUMBAI",
+    "article_id": "A22",
+    "story_id": 14,
+    "full_name": "",
+    "clue": "Which city's Air India long-haul links will jump from seven to 16?",
+    "quote": "more than double its international network from Mumbai from April 2027, increasing its long-haul connections",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "LONDON",
+      "SYDNEY",
+      "NEWARK"
+     ],
+     "headlines": [
+      "MUMBAI"
+     ],
+     "article": [
+      "MUMBAI",
+      "LONDON"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says long-haul connections rise from seven to 16 from Mumbai; supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "BOEING-familiar",
+    "type": "familiar",
+    "answer": "BOEING",
+    "article_id": "A22",
+    "story_id": 14,
+    "full_name": "",
+    "clue": "Maker of the 787 jets joining Air India's fleet",
+    "quote": "along with five additional Boeing 787 aircraft",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "BOEING",
+      "AIRBUS",
+      "SPIRIT",
+      "LOCKEE"
+     ],
+     "headlines": [
+      "BOEING",
+      "AIRBUS"
+     ],
+     "article": [
+      "BOEING",
+      "AIRBUS"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Boeing 787s joining Air India fleet; Boeing manufactures them, implied but not stated explicitly; supported as plainly implied.",
+     "supported": true
+    }
+   },
+   {
+    "id": "BOEING-detail",
+    "type": "detail",
+    "answer": "BOEING",
+    "article_id": "A22",
+    "story_id": 14,
+    "full_name": "",
+    "clue": "Not Airbus: whose new jets will fly all Mumbai-New York services?",
+    "quote": "deploy its new Boeing 787-9 aircraft on all 10 weekly Mumbai-New York flights",
+    "hard": false,
+    "rewritten": true,
+    "problems": {
+     "no_news": "a solver without any news guessed it first"
+    },
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "BOEING",
+      "SUKHOI"
+     ],
+     "headlines": [
+      "BOEING"
+     ],
+     "article": [
+      "BOEING",
+      "AIRBUS",
+      "EMBRAE",
+      "ATLANT",
+      "BOMBAY"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Air India will deploy new Boeing 787-9 on Mumbai-New York flights; matches.",
+     "supported": true
+    },
+    "first_version": {
+     "clue": "Whose planes will bring premium economy to all Mumbai-New York flights?",
+     "quote": "deploy its new Boeing 787-9 aircraft on all 10 weekly Mumbai-New York flights",
+     "hard": false,
+     "problems": {
+      "article": "a solver with the article guessed INDIGO first"
+     },
+     "ranks": {
+      "no_news": null,
+      "headlines": null,
+      "article": null
+     },
+     "guesses": {
+      "no_news": [
+       "INDIGO"
+      ],
+      "headlines": [
+       "INDIGO"
+      ],
+      "article": [
+       "INDIGO",
+       "EMIRAT"
+      ]
+     },
+     "fact_check": {
+      "check": "Boeing 787-9 planes to deploy on Mumbai-New York flights with premium economy; manufacturer named Boeing is only implied, not stated as the airline's planes' maker, though plainly implied.",
+      "supported": true
+     }
+    }
+   },
+   {
+    "id": "AKHILESH-familiar",
+    "type": "familiar",
+    "answer": "AKHILESH",
+    "article_id": "A21",
+    "story_id": 13,
+    "full_name": "Akhilesh Yadav",
+    "clue": "Which leader heads the Samajwadi Party?",
+    "quote": "Samajwadi Party chief Akhilesh Yadav",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "AKHILESH",
+      "YADAVAKH",
+      "RAMGOPAL"
+     ],
+     "headlines": [
+      "AKHILESH",
+      "AZAMKHAN",
+      "RAMGOPAL"
+     ],
+     "article": [
+      "AKHILESH",
+      "YADAVXYZ",
+      "AZAMKHAN"
+     ]
+    },
+    "fact_check": {
+     "check": "Article names Akhilesh Yadav as Samajwadi Party chief; supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "AKHILESH-detail",
+    "type": "detail",
+    "answer": "AKHILESH",
+    "article_id": "A21",
+    "story_id": 13,
+    "full_name": "Akhilesh Yadav",
+    "clue": "Who reportedly told Congress he was unhappy with the 'traitor' label?",
+    "quote": "Yadav had conveyed his displeasure to the Congress leadership",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [],
+     "headlines": [
+      "AKHILESH"
+     ],
+     "article": [
+      "AKHILESH",
+      "TRAITORS"
+     ]
+    },
+    "fact_check": {
+     "check": "Reports say Yadav conveyed displeasure to Congress over 'traitor' label; supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "GANGA-familiar",
+    "type": "familiar",
+    "answer": "GANGA",
+    "article_id": "A24",
+    "story_id": 16,
+    "full_name": "",
+    "clue": "River whose 'jal' featured in a purification ritual in West Bengal",
+    "quote": "BJP workers and supporters on Wednesday sprinkled Ganga jal on the road",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "GANGA",
+      "PADMA"
+     ],
+     "headlines": [
+      "GANGA",
+      "PADMA"
+     ],
+     "article": [
+      "GANGA",
+      "PADMA"
+     ]
+    },
+    "fact_check": {
+     "check": "Ganga jal sprinkled in purification ritual in West Bengal; river named Ganga in article; supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "GANGA-detail",
+    "type": "detail",
+    "answer": "GANGA",
+    "article_id": "A24",
+    "story_id": 16,
+    "full_name": "",
+    "clue": "Niyamatpur's tarmac got a Wednesday sprinkling from which river?",
+    "quote": "sprinkled Ganga jal on the road at Niyamatpur",
+    "hard": false,
+    "rewritten": true,
+    "problems": {
+     "no_news": "a solver without any news guessed it first"
+    },
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "GANGA",
+      "NAYAR",
+      "INDUS"
+     ],
+     "headlines": [
+      "GANGA",
+      "YAMUN",
+      "SARYU",
+      "RAPTI",
+      "GOMTI"
+     ],
+     "article": [
+      "GANGA",
+      "YAMUN",
+      "INDUS"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says BJP workers sprinkled Ganga jal at Niyamatpur on Wednesday; matches.",
+     "supported": true
+    },
+    "first_version": {
+     "clue": "After Rahul Gandhi's convoy passed, which river's water met the road?",
+     "quote": "They sprinkled Ganga water on the road",
+     "hard": false,
+     "problems": {
+      "no_news": "a solver without any news guessed it first"
+     },
+     "ranks": {
+      "no_news": 1,
+      "headlines": 1,
+      "article": 1
+     },
+     "guesses": {
+      "no_news": [
+       "GANGA",
+       "YAMUN",
+       "INDUS",
+       "SUTLJ"
+      ],
+      "headlines": [
+       "GANGA",
+       "YAMUN",
+       "SUTLE"
+      ],
+      "article": [
+       "GANGA",
+       "INDUS",
+       "BRAHM"
+      ]
+     },
+     "fact_check": {
+      "check": "Article says Ganga water sprinkled on the road after convoy passed; supported.",
+      "supported": true
+     }
+    }
+   },
+   {
+    "id": "ADANI-familiar",
+    "type": "familiar",
+    "answer": "ADANI",
+    "article_id": "A24",
+    "story_id": 16,
+    "full_name": "Gautam Adani",
+    "clue": "Businessman whom Rahul Gandhi named alongside PM Modi",
+    "quote": "anyone who says anything against (Prime Minister Narendra) Modi and (Gautam) Adani",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "ADANI",
+      "TATAS",
+      "BIRLA"
+     ],
+     "headlines": [
+      "ADANI",
+      "TATAS",
+      "BIRLA"
+     ],
+     "article": [
+      "ADANI",
+      "BIRLA"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Rahul named Modi and Adani as those called impure; Adani is a businessman named alongside Modi.",
+     "supported": true
+    }
+   },
+   {
+    "id": "ADANI-detail",
+    "type": "detail",
+    "answer": "ADANI",
+    "article_id": "A24",
+    "story_id": 16,
+    "full_name": "Gautam Adani",
+    "clue": "Whose critics, like Modi's, are 'impure' to the BJP, Rahul claims?",
+    "quote": "anyone who says anything against (Prime Minister Narendra) Modi and (Gautam) Adani-'they are impure'",
+    "hard": false,
+    "rewritten": true,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "NEHRU",
+      "PATEL"
+     ],
+     "headlines": [
+      "YADAV",
+      "DALIT"
+     ],
+     "article": [
+      "ADANI",
+      "RAHUL",
+      "MODIS"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Rahul said critics of Modi and Adani are called impure; the clue's 'like Modi's' phrasing is loosely accurate, answer ADANI is named.",
+     "supported": true
+    },
+    "first_version": {
+     "clue": "Rahul claimed BJP deems critics of Modi and whom 'impure'?",
+     "quote": "Modi and (Gautam) Adani-'they are impure'",
+     "hard": false,
+     "problems": {
+      "article": "a solver with the article guessed IMPUR first"
+     },
+     "ranks": {
+      "no_news": null,
+      "headlines": null,
+      "article": 2
+     },
+     "guesses": {
+      "no_news": [
+       "DIRTY",
+       "UNFIT",
+       "SULLY",
+       "MUDDY"
+      ],
+      "headlines": [
+       "HINDU",
+       "DALIT"
+      ],
+      "article": [
+       "IMPUR",
+       "ADANI",
+       "TRAIT",
+       "ANGRY",
+       "SHAME"
+      ]
+     },
+     "fact_check": {
+      "check": "Article says Rahul said BJP deems those who criticise Modi and Adani 'impure'.",
+      "supported": true
+     }
+    }
+   },
+   {
+    "id": "CARLSBERG-familiar",
+    "type": "familiar",
+    "answer": "CARLSBERG",
+    "article_id": "A25",
+    "story_id": 17,
+    "full_name": "",
+    "clue": "Which Danish brewing giant has an Indian arm on the bourses?",
+    "quote": "the Indian arm of Danish brewing giant Carlsberg",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "CARLSBERG"
+     ],
+     "headlines": [
+      "CARLSBERG",
+      "MIKKELLER"
+     ],
+     "article": [
+      "CARLSBERG"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Carlsberg India is the Indian arm of Danish brewing giant Carlsberg, shares listed on bourses.",
+     "supported": true
+    }
+   },
+   {
+    "id": "CARLSBERG-detail",
+    "type": "detail",
+    "answer": "CARLSBERG",
+    "article_id": "A25",
+    "story_id": 17,
+    "full_name": "",
+    "clue": "Whose India shares debuted at Rs 510, a frothy 20% premium?",
+    "quote": "listing at Rs 510 on the BSE, a 20 per cent premium",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [],
+     "headlines": [
+      "CARLSBERG"
+     ],
+     "article": [
+      "CARLSBERG"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Carlsberg India shares listed at Rs 510 on BSE, a 20 per cent premium to issue price.",
+     "supported": true
+    }
+   },
+   {
+    "id": "RHENIUM-familiar",
+    "type": "familiar",
+    "answer": "RHENIUM",
+    "article_id": "A28",
+    "story_id": 20,
+    "full_name": "",
+    "clue": "Metal with a very high melting point, sneaked into gold",
+    "quote": "Rhenium has a very high melting point.",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "RHENIUM",
+      "IRIDIUM"
+     ],
+     "headlines": [
+      "RHENIUM",
+      "IRIDIUM"
+     ],
+     "article": [
+      "RHENIUM",
+      "IRIDIUM"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says rhenium is a metal with a very high melting point used to adulterate gold.",
+     "supported": true
+    }
+   },
+   {
+    "id": "RHENIUM-detail",
+    "type": "detail",
+    "answer": "RHENIUM",
+    "article_id": "A28",
+    "story_id": 20,
+    "full_name": "",
+    "clue": "GoldSense was designed to catch which hidden intruder in gold?",
+    "quote": "GoldSense was designed to address adulteration with rhenium",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [],
+     "headlines": [
+      "PLATING"
+     ],
+     "article": [
+      "RHENIUM",
+      "MERCURY",
+      "SILICON",
+      "COPPERS"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says GoldSense was designed to address rhenium adulteration in gold, which can settle beneath the surface.",
+     "supported": true
+    }
+   },
+   {
+    "id": "KHARE-familiar",
+    "type": "familiar",
+    "answer": "KHARE",
+    "article_id": "A28",
+    "story_id": 20,
+    "full_name": "Nidhi Khare",
+    "clue": "Surname of the official serving as Consumer Affairs Secretary",
+    "quote": "Consumer Affairs Secretary Nidhi Khare",
+    "hard": false,
+    "rewritten": true,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "SINGH",
+      "RAJAN",
+      "MISRA",
+      "GUPTA",
+      "RAWAT"
+     ],
+     "headlines": [
+      "ROHIT",
+      "SINGH",
+      "GUPTA"
+     ],
+     "article": [
+      "KHARE",
+      "SINGH"
+     ]
+    },
+    "fact_check": {
+     "check": "Article names Nidhi Khare as Consumer Affairs Secretary; clue surname matches.",
+     "supported": true
+    },
+    "first_version": {
+     "clue": "Consumer Affairs Secretary who spoke about gold purity gadgets",
+     "quote": "Consumer Affairs Secretary Nidhi Khare said on Thursday",
+     "hard": false,
+     "problems": {
+      "code": "Nidhi has as many letters as the answer, so the clue must say \"surname\" or \"first name\""
+     },
+     "ranks": {
+      "no_news": null,
+      "headlines": null,
+      "article": null
+     },
+     "guesses": {
+      "no_news": [],
+      "headlines": [],
+      "article": []
+     },
+     "fact_check": null
+    }
+   },
+   {
+    "id": "KHARE-detail",
+    "type": "detail",
+    "answer": "KHARE",
+    "article_id": "A28",
+    "story_id": 20,
+    "full_name": "Nidhi Khare",
+    "clue": "Surname of the official promising easier gold checks within three months",
+    "quote": "she said, adding that the new system will be in place within three months",
+    "hard": false,
+    "rewritten": true,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "YADAV",
+      "KUMAR",
+      "SINGH"
+     ],
+     "headlines": [
+      "GUPTA",
+      "SINGH",
+      "KUMAR"
+     ],
+     "article": [
+      "KHARE",
+      "GUPTA",
+      "SINGH",
+      "VERMA"
+     ]
+    },
+    "fact_check": {
+     "check": "Khare promised a new simpler gold purity system within three months; surname matches.",
+     "supported": true
+    },
+    "first_version": {
+     "clue": "Who promised an easier gold-checking system within three months?",
+     "quote": "the new system will be in place within three months",
+     "hard": false,
+     "problems": {
+      "code": "Nidhi has as many letters as the answer, so the clue must say \"surname\" or \"first name\""
+     },
+     "ranks": {
+      "no_news": null,
+      "headlines": null,
+      "article": null
+     },
+     "guesses": {
+      "no_news": [],
+      "headlines": [],
+      "article": []
+     },
+     "fact_check": null
+    }
+   },
+   {
+    "id": "VAISHNAW-familiar",
+    "type": "familiar",
+    "answer": "VAISHNAW",
+    "article_id": "A29",
+    "story_id": 21,
+    "full_name": "Ashwini Vaishnaw",
+    "clue": "Who is the Union Electronics and IT Minister?",
+    "quote": "Union Electronics and IT Minister Ashwini Vaishnaw",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "VAISHNAW",
+      "VAISHNAV"
+     ],
+     "headlines": [
+      "VAISHNAW"
+     ],
+     "article": [
+      "VAISHNAW",
+      "MINISTER",
+      "ELECTRON",
+      "CHANDRAS"
+     ]
+    },
+    "fact_check": {
+     "check": "Article names Ashwini Vaishnaw as Union Electronics and IT Minister.",
+     "supported": true
+    }
+   },
+   {
+    "id": "VAISHNAW-detail",
+    "type": "detail",
+    "answer": "VAISHNAW",
+    "article_id": "A29",
+    "story_id": 21,
+    "full_name": "Ashwini Vaishnaw",
+    "clue": "Which minister cited Rs 55,000 crore in losses linked to online complaints?",
+    "quote": "more than 66 lakh complaints had been reported over the last five years",
+    "hard": false,
+    "rewritten": true,
+    "problems": {
+     "no_news": "a solver without any news guessed it first"
+    },
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "VAISHNAW"
+     ],
+     "headlines": [
+      "VAISHNAW"
+     ],
+     "article": [
+      "VAISHNAW"
+     ]
+    },
+    "fact_check": {
+     "check": "Vaishnaw cited Rs 55,000 crore losses from NCRB report; clue matches.",
+     "supported": true
+    },
+    "first_version": {
+     "clue": "Who listed startups among five groups especially vulnerable to online threats?",
+     "quote": "He identified five groups particularly vulnerable to online threats",
+     "hard": false,
+     "problems": {
+      "article": "a solver with the article guessed STARTUPS first"
+     },
+     "ranks": {
+      "no_news": null,
+      "headlines": null,
+      "article": null
+     },
+     "guesses": {
+      "no_news": [
+       "STUDENTS"
+      ],
+      "headlines": [
+       "CHILDREN",
+       "STUDENTS",
+       "MINORITY"
+      ],
+      "article": [
+       "STARTUPS",
+       "CHILDREN"
+      ]
+     },
+     "fact_check": {
+      "check": "Article says Vaishnaw identified startups and entrepreneurs among five vulnerable groups.",
+      "supported": true
+     }
+    }
+   }
+  ]
+ },
+ "puzzle": {
+  "puzzle_id": "official-2-2026-12-24",
+  "news_date": "2026-12-24",
+  "grid": [
+   "#S###BEDI",
+   "#I#A###R#",
+   "#P#KHARE#",
+   "#A#H#D#S#",
+   "QAZI#A#S#",
+   "#R#L#N#A#",
+   "#A#E#I#G#",
+   "###S###E#",
+   "#SUHANA##"
+  ],
+  "words": [
+   {
+    "id": "1D",
+    "direction": "down",
+    "row": 1,
+    "col": 2,
+    "answer": "SIPAARA",
+    "clue": "Arbaaz and Sshura's little girl, whose face fans can now see",
+    "topic": "entertainment",
+    "source": {
+     "title": "Arbaaz Khan, Sshura Reveal Daughter Sipaara’s Face On Third Wedding Anniversary | POST Inside",
+     "url": "https://news.abplive.com/entertainment/celebrities/arbaaz-khan-sshura-reveal-daughter-sipaara-s-face-on-third-wedding-anniversary-post-inside-1881526",
+     "published_date": "2026-12-24"
+    }
+   },
+   {
+    "id": "2A",
+    "direction": "across",
+    "row": 1,
+    "col": 6,
+    "answer": "BEDI",
+    "clue": "Former India captain whose maiden-over feat Phil Simmons matched",
+    "topic": "sports",
+    "source": {
+     "title": "Sajana Sajeevan scripts history with 9 maiden overs and a hat-trick",
+     "url": "https://www.cnbctv18.com/sports/sajana-sajeevan-scripts-history-with-9-maiden-overs-and-a-hat-trick-20060254.htm",
+     "published_date": "2026-12-24"
+    }
+   },
+   {
+    "id": "3D",
+    "direction": "down",
+    "row": 1,
+    "col": 8,
+    "answer": "DRESSAGE",
+    "clue": "Astride GO FOR IT TC, a teenager scored 73.52 per cent in what?",
+    "topic": "sports",
+    "source": {
+     "title": "Stasya Pandya wins individual gold and team silver at Junior National Equestrian Championship",
+     "url": "https://www.hindustantimes.com/sports/others/stasya-pandya-wins-individual-gold-and-team-silver-at-junior-national-equestrian-championship-101798117797260.html",
+     "published_date": "2026-12-24"
+    }
+   },
+   {
+    "id": "4D",
+    "direction": "down",
+    "row": 2,
+    "col": 4,
+    "answer": "AKHILESH",
+    "clue": "Which leader heads the Samajwadi Party?",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Rahul Gandhi doubles down on 'traitor' remark amid Akhilesh Yadav's objection, says 'I don't care'",
+     "url": "https://www.cnbctv18.com/india/politics/rahul-gandhi-doubles-down-on-traitor-remark-amid-akhilesh-yadavs-objection-says-i-dont-care-20060322.htm",
+     "published_date": "2026-12-24"
+    }
+   },
+   {
+    "id": "5A",
+    "direction": "across",
+    "row": 3,
+    "col": 4,
+    "answer": "KHARE",
+    "clue": "Surname of the official promising easier gold checks within three months",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Gold Purity Test: BIS Has Not Approved GoldSense Device",
+     "url": "https://www.rediff.com/business/report/gold-purity-gadgets-unreliable-goldsense-not-bis-approved/20261224.htm",
+     "published_date": "2026-12-24"
+    }
+   },
+   {
+    "id": "6D",
+    "direction": "down",
+    "row": 3,
+    "col": 6,
+    "answer": "ADANI",
+    "clue": "Whose critics, like Modi's, are 'impure' to the BJP, Rahul claims?",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Rahul Gandhi on Shuddhikaran Row: Proud to Be Called 'Impure' by BJP-RSS",
+     "url": "https://www.asianage.com/nation/politics/rahul-gandhi-on-shuddhikaran-row-proud-to-be-called-impure-by-bjp-rss-2017080",
+     "published_date": "2026-12-24"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 5,
+    "col": 1,
+    "answer": "QAZI",
+    "clue": "Whose forehead did Farah Khan kiss at a recent success party?",
+    "topic": "entertainment",
+    "source": {
+     "title": "Qazi Touqeer reveals he is singing a song in Salman Khan's next film Monster, says Bigg Boss 20 changed his life",
+     "url": "https://www.hindustantimes.com/entertainment/bollywood/qazi-touqeer-reveals-he-is-singing-a-song-in-salman-khan-next-film-monster-says-bigg-boss-20-changed-his-life-101798128253996.html",
+     "published_date": "2026-12-24"
+    }
+   },
+   {
+    "id": "8A",
+    "direction": "across",
+    "row": 9,
+    "col": 2,
+    "answer": "SUHANA",
+    "clue": "Whose martial arts training adds punch to the action, per News24's review?",
+    "topic": "entertainment",
+    "source": {
+     "title": "KING movie review: Shah Rukh Khan rules the big screen, Suhana Khan emerges as major surprise",
+     "url": "https://news24online.com/entertainment/king-movie-review-shah-rukh-khan-rules-the-big-screen-suhana-khan-emerges-as-major-surprise/965820/",
+     "published_date": "2026-12-24"
+    }
+   }
+  ]
+ },
+ "predictions": {
+  "puzzle_id": "official-2-2026-12-24",
+  "playbook": {
+   "version": 1,
+   "weights": {
+    "always": -0.6051678309364585,
+    "detail_clue": -0.34509292157429455,
+    "own_topic": 2.0336655248537814,
+    "in_headline": 0.8718264274304839,
+    "no_news_rank": 1.1595309295420357,
+    "headlines_rank": 1.2229657086457493,
+    "letters_shown": 3.117447494863977,
+    "sports_fan": 0.11336925142778952,
+    "entertainment_fan": 0.1331337728426083,
+    "current_affairs_fan": 0.1483291447931438
+   },
+   "shifts": {
+    "headline_answers": 0,
+    "detail_clues": 0,
+    "well_known_answers": 0,
+    "sports": 0,
+    "entertainment": 0,
+    "current_affairs": 0
+   },
+   "last_change": null,
+   "pointed_to": [
+    [
+     "headline_answers",
+     -1
+    ]
+   ],
+   "lessons": [
+    "Scores sports_fan 7, entertainment_fan 8, current_affairs_fan 7."
+   ]
+  },
+  "seed": 20261224,
+  "search": {
+   "grids": 300,
+   "options": 2400,
+   "topics": [
+    {
+     "sports": 2,
+     "entertainment": 3,
+     "current_affairs": 3
+    },
+    {
+     "sports": 3,
+     "entertainment": 2,
+     "current_affairs": 3
+    },
+    {
+     "sports": 3,
+     "entertainment": 3,
+     "current_affairs": 2
+    }
+   ],
+   "seconds": 25.3
+  },
+  "preferences": {},
+  "chance_all_on_target": 0.151,
+  "personas": {
+   "sports_fan": {
+    "chance_on_target": 0.488,
+    "average_solved": 5.91,
+    "score_chances": {
+     "0": 0.002,
+     "1": 0.008,
+     "2": 0.013,
+     "3": 0.032,
+     "4": 0.088,
+     "5": 0.188,
+     "6": 0.3,
+     "7": 0.264,
+     "8": 0.105
+    }
+   },
+   "entertainment_fan": {
+    "chance_on_target": 0.562,
+    "average_solved": 5.64,
+    "score_chances": {
+     "0": 0.0,
+     "1": 0.0,
+     "2": 0.004,
+     "3": 0.025,
+     "4": 0.16,
+     "5": 0.271,
+     "6": 0.291,
+     "7": 0.178,
+     "8": 0.071
+    }
+   },
+   "current_affairs_fan": {
+    "chance_on_target": 0.552,
+    "average_solved": 6.0,
+    "score_chances": {
+     "0": 0.0,
+     "1": 0.0,
+     "2": 0.002,
+     "3": 0.019,
+     "4": 0.08,
+     "5": 0.226,
+     "6": 0.326,
+     "7": 0.245,
+     "8": 0.103
+    }
+   }
+  },
+  "clues": [
+   {
+    "word": "1D",
+    "answer": "SIPAARA",
+    "type": "familiar",
+    "topic": "entertainment",
+    "story_id": 10,
+    "in_headline": true,
+    "well_known": false,
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "personas": {
+     "sports_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 0.0,
+       "own_topic": 0.0,
+       "in_headline": 1.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 1.0,
+       "sports_fan": 1.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.832,
+       0.886
+      ],
+      "chance_solved_by_the_end": 0.863
+     },
+     "entertainment_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 0.0,
+       "own_topic": 1.0,
+       "in_headline": 1.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 1.0,
+       "sports_fan": 0.0,
+       "entertainment_fan": 1.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.975,
+       0.984
+      ],
+      "chance_solved_by_the_end": 0.983
+     },
+     "current_affairs_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 0.0,
+       "own_topic": 0.0,
+       "in_headline": 1.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 1.0,
+       "sports_fan": 0.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 1.0
+      },
+      "chance_by_letters_shown": [
+       0.837,
+       0.889
+      ],
+      "chance_solved_by_the_end": 0.876
+     }
+    }
+   },
+   {
+    "word": "2A",
+    "answer": "BEDI",
+    "type": "familiar",
+    "topic": "sports",
+    "story_id": 5,
+    "in_headline": false,
+    "well_known": false,
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "personas": {
+     "sports_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 0.0,
+       "own_topic": 1.0,
+       "in_headline": 0.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 0.0,
+       "sports_fan": 1.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.824,
+       0.911
+      ],
+      "chance_solved_by_the_end": 0.89
+     },
+     "entertainment_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 0.0,
+       "own_topic": 0.0,
+       "in_headline": 0.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 0.0,
+       "sports_fan": 0.0,
+       "entertainment_fan": 1.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.384,
+       0.576
+      ],
+      "chance_solved_by_the_end": 0.465
+     },
+     "current_affairs_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 0.0,
+       "own_topic": 0.0,
+       "in_headline": 0.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 0.0,
+       "sports_fan": 0.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 1.0
+      },
+      "chance_by_letters_shown": [
+       0.388,
+       0.58
+      ],
+      "chance_solved_by_the_end": 0.469
+     }
+    }
+   },
+   {
+    "word": "3D",
+    "answer": "DRESSAGE",
+    "type": "detail",
+    "topic": "sports",
+    "story_id": 3,
+    "in_headline": false,
+    "well_known": true,
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "personas": {
+     "sports_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 1.0,
+       "own_topic": 1.0,
+       "in_headline": 0.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 0.0,
+       "sports_fan": 1.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.768,
+       0.83,
+       0.878
+      ],
+      "chance_solved_by_the_end": 0.848
+     },
+     "entertainment_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 1.0,
+       "own_topic": 0.0,
+       "in_headline": 0.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 0.0,
+       "sports_fan": 0.0,
+       "entertainment_fan": 1.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.306,
+       0.395,
+       0.491
+      ],
+      "chance_solved_by_the_end": 0.388
+     },
+     "current_affairs_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 1.0,
+       "own_topic": 0.0,
+       "in_headline": 0.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 0.0,
+       "sports_fan": 0.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 1.0
+      },
+      "chance_by_letters_shown": [
+       0.31,
+       0.398,
+       0.494
+      ],
+      "chance_solved_by_the_end": 0.434
+     }
+    }
+   },
+   {
+    "word": "4D",
+    "answer": "AKHILESH",
+    "type": "familiar",
+    "topic": "current_affairs",
+    "story_id": 13,
+    "in_headline": true,
+    "well_known": true,
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "personas": {
+     "sports_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 0.0,
+       "own_topic": 0.0,
+       "in_headline": 1.0,
+       "no_news_rank": 1.0,
+       "headlines_rank": 1.0,
+       "sports_fan": 1.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.941,
+       0.959,
+       0.972,
+       0.981
+      ],
+      "chance_solved_by_the_end": 0.966
+     },
+     "entertainment_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 0.0,
+       "own_topic": 0.0,
+       "in_headline": 1.0,
+       "no_news_rank": 1.0,
+       "headlines_rank": 1.0,
+       "sports_fan": 0.0,
+       "entertainment_fan": 1.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.942,
+       0.96,
+       0.972,
+       0.981
+      ],
+      "chance_solved_by_the_end": 0.975
+     },
+     "current_affairs_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 0.0,
+       "own_topic": 1.0,
+       "in_headline": 1.0,
+       "no_news_rank": 1.0,
+       "headlines_rank": 1.0,
+       "sports_fan": 0.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 1.0
+      },
+      "chance_by_letters_shown": [
+       0.992,
+       0.995,
+       0.996,
+       0.998
+      ],
+      "chance_solved_by_the_end": 0.997
+     }
+    }
+   },
+   {
+    "word": "5A",
+    "answer": "KHARE",
+    "type": "detail",
+    "topic": "current_affairs",
+    "story_id": 20,
+    "in_headline": false,
+    "well_known": false,
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "personas": {
+     "sports_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 1.0,
+       "own_topic": 0.0,
+       "in_headline": 0.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 0.0,
+       "sports_fan": 1.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.302,
+       0.447,
+       0.601,
+       0.738
+      ],
+      "chance_solved_by_the_end": 0.598
+     },
+     "entertainment_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 1.0,
+       "own_topic": 0.0,
+       "in_headline": 0.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 0.0,
+       "sports_fan": 0.0,
+       "entertainment_fan": 1.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.306,
+       0.452,
+       0.606,
+       0.741
+      ],
+      "chance_solved_by_the_end": 0.553
+     },
+     "current_affairs_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 1.0,
+       "own_topic": 1.0,
+       "in_headline": 0.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 0.0,
+       "sports_fan": 0.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 1.0
+      },
+      "chance_by_letters_shown": [
+       0.774,
+       0.865,
+       0.923,
+       0.957
+      ],
+      "chance_solved_by_the_end": 0.92
+     }
+    }
+   },
+   {
+    "word": "6D",
+    "answer": "ADANI",
+    "type": "detail",
+    "topic": "current_affairs",
+    "story_id": 16,
+    "in_headline": false,
+    "well_known": true,
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "personas": {
+     "sports_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 1.0,
+       "own_topic": 0.0,
+       "in_headline": 0.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 0.0,
+       "sports_fan": 1.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.302,
+       0.447
+      ],
+      "chance_solved_by_the_end": 0.346
+     },
+     "entertainment_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 1.0,
+       "own_topic": 0.0,
+       "in_headline": 0.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 0.0,
+       "sports_fan": 0.0,
+       "entertainment_fan": 1.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.306,
+       0.452
+      ],
+      "chance_solved_by_the_end": 0.369
+     },
+     "current_affairs_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 1.0,
+       "own_topic": 1.0,
+       "in_headline": 0.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 0.0,
+       "sports_fan": 0.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 1.0
+      },
+      "chance_by_letters_shown": [
+       0.774,
+       0.865
+      ],
+      "chance_solved_by_the_end": 0.856
+     }
+    }
+   },
+   {
+    "word": "7A",
+    "answer": "QAZI",
+    "type": "detail",
+    "topic": "entertainment",
+    "story_id": 12,
+    "in_headline": true,
+    "well_known": false,
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "personas": {
+     "sports_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 1.0,
+       "own_topic": 0.0,
+       "in_headline": 1.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 0.0,
+       "sports_fan": 1.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.509,
+       0.693,
+       0.831
+      ],
+      "chance_solved_by_the_end": 0.789
+     },
+     "entertainment_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 1.0,
+       "own_topic": 1.0,
+       "in_headline": 1.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 0.0,
+       "sports_fan": 0.0,
+       "entertainment_fan": 1.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.89,
+       0.946,
+       0.975
+      ],
+      "chance_solved_by_the_end": 0.973
+     },
+     "current_affairs_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 1.0,
+       "own_topic": 0.0,
+       "in_headline": 1.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 0.0,
+       "sports_fan": 0.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 1.0
+      },
+      "chance_by_letters_shown": [
+       0.517,
+       0.7,
+       0.836
+      ],
+      "chance_solved_by_the_end": 0.811
+     }
+    }
+   },
+   {
+    "word": "8A",
+    "answer": "SUHANA",
+    "type": "detail",
+    "topic": "entertainment",
+    "story_id": 8,
+    "in_headline": true,
+    "well_known": true,
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "personas": {
+     "sports_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 1.0,
+       "own_topic": 0.0,
+       "in_headline": 1.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 0.0,
+       "sports_fan": 1.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.509,
+       0.635
+      ],
+      "chance_solved_by_the_end": 0.609
+     },
+     "entertainment_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 1.0,
+       "own_topic": 1.0,
+       "in_headline": 1.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 0.0,
+       "sports_fan": 0.0,
+       "entertainment_fan": 1.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.89,
+       0.931
+      ],
+      "chance_solved_by_the_end": 0.929
+     },
+     "current_affairs_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 1.0,
+       "own_topic": 0.0,
+       "in_headline": 1.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 0.0,
+       "sports_fan": 0.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 1.0
+      },
+      "chance_by_letters_shown": [
+       0.517,
+       0.643
+      ],
+      "chance_solved_by_the_end": 0.639
+     }
+    }
+   }
+  ],
+  "compared_with_start": {
+   "expected_solved": {
+    "sports_fan": [
+     5.65,
+     6.72
+    ],
+    "entertainment_fan": [
+     5.59,
+     6.43
+    ],
+    "current_affairs_fan": [
+     5.65,
+     6.72
+    ]
+   },
+   "counts": {
+    "detail clues": [
+     3,
+     5
+    ],
+    "answers in a headline": [
+     3,
+     4
+    ],
+    "well-known answers": [
+     4,
+     4
+    ],
+    "sports answers": [
+     2,
+     2
+    ],
+    "entertainment answers": [
+     3,
+     3
+    ],
+    "current affairs answers": [
+     3,
+     3
+    ]
+   },
+   "clues_changed": 6
+  }
+ },
+ "games": [
+  {
+   "persona": "sports_fan",
+   "stop_reason": "miss limit reached",
+   "words_solved": 4,
+   "status": {
+    "1D": "solved",
+    "2A": "solved",
+    "3D": "solved",
+    "4D": "solved",
+    "5A": "missed",
+    "6D": "missed",
+    "7A": "missed",
+    "8A": "not attempted"
+   },
+   "attempts": [
+    {
+     "word": "2A",
+     "guess": "BEDI",
+     "correct": true,
+     "letters_before": "....",
+     "reason": "Bishan Singh Bedi's eight maidens were matched by Phil Simmons; articles name Bedi, 4 letters fits BEDI.",
+     "answers": [
+      "Bedi",
+      "Bishan Bedi"
+     ],
+     "clue_asked_for": "2A"
+    },
+    {
+     "word": "1D",
+     "guess": "SIPAARA",
+     "correct": true,
+     "letters_before": ".......",
+     "reason": "Arbaaz and Sshura's daughter Sipaara's face revealed on anniversary post; 7 letters.",
+     "answers": [
+      "Sipaara"
+     ],
+     "clue_asked_for": "1D"
+    },
+    {
+     "word": "3D",
+     "guess": "DRESSAGE",
+     "correct": true,
+     "letters_before": "D.......",
+     "reason": "Stasya Pandya, 14, won individual gold in the Children 1 Dressage category at JNEC.",
+     "answers": [
+      "Dressage",
+      "Equestrian"
+     ],
+     "clue_asked_for": "3D"
+    },
+    {
+     "word": "4D",
+     "guess": "AKHILESH",
+     "correct": true,
+     "letters_before": "........",
+     "reason": "Samajwadi Party leader is Akhilesh Yadav; 8 letters fits 'Akhilesh' pattern with grid letters.",
+     "answers": [
+      "Akhilesh Yadav",
+      "Akhilesh"
+     ],
+     "clue_asked_for": "4D"
+    },
+    {
+     "word": "7A",
+     "guess": "",
+     "correct": false,
+     "letters_before": ".A.I",
+     "reason": "Farah Khan kissing a forehead at a success party; Shah Rukh Khan of King fits the 4-letter pattern with A at position 2 and I at 4, but uncertain.",
+     "answers": [
+      "KHAN",
+      "SALMAN",
+      "KING"
+     ],
+     "clue_asked_for": "7A"
+    },
+    {
+     "word": "5A",
+     "guess": "",
+     "correct": false,
+     "letters_before": "K...E",
+     "reason": "Gold purity device news; official promising easier gold checks; pattern K_ _ _E suggests KUMAR? Best guess from news context.",
+     "answers": [
+      "KUMAR"
+     ],
+     "clue_asked_for": "5A"
+    },
+    {
+     "word": "6D",
+     "guess": "RAHUL",
+     "correct": false,
+     "letters_before": ".....",
+     "reason": "Rahul Gandhi called critics 'impure' via Shuddhikaran row; 5 letters, pattern _ _ _ _ _ fits Shuddhikaran-related word; best guess from news.",
+     "answers": [
+      "RSS",
+      "BJP",
+      "RAHUL"
+     ],
+     "clue_asked_for": "6D"
+    }
+   ],
+   "solved_by_topic": {
+    "entertainment": [
+     1,
+     3
+    ],
+    "sports": [
+     2,
+     2
+    ],
+    "current_affairs": [
+     1,
+     3
+    ]
+   },
+   "game": "official, round 2",
+   "cost_usd": 0.00348,
+   "seconds": 12.4
+  },
+  {
+   "persona": "entertainment_fan",
+   "stop_reason": "no clue left to try",
+   "words_solved": 4,
+   "status": {
+    "1D": "solved",
+    "2A": "missed",
+    "3D": "missed",
+    "4D": "solved",
+    "5A": "missed",
+    "6D": "missed",
+    "7A": "solved",
+    "8A": "solved"
+   },
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "SIPAARA",
+     "correct": true,
+     "letters_before": ".......",
+     "reason": "Article states Arbaaz and Sshura revealed daughter Sipaara's face; 7 letters fits.",
+     "answers": [
+      "Sipaara"
+     ],
+     "clue_asked_for": "1D"
+    },
+    {
+     "word": "2A",
+     "guess": "",
+     "correct": false,
+     "letters_before": "....",
+     "reason": "Former India captain matching a maiden-over feat; cricket knowledge, 4 letters with 1:_ 2:_ 3:_ 4:_ pattern.",
+     "answers": [
+      "Kapil Dev",
+      "Dhoni",
+      "Gavaskar"
+     ],
+     "clue_asked_for": "2A"
+    },
+    {
+     "word": "7A",
+     "guess": "QAZI",
+     "correct": true,
+     "letters_before": ".A..",
+     "reason": "Articles say Farah Khan kissed Qazi Touqeer's forehead at the success party; 4 letters, pattern _A_ _ fits QAZI.",
+     "answers": [
+      "Qazi",
+      "Qazi Touqeer"
+     ],
+     "clue_asked_for": "7A"
+    },
+    {
+     "word": "8A",
+     "guess": "SUHANA",
+     "correct": true,
+     "letters_before": "......",
+     "reason": "News24 review praises Suhana Khan's martial arts training adding impact to action sequences.",
+     "answers": [
+      "Suhana Khan",
+      "Suhana"
+     ],
+     "clue_asked_for": "8A"
+    },
+    {
+     "word": "3D",
+     "guess": "",
+     "correct": false,
+     "letters_before": "........",
+     "reason": "Article says a teenager scored 73.52 per cent in what? Unknown; no reliable answer from the news.",
+     "answers": [],
+     "clue_asked_for": "3D"
+    },
+    {
+     "word": "4D",
+     "guess": "AKHILESH",
+     "correct": true,
+     "letters_before": "...I...H",
+     "reason": "Akhilesh Yadav heads the Samajwadi Party; 8 letters with I at position 4 and H at end fits Akhilesh.",
+     "answers": [
+      "Akhilesh Yadav",
+      "Akhilesh"
+     ],
+     "clue_asked_for": "4D"
+    },
+    {
+     "word": "5A",
+     "guess": "KUMAR",
+     "correct": false,
+     "letters_before": "K....",
+     "reason": "Gold purity test article: official promising faster checks; surname unknown to me, guessing from the BIS/GoldSense context.",
+     "answers": [
+      "Kumar",
+      "Sharma",
+      "Singh"
+     ],
+     "clue_asked_for": "5A"
+    },
+    {
+     "word": "6D",
+     "guess": "RAHUL",
+     "correct": false,
+     "letters_before": ".....",
+     "reason": "Rahul Gandhi's 'impure' remark about BJP-RSS shuddhikaran row; 5 letters, likely Modi-style critic name.",
+     "answers": [
+      "RAHUL",
+      "MODI",
+      "GANDHI"
+     ],
+     "clue_asked_for": "6D"
+    }
+   ],
+   "solved_by_topic": {
+    "entertainment": [
+     3,
+     3
+    ],
+    "sports": [
+     0,
+     2
+    ],
+    "current_affairs": [
+     1,
+     3
+    ]
+   },
+   "game": "official, round 2",
+   "cost_usd": 0.003931,
+   "seconds": 15.1
+  },
+  {
+   "persona": "current_affairs_fan",
+   "stop_reason": "no clue left to try",
+   "words_solved": 4,
+   "status": {
+    "1D": "solved",
+    "2A": "missed",
+    "3D": "missed",
+    "4D": "solved",
+    "5A": "solved",
+    "6D": "solved",
+    "7A": "missed",
+    "8A": "missed"
+   },
+   "attempts": [
+    {
+     "word": "4D",
+     "guess": "AKHILESH",
+     "correct": true,
+     "letters_before": "........",
+     "reason": "Article states Akhilesh Yadav heads the Samajwadi Party; 8 letters fits Akhilesh Yadav.",
+     "answers": [
+      "Akhilesh Yadav"
+     ],
+     "clue_asked_for": "4D"
+    },
+    {
+     "word": "1D",
+     "guess": "SIPAARA",
+     "correct": true,
+     "letters_before": ".......",
+     "reason": "Arbaaz Khan and Sshura's daughter Sipaara; her face revealed on anniversary post.",
+     "answers": [
+      "Sipaara"
+     ],
+     "clue_asked_for": "1D"
+    },
+    {
+     "word": "2A",
+     "guess": "",
+     "correct": false,
+     "letters_before": "....",
+     "reason": "Four-letter former India captain; grid shows S at 2A start? Row1 letters unknown; Kohli/Dhoni common; pattern 4 letters with A at position 2 from column 7 cross",
+     "answers": [
+      "Kapil",
+      "Gavaskar",
+      "Dhoni"
+     ],
+     "clue_asked_for": "2A"
+    },
+    {
+     "word": "5A",
+     "guess": "KHARE",
+     "correct": true,
+     "letters_before": "K....",
+     "reason": "Gold testing official Nidhi Khare; surname from article, 5 letters K_ _ _ _ fits KHARE.",
+     "answers": [
+      "Khare"
+     ],
+     "clue_asked_for": "5A"
+    },
+    {
+     "word": "6D",
+     "guess": "ADANI",
+     "correct": true,
+     "letters_before": "A....",
+     "reason": "Rahul Gandhi called BJP-RSS critics of Modi and Adani impure; 5 letters starting with A fits Modi's critics.",
+     "answers": [
+      "ADANI"
+     ],
+     "clue_asked_for": "6D"
+    },
+    {
+     "word": "3D",
+     "guess": "",
+     "correct": false,
+     "letters_before": "..E.....",
+     "reason": "Grid suggests 8 letters with E third; Indian board exam topper scores like CBSE in news; guessing CBSE Class 12 exam.",
+     "answers": [
+      "CBSE Class 12 exam",
+      "Class 12 board exam",
+      "CBSE"
+     ],
+     "clue_asked_for": "3D"
+    },
+    {
+     "word": "7A",
+     "guess": "",
+     "correct": false,
+     "letters_before": ".A.I",
+     "reason": "Farah Khan kissing a forehead at a success party; 4 letters, pattern _A_I, guess Shah Rukh? No; Anil Kapoor fits pattern A?? Best guess Karan not matching; Sanjay Dutt unclear",
+     "answers": [
+      "KAPOOR",
+      "RAJAN",
+      "KARAN"
+     ],
+     "clue_asked_for": "7A"
+    },
+    {
+     "word": "8A",
+     "guess": "",
+     "correct": false,
+     "letters_before": "..H...",
+     "reason": "Crossword 6 letters, 3rd letter H; no news source found, guessing from likely King film review cast.",
+     "answers": [
+      "SHAHRUKH",
+      "KHAN",
+      "SRKHAN"
+     ],
+     "clue_asked_for": "8A"
+    }
+   ],
+   "solved_by_topic": {
+    "entertainment": [
+     1,
+     3
+    ],
+    "sports": [
+     0,
+     2
+    ],
+    "current_affairs": [
+     3,
+     3
+    ]
+   },
+   "game": "official, round 2",
+   "cost_usd": 0.003195,
+   "seconds": 11.1
+  }
+ ],
+ "playbook_before": {
+  "version": 1,
+  "weights": {
+   "always": -0.6051678309364585,
+   "detail_clue": -0.34509292157429455,
+   "own_topic": 2.0336655248537814,
+   "in_headline": 0.8718264274304839,
+   "no_news_rank": 1.1595309295420357,
+   "headlines_rank": 1.2229657086457493,
+   "letters_shown": 3.117447494863977,
+   "sports_fan": 0.11336925142778952,
+   "entertainment_fan": 0.1331337728426083,
+   "current_affairs_fan": 0.1483291447931438
+  },
+  "shifts": {
+   "headline_answers": 0,
+   "detail_clues": 0,
+   "well_known_answers": 0,
+   "sports": 0,
+   "entertainment": 0,
+   "current_affairs": 0
+  },
+  "last_change": null,
+  "pointed_to": [
+   [
+    "headline_answers",
+    -1
+   ]
+  ],
+  "lessons": [
+   "Scores sports_fan 7, entertainment_fan 8, current_affairs_fan 7."
+  ]
+ },
+ "learned": {
+  "scores": {
+   "sports_fan": 4,
+   "entertainment_fan": 4,
+   "current_affairs_fan": 4
+  },
+  "solve_rates": {
+   "all": {
+    "solved": 12,
+    "tried": 23
+   },
+   "sports_fan": {
+    "solved": 4,
+    "tried": 7
+   },
+   "entertainment_fan": {
+    "solved": 4,
+    "tried": 8
+   },
+   "current_affairs_fan": {
+    "solved": 4,
+    "tried": 8
+   }
+  },
+  "prediction_error": 0.1424,
+  "surprises": [
+   {
+    "persona": "current_affairs_fan",
+    "answer": "QAZI",
+    "chance": 0.84,
+    "solved": false
+   },
+   {
+    "persona": "sports_fan",
+    "answer": "QAZI",
+    "chance": 0.83,
+    "solved": false
+   },
+   {
+    "persona": "current_affairs_fan",
+    "answer": "SUHANA",
+    "chance": 0.64,
+    "solved": false
+   }
+  ],
+  "weight_changes": {
+   "always": [
+    -0.605,
+    -0.917
+   ],
+   "detail_clue": [
+    -0.345,
+    -0.705
+   ],
+   "own_topic": [
+    2.034,
+    2.534
+   ],
+   "in_headline": [
+    0.872,
+    0.762
+   ],
+   "no_news_rank": [
+    1.16,
+    1.214
+   ],
+   "headlines_rank": [
+    1.223,
+    1.606
+   ],
+   "letters_shown": [
+    3.117,
+    2.867
+   ],
+   "sports_fan": [
+    0.113,
+    0.069
+   ],
+   "entertainment_fan": [
+    0.133,
+    0.04
+   ],
+   "current_affairs_fan": [
+    0.148,
+    -0.026
+   ]
+  },
+  "previous_change": null,
+  "menu": [],
+  "change": null,
+  "note": "Playbook settings stay the same, because playbook changes are turned off."
+ },
+ "playbook_after": {
+  "version": 2,
+  "weights": {
+   "always": -0.9166887234882926,
+   "detail_clue": -0.7049435996847795,
+   "own_topic": 2.5336655248537814,
+   "in_headline": 0.762107799604443,
+   "no_news_rank": 1.213607184892369,
+   "headlines_rank": 1.6060551565258596,
+   "letters_shown": 2.8670756460956017,
+   "sports_fan": 0.06858461628503852,
+   "entertainment_fan": 0.040442666744826244,
+   "current_affairs_fan": -0.025716006518157253
+  },
+  "shifts": {
+   "headline_answers": 0,
+   "detail_clues": 0,
+   "well_known_answers": 0,
+   "sports": 0,
+   "entertainment": 0,
+   "current_affairs": 0
+  },
+  "last_change": null,
+  "pointed_to": [
+   [
+    "headline_answers",
+    1
+   ],
+   [
+    "detail_clues",
+    -1
+   ],
+   [
+    "sports",
+    1
+   ],
+   [
+    "entertainment",
+    1
+   ],
+   [
+    "current_affairs",
+    1
+   ]
+  ],
+  "lessons": [
+   "Scores sports_fan 7, entertainment_fan 8, current_affairs_fan 7.",
+   "Scores sports_fan 4, entertainment_fan 4, current_affairs_fan 4."
+  ]
+ },
+ "usage": {
+  "calls": 67,
+  "input_tokens": 661075,
+  "output_tokens": 33483,
+  "seconds": 251.5,
+  "cost_usd": 0.335752
+ }
+}

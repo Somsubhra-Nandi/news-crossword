@@ -1,0 +1,252 @@
+{
+  "puzzle_id": "official-4-2026-12-26",
+  "news_date": "2026-12-26",
+  "grid": [
+    "#DHARMAN#",
+    "##Y######",
+    "TAPE#####",
+    "##E##P###",
+    "##R##A###",
+    "SALMAN#U#",
+    "##O##A#R#",
+    "DOOM#J#E#",
+    "##P#SIRAJ"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "DHARMAN",
+      "clue": "Ram Pothineni is confirmed as the main villain of which film?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Chiranjeevi’s Megaverse: Kamal Haasan opens up on not acting with Rajinikanth for 45 years, says ‘We are talented…’",
+        "url": "https://www.pinkvilla.com/entertainment/south/chiranjeevis-megaverse-kamal-haasan-opens-up-on-not-acting-with-rajinikanth-for-45-years-says-we-are-talented-1407156",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "HYPERLOOP",
+      "clue": "Which futuristic transport did the Railway Minister mention alongside maglev?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Rs 3K fine for stone-pelting, Rs 2K for linen theft: Vaishnaw on Railways Amendment Bill",
+        "url": "https://www.millenniumpost.in/business/rs-3k-fine-for-stone-pelting-rs-2k-for-linen-theft-vaishnaw-on-railways-amendment-bill-688444",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "TAPE",
+      "clue": "No immediate scan? Starc improvised with this and carried on. What was it?",
+      "topic": "sports",
+      "source": {
+        "title": "Mitchell Starc issues update on his hamstring injury ahead of Sydney Test against New Zealand - India TV News",
+        "url": "https://www.indiatvnews.com/sports/cricket/mitchell-starc-issues-update-on-his-hamstring-injury-ahead-of-sydney-test-against-new-zealand-2026-12-26-1062932",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 6,
+      "answer": "PANAJI",
+      "clue": "Which seat went to a former AAP man who switched parties this month?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Goa Elections 2027: Congress Announces First List Of 11 Candidates, Retains 3 Sitting MLAs",
+        "url": "https://news.abplive.com/elections/goa-elections-2027-congress-announces-first-list-of-11-candidates-retains-3-sitting-mlas-1881826",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "SALMAN",
+      "clue": "Which Bollywood 'Bhaijaan' is about to turn 61?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Salman Khan’s Pre-Look Poster From Monster Is Out",
+        "url": "https://www.thehansindia.com/cinema/salman-khans-pre-look-poster-from-monster-is-out-1156057",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 8,
+      "answer": "UREA",
+      "clue": "Besides salt, which chemical are J&K teams carrying to keep roads clear?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Srinagar Airport cancels 40 flights for second consecutive day as snowfall disrupts operations",
+        "url": "https://www.cnbctv18.com/business/aviation/srinagar-airport-cancels-40-flights-for-second-consecutive-day-as-snowfall-disrupts-operations-20060948.htm",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "DOOM",
+      "clue": "Which antagonist has Iron Man's old actor turned into, in Saturday's box-office hit?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Avengers Doomsday box office collection day 10: Marvel film sees slight dip after Christmas boost, crosses ₹460 crore",
+        "url": "https://www.hindustantimes.com/entertainment/hollywood/avengers-doomsday-box-office-collection-day-10-marvel-film-sees-slight-dip-after-christmas-boost-crosses-460-crore-101798302204489-amp.html",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 5,
+      "answer": "SIRAJ",
+      "clue": "Which fiery India pacer does Travis Head enjoy battling?",
+      "topic": "sports",
+      "source": {
+        "title": "‘He's fierce and he'll always say something’: Travis Head on his on-field battles with Siraj",
+        "url": "https://www.thehansindia.com/sports/hes-fierce-and-hell-always-say-something-travis-head-on-his-on-field-battles-with-siraj-1156012",
+        "published_date": "2026-12-26"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "SIRAJ"
+        },
+        {
+          "word": "7A",
+          "guess": "DOOM"
+        },
+        {
+          "word": "5A",
+          "guess": "SALMAN"
+        },
+        {
+          "word": "3A",
+          "guess": "TAPE"
+        },
+        {
+          "word": "6D",
+          "guess": "UREA"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": "HYPERLOOP"
+        },
+        {
+          "word": "1A",
+          "guess": "SHANKAR"
+        },
+        {
+          "word": "4D",
+          "guess": "KUNDLI"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "DHARMAN"
+        },
+        {
+          "word": "5A",
+          "guess": "SALMAN"
+        },
+        {
+          "word": "2D",
+          "guess": "HYPERLOOP"
+        },
+        {
+          "word": "7A",
+          "guess": "DOOM"
+        },
+        {
+          "word": "8A",
+          "guess": "SIRAJ"
+        },
+        {
+          "word": "6D",
+          "guess": "SODA"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "UREA"
+        },
+        {
+          "word": "2D",
+          "guess": "HYPERLOOP"
+        },
+        {
+          "word": "4D",
+          "guess": "PANAJI"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "DOOM"
+        },
+        {
+          "word": "8A",
+          "guess": "SIRAJ"
+        },
+        {
+          "word": "5A",
+          "guess": "SALMAN"
+        },
+        {
+          "word": "3A",
+          "guess": "TAPE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

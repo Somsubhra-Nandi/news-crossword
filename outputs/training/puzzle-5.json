@@ -1,0 +1,252 @@
+{
+  "puzzle_id": "official-5-2026-12-27",
+  "news_date": "2026-12-27",
+  "grid": [
+    "SUHANA###",
+    "###N###A#",
+    "#R#A###L#",
+    "NISHAD#M#",
+    "#C#A#A#O#",
+    "#H#TIGERS",
+    "#A###G#A#",
+    "#####E###",
+    "###SHREYA"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "SUHANA",
+      "clue": "Whom did director Siddharth Anand rush to check on after an action take?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Shah Rukh Khan lauds daughter Suhana Khan's dedication as he shares BTS video of her intense training for King, asks her to 'dream even bigger'",
+        "url": "https://www.hindustantimes.com/entertainment/bollywood/shah-rukh-khan-lauds-daughter-suhana-khan-dedication-as-he-shares-bts-video-of-her-intense-training-for-king-asks-her-to-dream-even-bigger-101798369473103.html",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "ANAHAT",
+      "clue": "Teenage squash star who became India's first World Junior champion",
+      "topic": "sports",
+      "source": {
+        "title": "Anahat Singh's Stellar Year Propels Indian Squash To New Heights",
+        "url": "https://www.rediff.com/sports/report/anahat-singh-shines-in-historic-year-for-indian-squash/20261227.htm",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 8,
+      "answer": "ALMORA",
+      "clue": "Hill destination Rahul Gandhi did not reach from Pantnagar, prompting Dhami's jibe",
+      "topic": "current_affairs",
+      "source": {
+        "title": "'Election Tourism': Dhami Targets Rahul Gandhi, Kharge Over Uttarakhand Visits",
+        "url": "https://news.abplive.com/elections/election-tourism-dhami-targets-rahul-gandhi-kharge-over-uttarakhand-visits-1881940",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "RICHA",
+      "clue": "First name of India's keeper who cleared long-on to finish the chase",
+      "topic": "sports",
+      "source": {
+        "title": "Shafali's unbeaten 61 anchors India's five-wicket win over South Africa in first Women's T20I",
+        "url": "https://www.thehansindia.com/sports/shafalis-unbeaten-61-anchors-indias-five-wicket-win-over-south-africa-in-first-womens-t20i-1156287",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "NISHAD",
+      "clue": "Which party wants 20-25 seats, fewer than Om Prakash Rajbhar's outfit?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "UP Election 2027: Apna Dal Seeks 35 Seats, RLD 40 As NDA Allies Begin Seat-Sharing Talks",
+        "url": "https://news.abplive.com/elections/up-election-2027-apna-dal-seeks-35-seats-rld-40-as-nda-allies-begin-seat-sharing-talks-1881863",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 6,
+      "answer": "DAGGER",
+      "clue": "Before Salman even appears, what object greets viewers of his birthday teaser?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Salman Khan's 'Monster' Teaser OUT, Film To Release On May 27",
+        "url": "https://news.abplive.com/entertainment/movies/kalyug-hai-messiah-aaye-na-aaye-salman-khan-s-monster-teaser-out-film-to-release-on-may-27-1881897",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 4,
+      "answer": "TIGERS",
+      "clue": "Striped big cats that Vamika and Akaay got to see in the wild",
+      "topic": "sports",
+      "source": {
+        "title": "Virat Kohli condemns fans for frightening children during Kabini family trip",
+        "url": "https://www.cnbctv18.com/sports/virat-kohli-condemns-fans-for-frightening-children-during-kabini-family-trip-20061073.htm",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "SHREYA",
+      "clue": "Himesh will have whose company on the judges' panel? First name",
+      "topic": "entertainment",
+      "source": {
+        "title": "Vishal Dadlani confirms he won't return as Indian Idol 17 judge; asks singers to stop sending audition clips - India TV News",
+        "url": "https://www.indiatvnews.com/entertainment/tv/vishal-dadlani-confirms-he-won-t-return-as-indian-idol-17-judge-asks-singers-to-stop-sending-audition-clips-2026-12-27-1062967",
+        "published_date": "2026-12-27"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "TIGERS"
+        },
+        {
+          "word": "2D",
+          "guess": "ANAHAT"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": "VISHAL"
+        },
+        {
+          "word": "4D",
+          "guess": "ISHAN"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 2
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "SUHANA"
+        },
+        {
+          "word": "2D",
+          "guess": "ANAHAT"
+        },
+        {
+          "word": "6D",
+          "guess": "DAGGER"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": "SANJU"
+        },
+        {
+          "word": "5A",
+          "guess": "NISHAD"
+        },
+        {
+          "word": "7A",
+          "guess": "TIGERS"
+        },
+        {
+          "word": "8A",
+          "guess": "SHREYA"
+        },
+        {
+          "word": "3D",
+          "guess": "ALMORA"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "ANAHAT"
+        },
+        {
+          "word": "5A",
+          "guess": "NISHAD"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": "ALMORA"
+        },
+        {
+          "word": "6D",
+          "guess": "DRAGON"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "TIGERS"
+        },
+        {
+          "word": "8A",
+          "guess": "VISHAL"
+        },
+        {
+          "word": "6D",
+          "guess": "DAGGER"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

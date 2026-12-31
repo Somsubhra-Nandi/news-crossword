@@ -1,0 +1,252 @@
+{
+  "puzzle_id": "official-3-2026-12-25",
+  "news_date": "2026-12-25",
+  "grid": [
+    "S#B#A####",
+    "EMERY#S#E",
+    "B#N#O#U#R",
+    "I#O#D#H#I",
+    "##N#H#A#G",
+    "##I#Y#N#A",
+    "###LAVANI",
+    "########S",
+    "##NAIROBI"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "SEBI",
+      "clue": "India's market regulator, known by a short name",
+      "topic": "current_affairs",
+      "source": {
+        "title": "EQT-Backed Straive Seeks Rs 3,000 Crore Via IPO",
+        "url": "https://www.rediff.com/business/report/straive-files-draft-papers-for-rs-3000-crore-ipo/20261225.htm",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "BENONI",
+      "clue": "Where do India's women begin their last T20I tune-up before the Champions Trophy?",
+      "topic": "sports",
+      "source": {
+        "title": "India Women To Fine-Tune Combinations Against South Africa In T20I Series",
+        "url": "https://www.rediff.com/cricket/report/india-vs-sa-women-t20is-india-women-to-fine-tune-combinations-against-south-africa-ahead-of-champions-trophy/20261225.htm",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "AYODHYA",
+      "clue": "City where you would find the Shri Ram Janmabhoomi Mandir",
+      "topic": "current_affairs",
+      "source": {
+        "title": "UP CM Yogi To Launch BJP's Jan Ashirwad Yatra In Ayodhya Ahead Of 2027 Assembly Polls",
+        "url": "https://news.abplive.com/elections/up-elections-2027-cm-yogi-to-launch-bjp-s-jan-ashirwad-yatra-in-ayodhya-ahead-of-assembly-polls-1881621",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "EMERY",
+      "clue": "Manager who has Aston Villa flying high",
+      "topic": "sports",
+      "source": {
+        "title": "Relegation-haunted Manchester United seek festive cheer",
+        "url": "https://www.hindustantimes.com/sports/football/relegationhaunted-manchester-united-seek-festive-cheer-101798164575236.html",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "SUHANA",
+      "clue": "'King' marks Shah Rukh's first on-screen collaboration with whom?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Shah Rukh Khan's ‘King’ collects Rs 99 crore worldwide on opening day",
+        "url": "https://www.millenniumpost.in/entertainment/shah-rukh-khans-king-collects-rs-99-crore-worldwide-on-opening-day-688325",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "ERIGAISI",
+      "clue": "Chess star named among India's medal hopes alongside Praggnanandhaa and Humpy",
+      "topic": "sports",
+      "source": {
+        "title": "After Gukesh’s World Championship setback, Indian stars target glory at World Rapid and Blitz",
+        "url": "https://news24online.com/sports/after-d-gukesh-world-championship-setback-indian-stars-target-glory-at-world-rapid-and-blitz/966112/",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 4,
+      "answer": "LAVANI",
+      "clue": "Vithabai Narayangaonkar was a renowned performer of what?",
+      "topic": "entertainment",
+      "source": {
+        "title": "'Your time is here': Kangana Ranaut praises Shraddha Kapoor's performance in Eetha, gets heartwarming reply - India TV News",
+        "url": "https://www.indiatvnews.com/entertainment/news/kangana-ranaut-praises-shraddha-kapoor-performance-in-eetha-gets-heartwarming-reply-your-time-is-here-2026-12-25-1062822",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "NAIROBI",
+      "clue": "Luxury home prices rose 10.10 per cent in which city?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Delhi and Mumbai among top five cities globally in annual price growth of prime housing: Knight Frank",
+        "url": "https://www.millenniumpost.in/business/delhi-and-mumbai-among-top-five-cities-globally-in-annual-price-growth-of-prime-housing-knight-frank-688327",
+        "published_date": "2026-12-25"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "EMERY"
+        },
+        {
+          "word": "1D",
+          "guess": "SEBI"
+        },
+        {
+          "word": "2D",
+          "guess": "BENONI"
+        },
+        {
+          "word": "3D",
+          "guess": "AYODHYA"
+        },
+        {
+          "word": "6D",
+          "guess": "ERIGAISI"
+        },
+        {
+          "word": "5D",
+          "guess": "SUHANA"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "SUHANA"
+        },
+        {
+          "word": "4A",
+          "guess": "EMERY"
+        },
+        {
+          "word": "1D",
+          "guess": "SEBI"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "LAVANI"
+        },
+        {
+          "word": "3D",
+          "guess": "AYODHYA"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "SEBI"
+        },
+        {
+          "word": "4A",
+          "guess": "EMERY"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": "AYODHYA"
+        },
+        {
+          "word": "8A",
+          "guess": "NAIROBI"
+        },
+        {
+          "word": "7A",
+          "guess": "LAVANI"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

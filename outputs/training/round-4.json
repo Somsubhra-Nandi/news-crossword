@@ -1,0 +1,4458 @@
+{
+ "label": "official round 4",
+ "round": 4,
+ "news_date": "2026-12-26",
+ "corpus_id": "d96c737732a5",
+ "clue_set": {
+  "news_date": "2026-12-26",
+  "corpus_id": "d96c737732a5",
+  "articles": {
+   "A1": {
+    "title": "Shreyas Iyer's form ‘not a concern’: Tilak Varma says it's a matter of one or two innings",
+    "url": "https://www.hindustantimes.com/cricket/shreyas-iyers-form-not-a-concern-tilak-varma-says-its-a-matter-of-one-or-two-innings-101798288435127-amp.html",
+    "story_id": 1,
+    "skip": "none"
+   },
+   "A2": {
+    "title": "IND vs SL 3rd T20I: 'Shreyas Iyer's form not a concern as long as India is winning'",
+    "url": "https://www.rediff.com/cricket/report/ind-vs-sl-3rd-t20i-shreyas-iyers-form-not-a-concern-as-long-as-india-is-winning-tilak-varma/20261226.htm",
+    "story_id": 1,
+    "skip": "none"
+   },
+   "A3": {
+    "title": "Kyle Jamieson matches Richard Hadlee's record as fastest New Zealander to 100 Test wickets",
+    "url": "https://www.thehansindia.com/sports/kyle-jamieson-matches-richard-hadlees-record-as-fastest-new-zealander-to-100-test-wickets-1155964",
+    "story_id": 2,
+    "skip": "none"
+   },
+   "A4": {
+    "title": "PCB pushes for annual tri-nation and quadrangular series in ICC's next FTP, eyes participation of top teams",
+    "url": "https://www.hindustantimes.com/cricket/pcb-pushes-for-annual-tri-nation-and-quadrangular-series-in-iccs-next-ftp-eyes-participation-of-top-teams-101798294866778-amp.html",
+    "story_id": 3,
+    "skip": "none"
+   },
+   "A5": {
+    "title": "Gautam Gambhir receives big endorsement from Irfan Pathan: 'Undisputed best white-ball coach in the world'",
+    "url": "https://www.hindustantimes.com/cricket/gautam-gambhir-receives-stunning-endorsement-from-irfan-pathan-undisputed-best-white-ball-coach-in-the-world-101798270643675-amp.html",
+    "story_id": 4,
+    "skip": "none"
+   },
+   "A6": {
+    "title": "Mitchell Starc issues update on his hamstring injury ahead of Sydney Test against New Zealand - India TV News",
+    "url": "https://www.indiatvnews.com/sports/cricket/mitchell-starc-issues-update-on-his-hamstring-injury-ahead-of-sydney-test-against-new-zealand-2026-12-26-1062932",
+    "story_id": 5,
+    "skip": "none"
+   },
+   "A7": {
+    "title": "Himanta Biswa Sarma Secures Third Term As BAI President Unopposed",
+    "url": "https://www.rediff.com/sports/report/himanta-biswa-sarma-re-elected-bai-president-for-third-consecutive-term/20261226.htm",
+    "story_id": 6,
+    "skip": "none"
+   },
+   "A8": {
+    "title": "Shreyanka Patil sets World record in women's List A cricket",
+    "url": "https://www.rediff.com/cricket/report/shreyanka-patil-sets-world-record-in-womens-list-a-cricket/20261226.htm",
+    "story_id": 7,
+    "skip": "none"
+   },
+   "A9": {
+    "title": "Sunil Gavaskar breaks silence on Shreyas Iyer’s form during India vs Sri Lanka series",
+    "url": "https://news24online.com/sports/sunil-gavaskar-breaks-silence-on-shreyas-iyers-form-during-india-vs-sri-lanka-series/966155/",
+    "story_id": 1,
+    "skip": "none"
+   },
+   "A10": {
+    "title": "‘He's fierce and he'll always say something’: Travis Head on his on-field battles with Siraj",
+    "url": "https://www.thehansindia.com/sports/hes-fierce-and-hell-always-say-something-travis-head-on-his-on-field-battles-with-siraj-1156012",
+    "story_id": 8,
+    "skip": "none"
+   },
+   "A11": {
+    "title": "Shah Rukh Khan's King to remove controversial Durga Puja fight scene, film runtime to be shortened",
+    "url": "https://www.cnbctv18.com/entertainment/shah-rukh-khan-king-to-remove-controversial-durga-puja-fight-scene-film-runtime-to-be-shortened-20060979.htm",
+    "story_id": 9,
+    "skip": "none"
+   },
+   "A12": {
+    "title": "Goddess Durga scene removed from Shah Rukh Khan's King after row, director Siddharth Anand says 'didn't want to hurt sentiments'",
+    "url": "https://www.hindustantimes.com/entertainment/bollywood/goddess-durga-scene-removed-from-shah-rukh-khan-king-after-row-director-siddharth-anand-says-didnt-want-to-hurt-sentiments-101798278456503.html",
+    "story_id": 9,
+    "skip": "none"
+   },
+   "A13": {
+    "title": "Avengers Doomsday box office collection day 10: Marvel film sees slight dip after Christmas boost, crosses ₹460 crore",
+    "url": "https://www.hindustantimes.com/entertainment/hollywood/avengers-doomsday-box-office-collection-day-10-marvel-film-sees-slight-dip-after-christmas-boost-crosses-460-crore-101798302204489-amp.html",
+    "story_id": 10,
+    "skip": "none"
+   },
+   "A14": {
+    "title": "Shah Rukh Khan reacts to King controversy after removal of Goddess Durga scene, says film was made with the sole intention to entertain",
+    "url": "https://www.hindustantimes.com/entertainment/bollywood/shah-rukh-khan-reacts-to-king-controversy-after-removal-of-goddess-durga-scene-says-film-was-made-with-the-sole-intention-to-entertain-101798296707120.html",
+    "story_id": 9,
+    "skip": "none"
+   },
+   "A15": {
+    "title": "King box office collection Day 2: Did Shah Rukh Khan's film beat Avengers Doomsday and Dune 3 on Christmas? - India TV News",
+    "url": "https://www.indiatvnews.com/entertainment/news/king-box-office-collection-day-2-did-shah-rukh-khan-s-film-beat-avengers-doomsday-and-dune-3-on-christmas-2026-12-26-1062904",
+    "story_id": 9,
+    "skip": "none"
+   },
+   "A16": {
+    "title": "Genelia D'Souza breaks silence on feminism row, says she will call out 'uncalled-for male-bashing' - India TV News",
+    "url": "https://www.indiatvnews.com/entertainment/news/genelia-d-souza-breaks-silence-on-feminism-row-says-she-will-call-out-uncalled-for-male-bashing-2026-12-26-1062930",
+    "story_id": 11,
+    "skip": "none"
+   },
+   "A17": {
+    "title": "King Row: Siddharth Anand Breaks Silence On Controversial Durga Puja Scene, Confirms 9-Minute C",
+    "url": "https://news.abplive.com/entertainment/celebrities/king-row-siddharth-anand-breaks-silence-on-controversial-durga-puja-scene-confirms-9-minute-cuts-1881821",
+    "story_id": 9,
+    "skip": "none"
+   },
+   "A18": {
+    "title": "Salman Khan’s Pre-Look Poster From Monster Is Out",
+    "url": "https://www.thehansindia.com/cinema/salman-khans-pre-look-poster-from-monster-is-out-1156057",
+    "story_id": 12,
+    "skip": "none"
+   },
+   "A19": {
+    "title": "King Box Office Day 3 Occupancy Report: Shah Rukh Khan Starrer Is Heading For A Very Good Saturday!",
+    "url": "https://www.koimoi.com/box-office/king-box-office-day-3-occupancy-report-shah-rukh-khan-starrer-is-heading-for-a-very-good-saturday/",
+    "story_id": 9,
+    "skip": "none"
+   },
+   "A20": {
+    "title": "Chiranjeevi’s Megaverse: Kamal Haasan opens up on not acting with Rajinikanth for 45 years, says ‘We are talented…’",
+    "url": "https://www.pinkvilla.com/entertainment/south/chiranjeevis-megaverse-kamal-haasan-opens-up-on-not-acting-with-rajinikanth-for-45-years-says-we-are-talented-1407156",
+    "story_id": 13,
+    "skip": "none"
+   },
+   "A21": {
+    "title": "BJP wins 6 wards, leads in 2; Congress bags 2 in Chandigarh municipal polls",
+    "url": "https://www.cnbctv18.com/india/politics/bjp-wins-6-wards-leads-in-2-congress-bags-2-in-chandigarh-municipal-polls-20060879.htm",
+    "story_id": 14,
+    "skip": "none"
+   },
+   "A22": {
+    "title": "Rs 3K fine for stone-pelting, Rs 2K for linen theft: Vaishnaw on Railways Amendment Bill",
+    "url": "https://www.millenniumpost.in/business/rs-3k-fine-for-stone-pelting-rs-2k-for-linen-theft-vaishnaw-on-railways-amendment-bill-688444",
+    "story_id": 15,
+    "skip": "none"
+   },
+   "A23": {
+    "title": "Keeping a digital tyre inflator in your car makes sense, but choosing the right one takes some thought",
+    "url": "https://www.hindustantimes.com/technology/keeping-a-digital-tyre-inflator-in-your-car-makes-sense-but-choosing-the-right-one-takes-some-thought-101798103157194-amp.html",
+    "story_id": 16,
+    "skip": "weak"
+   },
+   "A24": {
+    "title": "Chandigarh Municipal Corporation elections: BJP-SAD alliance wins 18 wards, setback for AAP",
+    "url": "https://www.cnbctv18.com/india/politics/chandigarh-municipal-corporation-elections-bjp-sad-alliance-wins-18-wards-setback-for-aap-20060969.htm",
+    "story_id": 14,
+    "skip": "none"
+   },
+   "A25": {
+    "title": "Srinagar Airport cancels 40 flights for second consecutive day as snowfall disrupts operations",
+    "url": "https://www.cnbctv18.com/business/aviation/srinagar-airport-cancels-40-flights-for-second-consecutive-day-as-snowfall-disrupts-operations-20060948.htm",
+    "story_id": 17,
+    "skip": "none"
+   },
+   "A26": {
+    "title": "Neck massager with heat vs cordless massage gun: Which one is actually worth buying for desk-job stiffness?",
+    "url": "https://www.hindustantimes.com/technology/neck-massager-with-heat-vs-cordless-massage-gun-which-one-is-actually-worth-buying-for-desk-job-stiffness-101798006143148-amp.html",
+    "story_id": 18,
+    "skip": "weak"
+   },
+   "A27": {
+    "title": "Goa Elections 2027: Congress Announces First List Of 11 Candidates, Retains 3 Sitting MLAs",
+    "url": "https://news.abplive.com/elections/goa-elections-2027-congress-announces-first-list-of-11-candidates-retains-3-sitting-mlas-1881826",
+    "story_id": 19,
+    "skip": "none"
+   },
+   "A28": {
+    "title": "Coworking firms rent record 17.9 mn sq ft office space from builders in 2026: Colliers",
+    "url": "https://www.thehansindia.com/business/coworking-firms-rent-record-179-mn-sq-ft-office-space-from-builders-in-2026-colliers-1156061",
+    "story_id": 20,
+    "skip": "none"
+   },
+   "A29": {
+    "title": "Your phone cannot run on hope during a long journey, so explore these 5 magnetic power banks with 10,000mAh and more",
+    "url": "https://www.hindustantimes.com/technology/your-phone-cannot-run-on-hope-during-a-long-journey-so-explore-these-5-magnetic-power-banks-with-10-000mah-and-more-101798307259578-amp.html",
+    "story_id": 21,
+    "skip": "weak"
+   },
+   "A30": {
+    "title": "BJP Drops Two UP Ministers, Council Chairman From MLC List",
+    "url": "https://www.asianage.com/nation/politics/bjp-drops-two-up-ministers-council-chairman-from-mlc-list-2017656",
+    "story_id": 22,
+    "skip": "none"
+   }
+  },
+  "answers": [
+   {
+    "answer": "TILAK",
+    "article_id": "A1",
+    "topic": "sports",
+    "story_id": 1,
+    "quote": "Tilak Varma backed his T20I captain Shreyas Iyer on Saturday",
+    "full_name": "Tilak Varma",
+    "in_headline": true
+   },
+   {
+    "answer": "GAVASKAR",
+    "article_id": "A9",
+    "topic": "sports",
+    "story_id": 1,
+    "quote": "Former India skipper Sunil Gavaskar has come out in support of Shreyas Iyer",
+    "full_name": "Sunil Gavaskar",
+    "in_headline": true
+   },
+   {
+    "answer": "JAMIESON",
+    "article_id": "A3",
+    "topic": "sports",
+    "story_id": 2,
+    "quote": "New Zealand pacer Kyle Jamieson joined legendary Sir Richard Hadlee",
+    "full_name": "Kyle Jamieson",
+    "in_headline": true
+   },
+   {
+    "answer": "HADLEE",
+    "article_id": "A3",
+    "topic": "sports",
+    "story_id": 2,
+    "quote": "Jamieson matched the national record set by Hadlee against Pakistan in Napier in 1979",
+    "full_name": "Richard Hadlee",
+    "in_headline": true
+   },
+   {
+    "answer": "GAMBHIR",
+    "article_id": "A5",
+    "topic": "sports",
+    "story_id": 4,
+    "quote": "Gambhir is the undisputed best white-ball coach in the world.",
+    "full_name": "Gautam Gambhir",
+    "in_headline": true
+   },
+   {
+    "answer": "STARC",
+    "article_id": "A6",
+    "topic": "sports",
+    "story_id": 5,
+    "quote": "Star Australia pacer Mitchell Starc took centre stage",
+    "full_name": "Mitchell Starc",
+    "in_headline": true
+   },
+   {
+    "answer": "TAPE",
+    "article_id": "A6",
+    "topic": "sports",
+    "story_id": 5,
+    "quote": "I thought I'd just throw some tape on it and away we go",
+    "full_name": "",
+    "in_headline": false
+   },
+   {
+    "answer": "SINDHU",
+    "article_id": "A7",
+    "topic": "sports",
+    "story_id": 6,
+    "quote": "Former world champion P V Sindhu and former world number one Kidambi Srikanth",
+    "full_name": "P V Sindhu",
+    "in_headline": false
+   },
+   {
+    "answer": "SHREYANKA",
+    "article_id": "A8",
+    "topic": "sports",
+    "story_id": 7,
+    "quote": "Shreyanka Patil smashed 31 runs in an over",
+    "full_name": "Shreyanka Patil",
+    "in_headline": true
+   },
+   {
+    "answer": "SIRAJ",
+    "article_id": "A10",
+    "topic": "sports",
+    "story_id": 8,
+    "quote": "Australia's Travis Head has described his on-field rivalry with India pacer Mohammed Siraj",
+    "full_name": "Mohammed Siraj",
+    "in_headline": true
+   },
+   {
+    "answer": "SUHANA",
+    "article_id": "A12",
+    "topic": "entertainment",
+    "story_id": 9,
+    "quote": "The action thriller also marks Suhana Khan’s theatrical debut",
+    "full_name": "Suhana Khan",
+    "in_headline": false
+   },
+   {
+    "answer": "DEEPIKA",
+    "article_id": "A12",
+    "topic": "entertainment",
+    "story_id": 9,
+    "quote": "the film also stars Deepika Padukone, Abhishek Bachchan, Anil Kapoor",
+    "full_name": "Deepika Padukone",
+    "in_headline": false
+   },
+   {
+    "answer": "DOOM",
+    "article_id": "A13",
+    "topic": "entertainment",
+    "story_id": 10,
+    "quote": "this time as the antagonist Victor von Doom, better known as Doctor Doom",
+    "full_name": "Victor von Doom",
+    "in_headline": false
+   },
+   {
+    "answer": "THOR",
+    "article_id": "A13",
+    "topic": "entertainment",
+    "story_id": 10,
+    "quote": "The film also features Chris Hemsworth as Thor",
+    "full_name": "",
+    "in_headline": false
+   },
+   {
+    "answer": "GENELIA",
+    "article_id": "A16",
+    "topic": "entertainment",
+    "story_id": 11,
+    "quote": "Genelia D'Souza has addressed the criticism surrounding her recent comments on feminism",
+    "full_name": "Genelia D'Souza",
+    "in_headline": true
+   },
+   {
+    "answer": "RITEISH",
+    "article_id": "A16",
+    "topic": "entertainment",
+    "story_id": 11,
+    "quote": "she wrote, referring to Riteish Deshmukh.",
+    "full_name": "Riteish Deshmukh",
+    "in_headline": false
+   },
+   {
+    "answer": "SALMAN",
+    "article_id": "A18",
+    "topic": "entertainment",
+    "story_id": 12,
+    "quote": "Bollywood’s Bhaijaan Salman Khan is all set to celebrate his 61st birthday tomorrow.",
+    "full_name": "Salman Khan",
+    "in_headline": true
+   },
+   {
+    "answer": "AAYAT",
+    "article_id": "A18",
+    "topic": "entertainment",
+    "story_id": 12,
+    "quote": "his cute niece Aayat Sharma also celebrates her birthday on the same day",
+    "full_name": "Aayat Sharma",
+    "in_headline": false
+   },
+   {
+    "answer": "BISCUIT",
+    "article_id": "A20",
+    "topic": "entertainment",
+    "story_id": 13,
+    "quote": "They are breaking one biscuit into two pieces and giving it to us.",
+    "full_name": "",
+    "in_headline": false
+   },
+   {
+    "answer": "DHARMAN",
+    "article_id": "A20",
+    "topic": "entertainment",
+    "story_id": 13,
+    "quote": "Rajinikanth is currently involved in the work of his next movie, Dharman",
+    "full_name": "",
+    "in_headline": false
+   },
+   {
+    "answer": "LINEN",
+    "article_id": "A22",
+    "topic": "current_affairs",
+    "story_id": 15,
+    "quote": "penalties have been proposed for taking away items supplied by the railway administration for passenger use, such as linen",
+    "full_name": "",
+    "in_headline": true
+   },
+   {
+    "answer": "HYPERLOOP",
+    "article_id": "A22",
+    "topic": "current_affairs",
+    "story_id": 15,
+    "quote": "Other new technologies, such as maglev and hyperloop, will also be covered",
+    "full_name": "",
+    "in_headline": false
+   },
+   {
+    "answer": "SRINAGAR",
+    "article_id": "A25",
+    "topic": "current_affairs",
+    "story_id": 17,
+    "quote": "Srinagar International Airport saw cancellations for the second consecutive day on Saturday",
+    "full_name": "",
+    "in_headline": true
+   },
+   {
+    "answer": "UREA",
+    "article_id": "A25",
+    "topic": "current_affairs",
+    "story_id": 17,
+    "quote": "Equipped with snow cutters, dewatering pumps, salt, and urea",
+    "full_name": "",
+    "in_headline": false
+   },
+   {
+    "answer": "PANAJI",
+    "article_id": "A27",
+    "topic": "current_affairs",
+    "story_id": 19,
+    "quote": "naming nominees for constituencies including Panaji, Margao, Aldona and Cuncolim",
+    "full_name": "",
+    "in_headline": false
+   },
+   {
+    "answer": "MARGAO",
+    "article_id": "A27",
+    "topic": "current_affairs",
+    "story_id": 19,
+    "quote": "Chirag D Naik from Margao",
+    "full_name": "",
+    "in_headline": false
+   },
+   {
+    "answer": "PUNJAB",
+    "article_id": "A24",
+    "topic": "current_affairs",
+    "story_id": 14,
+    "quote": "suffered a setback ahead of upcoming polls in Punjab",
+    "full_name": "",
+    "in_headline": false
+   },
+   {
+    "answer": "BENGALURU",
+    "article_id": "A28",
+    "topic": "current_affairs",
+    "story_id": 20,
+    "quote": "The data pertains to seven cities -- Bengaluru, Delhi-NCR, Mumbai, Pune",
+    "full_name": "",
+    "in_headline": false
+   },
+   {
+    "answer": "MAYAWATI",
+    "article_id": "A30",
+    "topic": "current_affairs",
+    "story_id": 22,
+    "quote": "Gangaram Ambedkar is a former associate of BSP chief Mayawati",
+    "full_name": "",
+    "in_headline": false
+   }
+  ],
+  "rejected_answers": [],
+  "clues": [
+   {
+    "id": "TILAK-familiar",
+    "type": "familiar",
+    "answer": "TILAK",
+    "article_id": "A1",
+    "story_id": 1,
+    "full_name": "Tilak Varma",
+    "clue": "First name of the batter who spoke up for captain Shreyas Iyer?",
+    "quote": "Tilak Varma backed his T20I captain Shreyas Iyer on Saturday",
+    "hard": false,
+    "rewritten": true,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "ROHIT",
+      "VIRAT",
+      "KEDAR"
+     ],
+     "headlines": [
+      "TILAK",
+      "SANJU",
+      "RINKU"
+     ],
+     "article": [
+      "TILAK",
+      "ISHAN",
+      "VISHE",
+      "ROHIT",
+      "SANJU"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Tilak Varma backed Iyer; first name TILAK matches.",
+     "supported": true
+    },
+    "first_version": {
+     "clue": "Which batter backed captain Shreyas Iyer before the media on Saturday?",
+     "quote": "Tilak Varma backed his T20I captain Shreyas Iyer on Saturday",
+     "hard": false,
+     "problems": {
+      "code": "Varma has as many letters as the answer, so the clue must say \"surname\" or \"first name\""
+     },
+     "ranks": {
+      "no_news": null,
+      "headlines": null,
+      "article": null
+     },
+     "guesses": {
+      "no_news": [],
+      "headlines": [],
+      "article": []
+     },
+     "fact_check": null
+    }
+   },
+   {
+    "id": "TILAK-detail",
+    "type": "detail",
+    "answer": "TILAK",
+    "article_id": "A1",
+    "story_id": 1,
+    "full_name": "Tilak Varma",
+    "clue": "First name of the player who recalled Iyer's IPL hundred to reporters?",
+    "quote": "We have seen it in the last IPL and the way he got the hundred",
+    "hard": false,
+    "rewritten": true,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "ROHIT",
+      "VIRAT",
+      "KOHLI",
+      "DHONI"
+     ],
+     "headlines": [
+      "TILAK",
+      "GAVAS",
+      "SUNIL",
+      "IRFAN"
+     ],
+     "article": [
+      "TILAK",
+      "KUMAR",
+      "VARMA"
+     ]
+    },
+    "fact_check": {
+     "check": "Tilak Varma mentioned Iyer's IPL hundred for Punjab Kings; first name matches.",
+     "supported": true
+    },
+    "first_version": {
+     "clue": "Who said one good start would unlock his captain's big runs?",
+     "quote": "\"It's a matter of one good start for him",
+     "hard": false,
+     "problems": {
+      "code": "Varma has as many letters as the answer, so the clue must say \"surname\" or \"first name\""
+     },
+     "ranks": {
+      "no_news": null,
+      "headlines": null,
+      "article": null
+     },
+     "guesses": {
+      "no_news": [],
+      "headlines": [],
+      "article": []
+     },
+     "fact_check": null
+    }
+   },
+   {
+    "id": "GAVASKAR-familiar",
+    "type": "familiar",
+    "answer": "GAVASKAR",
+    "article_id": "A9",
+    "story_id": 1,
+    "full_name": "Sunil Gavaskar",
+    "clue": "Which former India skipper says great white-ball players deserve some lean innings?",
+    "quote": "great white-ball players deserve the odd few lean innings",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "GAVASKAR"
+     ],
+     "headlines": [
+      "GAVASKAR"
+     ],
+     "article": [
+      "GAVASKAR",
+      "IYERANDS"
+     ]
+    },
+    "fact_check": {
+     "check": "Gavaskar said great white-ball players deserve odd lean innings; article supports this, though 'former India skipper' is also stated.",
+     "supported": true
+    }
+   },
+   {
+    "id": "GAVASKAR-detail",
+    "type": "detail",
+    "answer": "GAVASKAR",
+    "article_id": "A9",
+    "story_id": 1,
+    "full_name": "Sunil Gavaskar",
+    "clue": "Who told JioStar that Shreyas Iyer has all the shots in the book?",
+    "quote": "He has got all the shots in the book.",
+    "hard": false,
+    "rewritten": true,
+    "problems": {
+     "no_news": "a solver without any news guessed it first"
+    },
+    "ranks": {
+     "no_news": 1,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "GAVASKAR"
+     ],
+     "headlines": [
+      "TILAKVAR",
+      "SUNILGAV",
+      "HEADTRAV"
+     ],
+     "article": [
+      "GAVASKAR"
+     ]
+    },
+    "fact_check": {
+     "check": "Gavaskar speaks on JioStar and says Iyer has all the shots in the book. Supported.",
+     "supported": true
+    },
+    "first_version": {
+     "clue": "\"They have spoiled us,\" said which pundit about star batters?",
+     "quote": "It is just that they have spoiled us",
+     "hard": false,
+     "problems": {
+      "no_news": "a solver without any news guessed it first"
+     },
+     "ranks": {
+      "no_news": 1,
+      "headlines": null,
+      "article": 1
+     },
+     "guesses": {
+      "no_news": [
+       "GAVASKAR",
+       "PIETERSN"
+      ],
+      "headlines": [],
+      "article": [
+       "GAVASKAR",
+       "ROHITSHA",
+       "WHITEBAL"
+      ]
+     },
+     "fact_check": {
+      "check": "Gavaskar said 'they have spoiled us' about Kohli and Rohit; article supports this, though he is a former player and commentator rather than described as a pundit.",
+      "supported": true
+     }
+    }
+   },
+   {
+    "id": "JAMIESON-familiar",
+    "type": "familiar",
+    "answer": "JAMIESON",
+    "article_id": "A3",
+    "story_id": 2,
+    "full_name": "Kyle Jamieson",
+    "clue": "Which six-foot-eight New Zealand pacer just reached 100 Test wickets?",
+    "quote": "the six-foot-eight pacer wasted little time",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "FERGUSON"
+     ],
+     "headlines": [
+      "JAMIESON"
+     ],
+     "article": [
+      "JAMIESON"
+     ]
+    },
+    "fact_check": {
+     "check": "Article describes Jamieson as six-foot-eight pacer who reached 100 Test wickets.",
+     "supported": true
+    }
+   },
+   {
+    "id": "JAMIESON-detail",
+    "type": "detail",
+    "answer": "JAMIESON",
+    "article_id": "A3",
+    "story_id": 2,
+    "full_name": "Kyle Jamieson",
+    "clue": "Who entered the Boxing Day Test with 98 wickets and left celebrating?",
+    "quote": "Having entered the match with 98 career wickets",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [],
+     "headlines": [
+      "JAMIESON",
+      "STARCHES",
+      "SIRAJAHM"
+     ],
+     "article": [
+      "JAMIESON"
+     ]
+    },
+    "fact_check": {
+     "check": "Jamieson entered with 98 wickets; article does not say he left celebrating, though the milestone is reported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "HADLEE-familiar",
+    "type": "familiar",
+    "answer": "HADLEE",
+    "article_id": "A3",
+    "story_id": 2,
+    "full_name": "Richard Hadlee",
+    "clue": "Which legendary New Zealand 'Sir' now shares a fastest-to-100-wickets record?",
+    "quote": "Kyle Jamieson joined legendary Sir Richard Hadlee as the joint-fastest New Zealander",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "HADLEE"
+     ],
+     "headlines": [
+      "HADLEE",
+      "BARNES",
+      "SOBERS",
+      "TRUMAN"
+     ],
+     "article": [
+      "HADLEE",
+      "BOTHAM",
+      "WARNER"
+     ]
+    },
+    "fact_check": {
+     "check": "Sir Richard Hadlee is the New Zealander Jamieson matched as joint-fastest to 100 Test wickets.",
+     "supported": true
+    }
+   },
+   {
+    "id": "HADLEE-detail",
+    "type": "detail",
+    "answer": "HADLEE",
+    "article_id": "A3",
+    "story_id": 2,
+    "full_name": "Richard Hadlee",
+    "clue": "Whose 22.29 average has a six-foot-eight pacer marginally bettered?",
+    "quote": "marginally better than Hadlee's 22.29",
+    "hard": false,
+    "rewritten": true,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "BUMRAH"
+     ],
+     "headlines": [
+      "HADLEE"
+     ],
+     "article": [
+      "HADLEE"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Jamieson's average is marginally better than Hadlee's 22.29, not that the average belongs to a pacer described as six-foot-eight. The answer is Hadlee, whose average is 22.29. Supported.",
+     "supported": true
+    },
+    "first_version": {
+     "clue": "Whose 1979 feat in Napier was equalled at the MCG?",
+     "quote": "matched the national record set by Hadlee against Pakistan in Napier in 1979",
+     "hard": false,
+     "problems": {
+      "no_news": "a solver without any news guessed it first"
+     },
+     "ranks": {
+      "no_news": 1,
+      "headlines": 1,
+      "article": 1
+     },
+     "guesses": {
+      "no_news": [
+       "HADLEE",
+       "LILLEE"
+      ],
+      "headlines": [
+       "HADLEE",
+       "BOTHAM",
+       "GAVASK",
+       "VETTOR",
+       "SHARMA"
+      ],
+      "article": [
+       "HADLEE",
+       "LOHMAN",
+       "WAGNER",
+       "TURNER"
+      ]
+     },
+     "fact_check": {
+      "check": "Article says Jamieson matched Hadlee's record set against Pakistan in Napier in 1979. Supported.",
+      "supported": true
+     }
+    }
+   },
+   {
+    "id": "GAMBHIR-familiar",
+    "type": "familiar",
+    "answer": "GAMBHIR",
+    "article_id": "A5",
+    "story_id": 4,
+    "full_name": "Gautam Gambhir",
+    "clue": "Who is Team India's head coach, with all the big white-ball trophies?",
+    "quote": "Team India head coach Gautam Gambhir",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "GAMBHIR"
+     ],
+     "headlines": [
+      "GAMBHIR",
+      "SHASTRI"
+     ],
+     "article": [
+      "GAMBHIR"
+     ]
+    },
+    "fact_check": {
+     "check": "Article calls Gambhir India head coach with all big trophies in white-ball cricket. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "GAMBHIR-detail",
+    "type": "detail",
+    "answer": "GAMBHIR",
+    "article_id": "A5",
+    "story_id": 4,
+    "full_name": "Gautam Gambhir",
+    "clue": "Whom did Irfan Pathan hail as the 'undisputed best' in an Instagram video?",
+    "quote": "Gambhir is the undisputed best white-ball coach in the world",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "TENDULK"
+     ],
+     "headlines": [
+      "GAMBHIR",
+      "SHASTRI",
+      "TENDULK"
+     ],
+     "article": [
+      "GAMBHIR"
+     ]
+    },
+    "fact_check": {
+     "check": "Pathan's Instagram video called Gambhir the undisputed best white-ball coach. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "STARC-familiar",
+    "type": "familiar",
+    "answer": "STARC",
+    "article_id": "A6",
+    "story_id": 5,
+    "full_name": "Mitchell Starc",
+    "clue": "Which Australian quick calls his hamstring trouble \"only a little one\"?",
+    "quote": "\"It's only a little one (hamstring injury), thankfully.",
+    "hard": false,
+    "rewritten": true,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "STARC",
+      "HAZLE",
+      "SMITH"
+     ],
+     "headlines": [
+      "STARC",
+      "HAZLE"
+     ],
+     "article": [
+      "STARC",
+      "CUMMI",
+      "HAZLE",
+      "GREEN"
+     ]
+    },
+    "fact_check": {
+     "check": "Starc says 'It's only a little one' about his hamstring injury. Supported.",
+     "supported": true
+    },
+    "first_version": {
+     "clue": "Which star Australian pacer is pushing to be fit for Sydney?",
+     "quote": "Star Australia pacer Mitchell Starc took centre stage",
+     "hard": false,
+     "problems": {
+      "code": "clue gives away part of the answer (star)"
+     },
+     "ranks": {
+      "no_news": null,
+      "headlines": null,
+      "article": null
+     },
+     "guesses": {
+      "no_news": [],
+      "headlines": [],
+      "article": []
+     },
+     "fact_check": null
+    }
+   },
+   {
+    "id": "STARC-detail",
+    "type": "detail",
+    "answer": "STARC",
+    "article_id": "A6",
+    "story_id": 5,
+    "full_name": "Mitchell Starc",
+    "clue": "Who felt a strange 'crampy sensation' while fielding in Adelaide?",
+    "quote": "got that bit of a crampy sensation that sort of felt a bit strange",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "SMITH",
+      "KOHLI"
+     ],
+     "headlines": [
+      "STARC",
+      "SMITH"
+     ],
+     "article": [
+      "STARC",
+      "ROACH",
+      "SMITH"
+     ]
+    },
+    "fact_check": {
+     "check": "Starc felt a crampy sensation after stiffness in Adelaide; he was fielding. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "TAPE-familiar",
+    "type": "familiar",
+    "answer": "TAPE",
+    "article_id": "A6",
+    "story_id": 5,
+    "full_name": "",
+    "clue": "What did Mitchell Starc throw on his hamstring as a quick fix?",
+    "quote": "I thought I'd just throw some tape on it",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 2,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "BALL",
+      "TAPE",
+      "SAND",
+      "WOOD"
+     ],
+     "headlines": [
+      "TAPE",
+      "BALM"
+     ],
+     "article": [
+      "TAPE",
+      "BALM",
+      "TAPS"
+     ]
+    },
+    "fact_check": {
+     "check": "Starc says he threw tape on the injury. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "TAPE-detail",
+    "type": "detail",
+    "answer": "TAPE",
+    "article_id": "A6",
+    "story_id": 5,
+    "full_name": "",
+    "clue": "No immediate scan? Starc improvised with this and carried on. What was it?",
+    "quote": "I couldn't get a scan straight away, so I thought I'd just throw some tape",
+    "hard": true,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "BAIL",
+      "MACE"
+     ],
+     "headlines": [
+      "HELM",
+      "PADS",
+      "CAPS"
+     ],
+     "article": [
+      "TAPE",
+      "BALL",
+      "BAND",
+      "WRAP"
+     ]
+    },
+    "fact_check": {
+     "check": "Starc could not get a scan, so he used tape and carried on. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "SINDHU-familiar",
+    "type": "familiar",
+    "answer": "SINDHU",
+    "article_id": "A7",
+    "story_id": 6,
+    "full_name": "P V Sindhu",
+    "clue": "Which former world badminton champion has joined BAI's executive committee?",
+    "quote": "Former world champion P V Sindhu",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "SINDHU",
+      "GOPICH",
+      "SHETTY"
+     ],
+     "headlines": [
+      "SINDHU",
+      "PRANOY"
+     ],
+     "article": [
+      "SINDHU"
+     ]
+    },
+    "fact_check": {
+     "check": "P V Sindhu, former world champion, will represent Athletes Committee on executive committee. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "SINDHU-detail",
+    "type": "detail",
+    "answer": "SINDHU",
+    "article_id": "A7",
+    "story_id": 6,
+    "full_name": "P V Sindhu",
+    "clue": "Who shares athletes' representative duty with a former world number one?",
+    "quote": "former world number one Kidambi Srikanth will represent the Athletes Committee",
+    "hard": false,
+    "rewritten": true,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "KALLIS",
+      "GULHAR"
+     ],
+     "headlines": [
+      "HOOPER",
+      "KUMBLE",
+      "JAFFER"
+     ],
+     "article": [
+      "SINDHU",
+      "SRIKAN",
+      "GOPICH",
+      "SARMAH"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Sindhu and Srikanth represent the Athletes Committee together; the clue asks who shares that duty with a former world number one, which is Sindhu. Supported.",
+     "supported": true
+    },
+    "first_version": {
+     "clue": "Who joins Kidambi Srikanth in representing the Athletes Committee?",
+     "quote": "P V Sindhu and former world number one Kidambi Srikanth will represent the Athletes Committee",
+     "hard": false,
+     "problems": {
+      "no_news": "a solver without any news guessed it first"
+     },
+     "ranks": {
+      "no_news": 1,
+      "headlines": null,
+      "article": 1
+     },
+     "guesses": {
+      "no_news": [
+       "SINDHU"
+      ],
+      "headlines": [
+       "BINDRA",
+       "SHARMA"
+      ],
+      "article": [
+       "SINDHU",
+       "GOPICH",
+       "MISHRA"
+      ]
+     },
+     "fact_check": {
+      "check": "Sindhu and Srikanth jointly represent the Athletes Committee. Supported.",
+      "supported": true
+     }
+    }
+   },
+   {
+    "id": "SHREYANKA-familiar",
+    "type": "familiar",
+    "answer": "SHREYANKA",
+    "article_id": "A8",
+    "story_id": 7,
+    "full_name": "Shreyanka Patil",
+    "clue": "Which Karnataka off-spinner smashed a world-record 31 runs in one over?",
+    "quote": "Shreyanka Patil smashed 31 runs in an over, a World record",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [],
+     "headlines": [],
+     "article": [
+      "SHREYANKA",
+      "PATILSHRE"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Shreyanka Patil, Karnataka player, hit 31 runs in an over, a world record; supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "SHREYANKA-detail",
+    "type": "detail",
+    "answer": "SHREYANKA",
+    "article_id": "A8",
+    "story_id": 7,
+    "full_name": "Shreyanka Patil",
+    "clue": "Batting at No. 7, who hit Annapurna Das for five straight sixes?",
+    "quote": "hit Tripura off-spinner Annapurna Das for five successive sixes",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [],
+     "headlines": [],
+     "article": [
+      "SHREYANKA"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Patil, batting at No. 7, hit Annapurna Das for five successive sixes; supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "SIRAJ-familiar",
+    "type": "familiar",
+    "answer": "SIRAJ",
+    "article_id": "A10",
+    "story_id": 8,
+    "full_name": "Mohammed Siraj",
+    "clue": "Which fiery India pacer does Travis Head enjoy battling?",
+    "quote": "his on-field rivalry with India pacer Mohammed Siraj as fiercely competitive",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 2,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "BUMRA",
+      "SIRAJ",
+      "SHAMI"
+     ],
+     "headlines": [
+      "SIRAJ",
+      "SHAMI"
+     ],
+     "article": [
+      "SIRAJ",
+      "SHAMI"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Head enjoys battles with Siraj, described as fierce; supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "SIRAJ-detail",
+    "type": "detail",
+    "answer": "SIRAJ",
+    "article_id": "A10",
+    "story_id": 8,
+    "full_name": "Mohammed Siraj",
+    "clue": "Fierce in matches, yet who drops by at warm-ups to greet Head?",
+    "quote": "he'll always come past in the warm-up and say hi",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "KOHLI",
+      "KUMAR",
+      "BUMRA",
+      "SMITH"
+     ],
+     "headlines": [
+      "SIRAJ",
+      "STARC"
+     ],
+     "article": [
+      "SIRAJ",
+      "KOHLI"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Siraj is nice off field and greets Head in warm-ups; supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "SUHANA-familiar",
+    "type": "familiar",
+    "answer": "SUHANA",
+    "article_id": "A12",
+    "story_id": 9,
+    "full_name": "Suhana Khan",
+    "clue": "Which daughter of Shah Rukh makes her theatrical debut in King?",
+    "quote": "The action thriller also marks Suhana Khan’s theatrical debut",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "SUHANA",
+      "AARYAN",
+      "ANANYA",
+      "KHUSHI"
+     ],
+     "headlines": [
+      "SUHANA",
+      "AARYAN",
+      "ANANYA"
+     ],
+     "article": [
+      "SUHANA",
+      "NAVYAA",
+      "AMBIKA"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Suhana Khan's theatrical debut in King; she is Shah Rukh's daughter per general knowledge but article only says 'her father'; supported as Suhana's debut with her father.",
+     "supported": true
+    }
+   },
+   {
+    "id": "SUHANA-detail",
+    "type": "detail",
+    "answer": "SUHANA",
+    "article_id": "A12",
+    "story_id": 9,
+    "full_name": "Suhana Khan",
+    "clue": "King gives whom a first big-screen collaboration with her father?",
+    "quote": "her first big-screen collaboration with her father",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "SHRUTI",
+      "JANHVI",
+      "ANANYA"
+     ],
+     "headlines": [
+      "SUHANA",
+      "AARYAN"
+     ],
+     "article": [
+      "SUHANA"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says King marks Suhana Khan's first big-screen collaboration with her father; supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "DEEPIKA-familiar",
+    "type": "familiar",
+    "answer": "DEEPIKA",
+    "article_id": "A12",
+    "story_id": 9,
+    "full_name": "Deepika Padukone",
+    "clue": "Besides Rani Mukerji and debutant Suhana, which actress stars in King?",
+    "quote": "the film also stars Deepika Padukone, Abhishek Bachchan, Anil Kapoor, Rani Mukerji",
+    "hard": false,
+    "rewritten": true,
+    "problems": {},
+    "ranks": {
+     "no_news": 2,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "KAREENA",
+      "DEEPIKA",
+      "KATRINA"
+     ],
+     "headlines": [
+      "DEEPIKA"
+     ],
+     "article": [
+      "DEEPIKA",
+      "ABHISHE"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says King stars Deepika Padukone alongside Rani Mukerji and Suhana; DEEPIKA is an actress in the film.",
+     "supported": true
+    },
+    "first_version": {
+     "clue": "Which actress joins Rani Mukerji and Anil Kapoor in King's cast?",
+     "quote": "the film also stars Deepika Padukone, Abhishek Bachchan, Anil Kapoor, Rani Mukerji",
+     "hard": false,
+     "problems": {
+      "article": "a solver with the article guessed NAYANTH first"
+     },
+     "ranks": {
+      "no_news": 2,
+      "headlines": 1,
+      "article": null
+     },
+     "guesses": {
+      "no_news": [
+       "SHABANA",
+       "DEEPIKA",
+       "KATRINA"
+      ],
+      "headlines": [
+       "DEEPIKA",
+       "KATRINA"
+      ],
+      "article": [
+       "NAYANTH",
+       "RAVEENA",
+       "MADHURI"
+      ]
+     },
+     "fact_check": {
+      "check": "Article lists Deepika Padukone, Anil Kapoor and Rani Mukerji in King's cast; supported.",
+      "supported": true
+     }
+    }
+   },
+   {
+    "id": "DEEPIKA-detail",
+    "type": "detail",
+    "answer": "DEEPIKA",
+    "article_id": "A12",
+    "story_id": 9,
+    "full_name": "Deepika Padukone",
+    "clue": "Which leading lady shares King's cast list with Arshad Warsi and Jackie Shroff?",
+    "quote": "Deepika Padukone, Abhishek Bachchan, Anil Kapoor, Rani Mukerji, Jackie Shroff, Arshad Warsi",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "KATRINA",
+      "MADHURI"
+     ],
+     "headlines": [
+      "DEEPIKA",
+      "RAVEENA",
+      "SRIDEVI"
+     ],
+     "article": [
+      "DEEPIKA"
+     ]
+    },
+    "fact_check": {
+     "check": "Article lists Deepika Padukone with Arshad Warsi and Jackie Shroff in King's cast; supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "DOOM-familiar",
+    "type": "familiar",
+    "answer": "DOOM",
+    "article_id": "A13",
+    "story_id": 10,
+    "full_name": "Victor von Doom",
+    "clue": "Robert Downey Jr returns to Marvel as which villainous Doctor?",
+    "quote": "better known as Doctor Doom",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "DOOM"
+     ],
+     "headlines": [
+      "DOOM"
+     ],
+     "article": [
+      "DOOM"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Downey Jr returns as Victor von Doom, Doctor Doom; supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "DOOM-detail",
+    "type": "detail",
+    "answer": "DOOM",
+    "article_id": "A13",
+    "story_id": 10,
+    "full_name": "Victor von Doom",
+    "clue": "Which antagonist has Iron Man's old actor turned into, in Saturday's box-office hit?",
+    "quote": "Robert Downey Jr's return to the Marvel Cinematic Universe, this time as the antagonist",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [],
+     "headlines": [],
+     "article": [
+      "DOOM",
+      "KING"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Downey plays Doom in Doomsday, which crossed ₹460 crore; Iron Man actor reference is general knowledge not in article; the Doom role is supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "THOR-familiar",
+    "type": "familiar",
+    "answer": "THOR",
+    "article_id": "A13",
+    "story_id": 10,
+    "full_name": "",
+    "clue": "Which Marvel hero does Chris Hemsworth play?",
+    "quote": "The film also features Chris Hemsworth as Thor",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "THOR"
+     ],
+     "headlines": [
+      "THOR",
+      "ODIN",
+      "LOKI",
+      "HULK",
+      "ROSE"
+     ],
+     "article": [
+      "THOR",
+      "LOKI",
+      "HULK",
+      "WASP",
+      "ARES"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Chris Hemsworth plays Thor; supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "THOR-detail",
+    "type": "detail",
+    "answer": "THOR",
+    "article_id": "A13",
+    "story_id": 10,
+    "full_name": "",
+    "clue": "Which one-word hero features in the largely panned Marvel hit?",
+    "quote": "The film also features Chris Hemsworth as Thor",
+    "hard": false,
+    "rewritten": true,
+    "problems": {
+     "article": "a solver with the article guessed DOOM first",
+     "no_news": "a solver without any news guessed it first"
+    },
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 3
+    },
+    "guesses": {
+     "no_news": [
+      "THOR",
+      "HULK"
+     ],
+     "headlines": [
+      "THOR",
+      "HULK",
+      "ARES",
+      "DOOM"
+     ],
+     "article": [
+      "DOOM",
+      "HULK",
+      "THOR",
+      "RYAN",
+      "LENS"
+     ]
+    },
+    "fact_check": {
+     "check": "Article lists Chris Hemsworth as Thor in Avengers Doomsday, which received largely negative reviews.",
+     "supported": true
+    },
+    "first_version": {
+     "clue": "Which hero stands beside Steve Rogers in the film that crossed ₹460 crore?",
+     "quote": "Chris Hemsworth as Thor, Chris Evans as Steve Rogers",
+     "hard": false,
+     "problems": {
+      "no_news": "a solver without any news guessed it first",
+      "facts": "article does not support it: Article says Chris Evans plays Steve Rogers and Hemsworth plays Thor, but does not say Thor stands beside Rogers in the film; not explicitly supported."
+     },
+     "ranks": {
+      "no_news": 1,
+      "headlines": 2,
+      "article": 1
+     },
+     "guesses": {
+      "no_news": [
+       "THOR",
+       "HULK"
+      ],
+      "headlines": [
+       "BUCK",
+       "THOR",
+       "HULK",
+       "LOKI",
+       "WASP"
+      ],
+      "article": [
+       "THOR",
+       "HULK"
+      ]
+     },
+     "fact_check": {
+      "check": "Article says Chris Evans plays Steve Rogers and Hemsworth plays Thor, but does not say Thor stands beside Rogers in the film; not explicitly supported.",
+      "supported": false
+     }
+    }
+   },
+   {
+    "id": "GENELIA-familiar",
+    "type": "familiar",
+    "answer": "GENELIA",
+    "article_id": "A16",
+    "story_id": 11,
+    "full_name": "Genelia D'Souza",
+    "clue": "Which actress, Riteish Deshmukh's wife, has clarified her remarks on feminism?",
+    "quote": "I have a husband who supports me and treats me as an equal",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "GENELIA",
+      "DEEPIKA",
+      "MADHURI"
+     ],
+     "headlines": [
+      "GENELIA",
+      "TAMANNA"
+     ],
+     "article": [
+      "GENELIA",
+      "DESHMUK",
+      "TAAPSEE"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Genelia clarified feminism remarks; Riteish is her husband, not explicitly called a 'wife' relation issue—clue correctly identifies Genelia as Riteish's wife and clarifier.",
+     "supported": true
+    }
+   },
+   {
+    "id": "GENELIA-detail",
+    "type": "detail",
+    "answer": "GENELIA",
+    "article_id": "A16",
+    "story_id": 11,
+    "full_name": "Genelia D'Souza",
+    "clue": "Who says her father taught her to stand up in a \"man's world\"?",
+    "quote": "I was brought up by a father who taught me to stand up for myself",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "KANGANA",
+      "DEEPIKA"
+     ],
+     "headlines": [
+      "SHANAYA"
+     ],
+     "article": [
+      "GENELIA",
+      "TAAPSEE"
+     ]
+    },
+    "fact_check": {
+     "check": "Article quotes Genelia saying she was brought up by a father who taught her to stand up for herself in a man's world.",
+     "supported": true
+    }
+   },
+   {
+    "id": "RITEISH-familiar",
+    "type": "familiar",
+    "answer": "RITEISH",
+    "article_id": "A16",
+    "story_id": 11,
+    "full_name": "Riteish Deshmukh",
+    "clue": "Who is Genelia D'Souza's husband?",
+    "quote": "I have a husband who supports me and treats me as an equal",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "RITEISH"
+     ],
+     "headlines": [],
+     "article": [
+      "RITEISH",
+      "DESHMUK",
+      "HUSBAND",
+      "RAVEENA"
+     ]
+    },
+    "fact_check": {
+     "check": "Article identifies Genelia's husband as Riteish Deshmukh.",
+     "supported": true
+    }
+   },
+   {
+    "id": "RITEISH-detail",
+    "type": "detail",
+    "answer": "RITEISH",
+    "article_id": "A16",
+    "story_id": 11,
+    "full_name": "Riteish Deshmukh",
+    "clue": "Which man did an actor mean by \"treats me as an equal\"?",
+    "quote": "I have a husband who supports me and treats me as an equal",
+    "hard": false,
+    "rewritten": true,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "HRITHIK"
+     ],
+     "headlines": [],
+     "article": [
+      "RITEISH",
+      "SIDDHAR",
+      "HUSBAND"
+     ]
+    },
+    "fact_check": {
+     "check": "Genelia's husband Riteish Deshmukh is the one she said treats her as an equal.",
+     "supported": true
+    },
+    "first_version": {
+     "clue": "Who reminded Genelia that she loved being in front of the camera?",
+     "quote": "saying he reminded her that she loved being in front of the camera",
+     "hard": false,
+     "problems": {
+      "no_news": "a solver without any news guessed it first"
+     },
+     "ranks": {
+      "no_news": 1,
+      "headlines": null,
+      "article": 1
+     },
+     "guesses": {
+      "no_news": [
+       "RITEISH"
+      ],
+      "headlines": [
+       "SIDDHAR",
+       "SUSHMIT",
+       "REVATHI"
+      ],
+      "article": [
+       "RITEISH",
+       "HUSBAND",
+       "TAAPSEE"
+      ]
+     },
+     "fact_check": {
+      "check": "Article says Riteish reminded her she loved being in front of the camera and should return to work.",
+      "supported": true
+     }
+    }
+   },
+   {
+    "id": "SALMAN-familiar",
+    "type": "familiar",
+    "answer": "SALMAN",
+    "article_id": "A18",
+    "story_id": 12,
+    "full_name": "Salman Khan",
+    "clue": "Which Bollywood 'Bhaijaan' is about to turn 61?",
+    "quote": "Bollywood’s Bhaijaan Salman Khan is all set to celebrate his 61st birthday",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "SALMAN"
+     ],
+     "headlines": [
+      "SALMAN"
+     ],
+     "article": [
+      "SALMAN",
+      "AMITAB"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Salman Khan is Bollywood's Bhaijaan and turns 61 tomorrow.",
+     "supported": true
+    }
+   },
+   {
+    "id": "SALMAN-detail",
+    "type": "detail",
+    "answer": "SALMAN",
+    "article_id": "A18",
+    "story_id": 12,
+    "full_name": "Salman Khan",
+    "clue": "Whose new poster shows blood-stained hands gripping heavy metal chains?",
+    "quote": "Salman looked stunning in the poster with blood-stained hands holding heavy metal chains",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 2,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "VIKRAM"
+     ],
+     "headlines": [
+      "MONSTR",
+      "SALMAN",
+      "CHAINS",
+      "KHANNA"
+     ],
+     "article": [
+      "SALMAN",
+      "VARISU"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Salman looked stunning in the pre-look poster with blood-stained hands holding heavy metal chains.",
+     "supported": true
+    }
+   },
+   {
+    "id": "AAYAT-familiar",
+    "type": "familiar",
+    "answer": "AAYAT",
+    "article_id": "A18",
+    "story_id": 12,
+    "full_name": "Aayat Sharma",
+    "clue": "Which niece of Salman Khan shares his birthday?",
+    "quote": "his cute niece Aayat Sharma also celebrates her birthday on the same day",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "ALINA"
+     ],
+     "headlines": [
+      "ALIZA",
+      "ALINA",
+      "ALIZE"
+     ],
+     "article": [
+      "AAYAT",
+      "ALIZE",
+      "ARPIT",
+      "ARHAN",
+      "AYRIS"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says niece Aayat Sharma celebrates her birthday on the same day as Salman.",
+     "supported": true
+    }
+   },
+   {
+    "id": "AAYAT-detail",
+    "type": "detail",
+    "answer": "AAYAT",
+    "article_id": "A18",
+    "story_id": 12,
+    "full_name": "Aayat Sharma",
+    "clue": "Whose party will make the farmhouse birthday bash a double celebration?",
+    "quote": "So, their birthday bash will definitely be a huge one",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "GUEST",
+      "HOSTS"
+     ],
+     "headlines": [
+      "INDIA"
+     ],
+     "article": [
+      "AAYAT",
+      "SALMA",
+      "PARTY",
+      "BHAIJ"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Aayat's birthday falls the same day, making the bash a combined celebration; it does not say the farmhouse party is hers, but the clue's 'party' framing is plausible from the text.",
+     "supported": true
+    }
+   },
+   {
+    "id": "BISCUIT-familiar",
+    "type": "familiar",
+    "answer": "BISCUIT",
+    "article_id": "A20",
+    "story_id": 13,
+    "full_name": "",
+    "clue": "Kamal Haasan said he and Rajinikanth each deserved two of what?",
+    "quote": "We both deserve two biscuits each",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "CREDITS"
+     ],
+     "headlines": [],
+     "article": [
+      "BISCUIT",
+      "CHAPATI"
+     ]
+    },
+    "fact_check": {
+     "check": "Article quotes Kamal saying they should each get two biscuits from one broken biscuit split in two.",
+     "supported": true
+    }
+   },
+   {
+    "id": "BISCUIT-detail",
+    "type": "detail",
+    "answer": "BISCUIT",
+    "article_id": "A20",
+    "story_id": 13,
+    "full_name": "",
+    "clue": "Sharing one of these convinced two hungry young actors to go separate ways.",
+    "quote": "They are breaking one biscuit into two pieces and giving it to us",
+    "hard": true,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "DINNERS",
+      "LUNCHES"
+     ],
+     "headlines": [
+      "PARTNER",
+      "CHAPTER",
+      "FILMSET",
+      "TRAILER"
+     ],
+     "article": [
+      "BISCUIT",
+      "SHARING"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says sharing a biscuit was the image used to argue they should separate, matching the clue.",
+     "supported": true
+    }
+   },
+   {
+    "id": "DHARMAN-familiar",
+    "type": "familiar",
+    "answer": "DHARMAN",
+    "article_id": "A20",
+    "story_id": 13,
+    "full_name": "",
+    "clue": "What is Rajinikanth's next movie, which Kamal Haasan is co-producing?",
+    "quote": "his next movie, Dharman, co-produced by Haasan",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [],
+     "headlines": [
+      "BADSHAH"
+     ],
+     "article": [
+      "DHARMAN"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Rajinikanth's next movie Dharman is co-produced by Haasan; clue matches.",
+     "supported": true
+    }
+   },
+   {
+    "id": "DHARMAN-detail",
+    "type": "detail",
+    "answer": "DHARMAN",
+    "article_id": "A20",
+    "story_id": 13,
+    "full_name": "",
+    "clue": "Ram Pothineni is confirmed as the main villain of which film?",
+    "quote": "Ram Pothineni is confirmed to play the primary antagonist",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "DHAMAKA",
+      "VILLAIN"
+     ],
+     "headlines": [
+      "BHEEMAA"
+     ],
+     "article": [
+      "DHARMAN",
+      "MONSTER"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Ram Pothineni is confirmed as primary antagonist in Dharman; clue matches.",
+     "supported": true
+    }
+   },
+   {
+    "id": "LINEN-familiar",
+    "type": "familiar",
+    "answer": "LINEN",
+    "article_id": "A22",
+    "story_id": 15,
+    "full_name": "",
+    "clue": "Walking off with what railway item could draw a Rs 2,000 penalty?",
+    "quote": "penalties have been proposed for taking away items supplied by the railway administration",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "CHAIN",
+      "TOWEL"
+     ],
+     "headlines": [
+      "STONE",
+      "PIPES",
+      "TRAIN",
+      "SEATS"
+     ],
+     "article": [
+      "LINEN",
+      "TOWEL"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Rs 2,000 penalty applies to taking railway-supplied items like linen; matches.",
+     "supported": true
+    }
+   },
+   {
+    "id": "LINEN-detail",
+    "type": "detail",
+    "answer": "LINEN",
+    "article_id": "A22",
+    "story_id": 15,
+    "full_name": "",
+    "clue": "A bill due in Rajya Sabha on Monday targets pilferers of what?",
+    "quote": "taking away items supplied by the railway administration for passenger use, such as linen",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "WATER",
+      "CARGO"
+     ],
+     "headlines": [
+      "WATER",
+      "GRAIN",
+      "CABLE",
+      "FUELS"
+     ],
+     "article": [
+      "LINEN",
+      "COACH",
+      "SEATS"
+     ]
+    },
+    "fact_check": {
+     "check": "Bill is to be introduced in Rajya Sabha Monday and penalises taking linen; matches.",
+     "supported": true
+    }
+   },
+   {
+    "id": "HYPERLOOP-familiar",
+    "type": "familiar",
+    "answer": "HYPERLOOP",
+    "article_id": "A22",
+    "story_id": 15,
+    "full_name": "",
+    "clue": "Which futuristic transport did the Railway Minister mention alongside maglev?",
+    "quote": "Other new technologies, such as maglev and hyperloop",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "HYPERLOOP",
+      "MONORAILS",
+      "SKYTRAINS"
+     ],
+     "headlines": [
+      "HYPERLOOP"
+     ],
+     "article": [
+      "HYPERLOOP",
+      "HIGHSPEED"
+     ]
+    },
+    "fact_check": {
+     "check": "Vaishnaw mentions maglev and hyperloop together as future technologies; matches.",
+     "supported": true
+    }
+   },
+   {
+    "id": "HYPERLOOP-detail",
+    "type": "detail",
+    "answer": "HYPERLOOP",
+    "article_id": "A22",
+    "story_id": 15,
+    "full_name": "",
+    "clue": "Not yet developed, yet the new rail bill has room for it.",
+    "quote": "maglev and hyperloop, will also be covered under these provisions as and when",
+    "hard": true,
+    "rewritten": true,
+    "problems": {
+     "no_news": "a solver without any news guessed it first"
+    },
+    "ranks": {
+     "no_news": 1,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "HYPERLOOP"
+     ],
+     "headlines": [
+      "UNLIMITED",
+      "UNDEFINED"
+     ],
+     "article": [
+      "HYPERLOOP",
+      "HIGHSPEED",
+      "TRANSPORT",
+      "MAGLEVSYS"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says hyperloop is a new technology the Bill covers as and when developed; clue fits.",
+     "supported": true
+    },
+    "first_version": {
+     "clue": "Not yet developed, but the new railway bill has already made room for it.",
+     "quote": "maglev and hyperloop, will also be covered under these provisions as and when",
+     "hard": true,
+     "problems": {
+      "code": "clue has 14 words; the limit is 13"
+     },
+     "ranks": {
+      "no_news": null,
+      "headlines": null,
+      "article": null
+     },
+     "guesses": {
+      "no_news": [],
+      "headlines": [],
+      "article": []
+     },
+     "fact_check": null
+    }
+   },
+   {
+    "id": "SRINAGAR-familiar",
+    "type": "familiar",
+    "answer": "SRINAGAR",
+    "article_id": "A25",
+    "story_id": 17,
+    "full_name": "",
+    "clue": "Which Kashmir city's airport has been hit by heavy snow?",
+    "quote": "Srinagar International Airport saw cancellations for the second consecutive day",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "SRINAGAR"
+     ],
+     "headlines": [
+      "SRINAGAR",
+      "ANANTNAG"
+     ],
+     "article": [
+      "SRINAGAR",
+      "PAHALGAM",
+      "SONAMARG"
+     ]
+    },
+    "fact_check": {
+     "check": "Article describes snow disrupting Srinagar Airport; matches.",
+     "supported": true
+    }
+   },
+   {
+    "id": "SRINAGAR-detail",
+    "type": "detail",
+    "answer": "SRINAGAR",
+    "article_id": "A25",
+    "story_id": 17,
+    "full_name": "",
+    "clue": "Which city saw every airline suspend flying for December 26?",
+    "quote": "all airlines have confirmed the suspension of their flight operations to and from Srinagar",
+    "hard": false,
+    "rewritten": true,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [],
+     "headlines": [
+      "SRINAGAR"
+     ],
+     "article": [
+      "SRINAGAR"
+     ]
+    },
+    "fact_check": {
+     "check": "Srinagar airport: all airlines suspended flights to and from Srinagar on December 26.",
+     "supported": true
+    },
+    "first_version": {
+     "clue": "Where did Friday pass without a single flight operating?",
+     "quote": "No flights operated from Srinagar airport on Friday",
+     "hard": false,
+     "problems": {
+      "no_news": "a solver without any news guessed it first"
+     },
+     "ranks": {
+      "no_news": 1,
+      "headlines": 1,
+      "article": 1
+     },
+     "guesses": {
+      "no_news": [
+       "SRINAGAR",
+       "AMRITSAR",
+       "GUWAHATI"
+      ],
+      "headlines": [
+       "SRINAGAR",
+       "CHANDIGA"
+      ],
+      "article": [
+       "SRINAGAR"
+      ]
+     },
+     "fact_check": {
+      "check": "Article says no flights operated from Srinagar airport on Friday; matches.",
+      "supported": true
+     }
+    }
+   },
+   {
+    "id": "UREA-familiar",
+    "type": "familiar",
+    "answer": "UREA",
+    "article_id": "A25",
+    "story_id": 17,
+    "full_name": "",
+    "clue": "Besides salt, which chemical are J&K teams carrying to keep roads clear?",
+    "quote": "Equipped with snow cutters, dewatering pumps, salt, and urea",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "UREA"
+     ],
+     "headlines": [
+      "LIME",
+      "SODA",
+      "ACID"
+     ],
+     "article": [
+      "UREA",
+      "LIME",
+      "SAND",
+      "GRIT"
+     ]
+    },
+    "fact_check": {
+     "check": "Article lists salt and urea as carried by teams; urea is the other chemical named. Clue asks which chemical besides salt; urea fits.",
+     "supported": true
+    }
+   },
+   {
+    "id": "UREA-detail",
+    "type": "detail",
+    "answer": "UREA",
+    "article_id": "A25",
+    "story_id": 17,
+    "full_name": "",
+    "clue": "Salt isn't alone: what else do J&K's road-clearing teams carry?",
+    "quote": "Equipped with snow cutters, dewatering pumps, salt, and urea",
+    "hard": true,
+    "rewritten": true,
+    "problems": {
+     "article": "a solver with the article guessed SAND first"
+    },
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 3
+    },
+    "guesses": {
+     "no_news": [
+      "SAND",
+      "GRIT",
+      "LIME",
+      "FUEL"
+     ],
+     "headlines": [
+      "SAND",
+      "GRIT"
+     ],
+     "article": [
+      "SAND",
+      "GRIT",
+      "UREA",
+      "COAL"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says J&K teams carry snow cutters, pumps, salt and urea; UREA is supported.",
+     "supported": true
+    },
+    "first_version": {
+     "clue": "Snow cutters, pumps, salt and what else feature in J&K's winter kit?",
+     "quote": "snow cutters, dewatering pumps, salt, and urea, they are working",
+     "hard": true,
+     "problems": {
+      "article": "a solver with the article guessed SALT first"
+     },
+     "ranks": {
+      "no_news": null,
+      "headlines": null,
+      "article": 2
+     },
+     "guesses": {
+      "no_news": [
+       "SHOE",
+       "PLOW",
+       "SAND",
+       "GEAR"
+      ],
+      "headlines": [
+       "SALT",
+       "GEAR",
+       "ROPE",
+       "SLED"
+      ],
+      "article": [
+       "SALT",
+       "UREA",
+       "PUMP",
+       "BROK",
+       "TOOL"
+      ]
+     },
+     "fact_check": {
+      "check": "Article lists snow cutters, dewatering pumps, salt and urea as equipment; urea is named.",
+      "supported": true
+     }
+    }
+   },
+   {
+    "id": "PANAJI-familiar",
+    "type": "familiar",
+    "answer": "PANAJI",
+    "article_id": "A27",
+    "story_id": 19,
+    "full_name": "",
+    "clue": "Where in Goa is Jack Sukhija currently a corporator?",
+    "quote": "Sukhija, a corporator in Panaji",
+    "hard": false,
+    "rewritten": true,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "PANAJI",
+      "MARGAO",
+      "MAPUSA"
+     ],
+     "headlines": [
+      "PANAJI",
+      "MARGAO",
+      "MAPUSA"
+     ],
+     "article": [
+      "PANAJI",
+      "MARGAO"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Jack Sukhija is a corporator in Panaji.",
+     "supported": true
+    },
+    "first_version": {
+     "clue": "Which Goa seat is named with Margao in Congress's announcement?",
+     "quote": "naming nominees for constituencies including Panaji, Margao, Aldona and Cuncolim",
+     "hard": false,
+     "problems": {
+      "article": "a solver with the article guessed PORIEM first"
+     },
+     "ranks": {
+      "no_news": null,
+      "headlines": null,
+      "article": null
+     },
+     "guesses": {
+      "no_news": [
+       "QUEPEM"
+      ],
+      "headlines": [],
+      "article": [
+       "PORIEM",
+       "QUEPEM",
+       "VALPOI"
+      ]
+     },
+     "fact_check": {
+      "check": "Congress list names Panaji and Margao; article does not say Panaji is named with Margao specifically in the way the clue implies, but both are named together in the announcement.",
+      "supported": true
+     }
+    }
+   },
+   {
+    "id": "PANAJI-detail",
+    "type": "detail",
+    "answer": "PANAJI",
+    "article_id": "A27",
+    "story_id": 19,
+    "full_name": "",
+    "clue": "Which seat went to a former AAP man who switched parties this month?",
+    "quote": "Jack Sukhija, who has been nominated from Panaji",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "BHOGAL",
+      "LAJPAT",
+      "ROHINI"
+     ],
+     "headlines": [
+      "BALBIR",
+      "MAYANK"
+     ],
+     "article": [
+      "PANAJI",
+      "MARGAO",
+      "ALDONA"
+     ]
+    },
+    "fact_check": {
+     "check": "Jack Sukhija, former AAP corporator who joined Congress this month, is nominated from Panaji.",
+     "supported": true
+    }
+   },
+   {
+    "id": "MARGAO-familiar",
+    "type": "familiar",
+    "answer": "MARGAO",
+    "article_id": "A27",
+    "story_id": 19,
+    "full_name": "",
+    "clue": "Panaji, Aldona, Cuncolim and which other Goa seat were highlighted?",
+    "quote": "naming nominees for constituencies including Panaji, Margao, Aldona and Cuncolim",
+    "hard": false,
+    "rewritten": true,
+    "problems": {
+     "article": "a solver with the article guessed MAPUSA first"
+    },
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": null
+    },
+    "guesses": {
+     "no_news": [
+      "MARGAO",
+      "MAPUSA"
+     ],
+     "headlines": [
+      "MARGAO",
+      "MAPUSA"
+     ],
+     "article": [
+      "MAPUSA",
+      "PERNEM",
+      "CURTOR"
+     ]
+    },
+    "fact_check": {
+     "check": "Article lists Panaji, Aldona, Cuncolim, and Margao among constituencies; Margao is named. Supported.",
+     "supported": true
+    },
+    "first_version": {
+     "clue": "Which Goa seat is named with Panaji in Congress's announcement?",
+     "quote": "naming nominees for constituencies including Panaji, Margao, Aldona and Cuncolim",
+     "hard": false,
+     "problems": {
+      "article": "a solver with the article guessed PANAJI first"
+     },
+     "ranks": {
+      "no_news": 1,
+      "headlines": null,
+      "article": 2
+     },
+     "guesses": {
+      "no_news": [
+       "MARGAO",
+       "MAPUSA",
+       "QUEPEM"
+      ],
+      "headlines": [],
+      "article": [
+       "PANAJI",
+       "MARGAO",
+       "PORIEM",
+       "VALPOI"
+      ]
+     },
+     "fact_check": {
+      "check": "Margao is listed among constituencies in the announcement alongside Panaji.",
+      "supported": true
+     }
+    }
+   },
+   {
+    "id": "MARGAO-detail",
+    "type": "detail",
+    "answer": "MARGAO",
+    "article_id": "A27",
+    "story_id": 19,
+    "full_name": "",
+    "clue": "Chirag D Naik is the Congress choice for which constituency?",
+    "quote": "Chirag D Naik from Margao",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 2,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [],
+     "headlines": [
+      "PANAJI",
+      "MARGAO",
+      "MAPUSA"
+     ],
+     "article": [
+      "MARGAO",
+      "PANAJI",
+      "CUNCOL",
+      "PORIEM",
+      "AMBDKR"
+     ]
+    },
+    "fact_check": {
+     "check": "Chirag D Naik is named as Congress nominee from Margao.",
+     "supported": true
+    }
+   },
+   {
+    "id": "PUNJAB-familiar",
+    "type": "familiar",
+    "answer": "PUNJAB",
+    "article_id": "A24",
+    "story_id": 14,
+    "full_name": "",
+    "clue": "AAP's Chandigarh setback comes ahead of upcoming polls in which state?",
+    "quote": "suffered a setback ahead of upcoming polls in Punjab",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "PUNJAB"
+     ],
+     "headlines": [
+      "PUNJAB",
+      "GUJRAT"
+     ],
+     "article": [
+      "PUNJAB"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says AAP's setback is ahead of upcoming polls in Punjab; matches.",
+     "supported": true
+    }
+   },
+   {
+    "id": "PUNJAB-detail",
+    "type": "detail",
+    "answer": "PUNJAB",
+    "article_id": "A24",
+    "story_id": 14,
+    "full_name": "",
+    "clue": "Which state votes soon, after a party slid from 14 wards to two?",
+    "quote": "suffered a setback ahead of upcoming polls in Punjab, securing victories in just two",
+    "hard": false,
+    "rewritten": true,
+    "problems": {},
+    "ranks": {
+     "no_news": 2,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "KERALA",
+      "PUNJAB",
+      "ODISHA"
+     ],
+     "headlines": [
+      "PUNJAB",
+      "KERALA"
+     ],
+     "article": [
+      "PUNJAB",
+      "KERALA",
+      "ODISHA"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says AAP fell from 14 wards to two ahead of upcoming Punjab polls; PUNJAB fits.",
+     "supported": true
+    },
+    "first_version": {
+     "clue": "Only two civic wards for AAP, with which state's elections looming?",
+     "quote": "ahead of upcoming polls in Punjab, securing victories in just two wards",
+     "hard": false,
+     "problems": {
+      "no_news": "a solver without any news guessed it first"
+     },
+     "ranks": {
+      "no_news": 1,
+      "headlines": 1,
+      "article": 1
+     },
+     "guesses": {
+      "no_news": [
+       "PUNJAB",
+       "KERALA",
+       "ODISHA"
+      ],
+      "headlines": [
+       "PUNJAB",
+       "GUJRAT",
+       "UTTARA"
+      ],
+      "article": [
+       "PUNJAB"
+      ]
+     },
+     "fact_check": {
+      "check": "Article links AAP's two wards to upcoming Punjab polls; matches.",
+      "supported": true
+     }
+    }
+   },
+   {
+    "id": "BENGALURU-familiar",
+    "type": "familiar",
+    "answer": "BENGALURU",
+    "article_id": "A28",
+    "story_id": 20,
+    "full_name": "",
+    "clue": "Which city is home to the developer Sumadhura Group?",
+    "quote": "Bengaluru-based Sumadhura Group",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "BENGALURU",
+      "HYDERABAD",
+      "BANGALORE"
+     ],
+     "headlines": [
+      "BENGALURU",
+      "AHMEDABAD",
+      "HYDERABAD"
+     ],
+     "article": [
+      "BENGALURU",
+      "HYDERABAD",
+      "BANGALORE"
+     ]
+    },
+    "fact_check": {
+     "check": "Sumadhura Group is described as Bengaluru-based.",
+     "supported": true
+    }
+   },
+   {
+    "id": "BENGALURU-detail",
+    "type": "detail",
+    "answer": "BENGALURU",
+    "article_id": "A28",
+    "story_id": 20,
+    "full_name": "",
+    "clue": "Which city anchors a shift to offices that \"do not lock up capital\"?",
+    "quote": "do not lock up capital. Bengaluru is at the centre of this shift",
+    "hard": false,
+    "rewritten": true,
+    "problems": {
+     "no_news": "a solver without any news guessed it first"
+    },
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "BENGALURU",
+      "HYDERABAD",
+      "AHMEDABAD"
+     ],
+     "headlines": [
+      "BENGALURU",
+      "HYDERABAD"
+     ],
+     "article": [
+      "BENGALURU",
+      "HYDERABAD"
+     ]
+    },
+    "fact_check": {
+     "check": "Article quotes Hanto Workspace founder saying companies want offices that do not lock up capital; Bengaluru is said to be at the centre of this shift. Supported.",
+     "supported": true
+    },
+    "first_version": {
+     "clue": "Which city does Hanto's founder place at the centre of the flex-office shift?",
+     "quote": "Bengaluru is at the centre of this shift",
+     "hard": false,
+     "problems": {
+      "no_news": "a solver without any news guessed it first"
+     },
+     "ranks": {
+      "no_news": 1,
+      "headlines": 1,
+      "article": 1
+     },
+     "guesses": {
+      "no_news": [
+       "BENGALURU",
+       "HYDERABAD",
+       "AHMEDABAD",
+       "BANGALORE"
+      ],
+      "headlines": [
+       "BENGALURU",
+       "HYDERABAD"
+      ],
+      "article": [
+       "BENGALURU",
+       "HYDERABAD",
+       "BHUBANESW",
+       "AHMEDABAD"
+      ]
+     },
+     "fact_check": {
+      "check": "Hanto founder Aashit Verma says Bengaluru is at the centre of the shift.",
+      "supported": true
+     }
+    }
+   },
+   {
+    "id": "MAYAWATI-familiar",
+    "type": "familiar",
+    "answer": "MAYAWATI",
+    "article_id": "A30",
+    "story_id": 22,
+    "full_name": "",
+    "clue": "Who is the BSP chief mentioned in news of BJP's candidates?",
+    "quote": "a former associate of BSP chief Mayawati",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "MAYAWATI"
+     ],
+     "headlines": [
+      "MAYAWATI",
+      "AKHILESH",
+      "MAYAVATI",
+      "MAYAWATY"
+     ],
+     "article": [
+      "MAYAWATI"
+     ]
+    },
+    "fact_check": {
+     "check": "Article names Mayawati as BSP chief in the Gangaram Ambedkar context. Supported.",
+     "supported": true
+    }
+   },
+   {
+    "id": "MAYAWATI-detail",
+    "type": "detail",
+    "answer": "MAYAWATI",
+    "article_id": "A30",
+    "story_id": 22,
+    "full_name": "",
+    "clue": "BJP's new candidate Gangaram Ambedkar was once whose associate?",
+    "quote": "Gangaram Ambedkar is a former associate of BSP chief Mayawati",
+    "hard": false,
+    "rewritten": false,
+    "problems": {},
+    "ranks": {
+     "no_news": null,
+     "headlines": 2,
+     "article": 1
+    },
+    "guesses": {
+     "no_news": [
+      "MANGARAM"
+     ],
+     "headlines": [
+      "AMBEDKAR",
+      "MAYAWATI"
+     ],
+     "article": [
+      "MAYAWATI",
+      "BSPCHIEF"
+     ]
+    },
+    "fact_check": {
+     "check": "Article says Gangaram Ambedkar is a former associate of BSP chief Mayawati. Supported.",
+     "supported": true
+    }
+   }
+  ]
+ },
+ "puzzle": {
+  "puzzle_id": "official-4-2026-12-26",
+  "news_date": "2026-12-26",
+  "grid": [
+   "#DHARMAN#",
+   "##Y######",
+   "TAPE#####",
+   "##E##P###",
+   "##R##A###",
+   "SALMAN#U#",
+   "##O##A#R#",
+   "DOOM#J#E#",
+   "##P#SIRAJ"
+  ],
+  "words": [
+   {
+    "id": "1A",
+    "direction": "across",
+    "row": 1,
+    "col": 2,
+    "answer": "DHARMAN",
+    "clue": "Ram Pothineni is confirmed as the main villain of which film?",
+    "topic": "entertainment",
+    "source": {
+     "title": "Chiranjeevi’s Megaverse: Kamal Haasan opens up on not acting with Rajinikanth for 45 years, says ‘We are talented…’",
+     "url": "https://www.pinkvilla.com/entertainment/south/chiranjeevis-megaverse-kamal-haasan-opens-up-on-not-acting-with-rajinikanth-for-45-years-says-we-are-talented-1407156",
+     "published_date": "2026-12-26"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 1,
+    "col": 3,
+    "answer": "HYPERLOOP",
+    "clue": "Which futuristic transport did the Railway Minister mention alongside maglev?",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Rs 3K fine for stone-pelting, Rs 2K for linen theft: Vaishnaw on Railways Amendment Bill",
+     "url": "https://www.millenniumpost.in/business/rs-3k-fine-for-stone-pelting-rs-2k-for-linen-theft-vaishnaw-on-railways-amendment-bill-688444",
+     "published_date": "2026-12-26"
+    }
+   },
+   {
+    "id": "3A",
+    "direction": "across",
+    "row": 3,
+    "col": 1,
+    "answer": "TAPE",
+    "clue": "No immediate scan? Starc improvised with this and carried on. What was it?",
+    "topic": "sports",
+    "source": {
+     "title": "Mitchell Starc issues update on his hamstring injury ahead of Sydney Test against New Zealand - India TV News",
+     "url": "https://www.indiatvnews.com/sports/cricket/mitchell-starc-issues-update-on-his-hamstring-injury-ahead-of-sydney-test-against-new-zealand-2026-12-26-1062932",
+     "published_date": "2026-12-26"
+    }
+   },
+   {
+    "id": "4D",
+    "direction": "down",
+    "row": 4,
+    "col": 6,
+    "answer": "PANAJI",
+    "clue": "Which seat went to a former AAP man who switched parties this month?",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Goa Elections 2027: Congress Announces First List Of 11 Candidates, Retains 3 Sitting MLAs",
+     "url": "https://news.abplive.com/elections/goa-elections-2027-congress-announces-first-list-of-11-candidates-retains-3-sitting-mlas-1881826",
+     "published_date": "2026-12-26"
+    }
+   },
+   {
+    "id": "5A",
+    "direction": "across",
+    "row": 6,
+    "col": 1,
+    "answer": "SALMAN",
+    "clue": "Which Bollywood 'Bhaijaan' is about to turn 61?",
+    "topic": "entertainment",
+    "source": {
+     "title": "Salman Khan’s Pre-Look Poster From Monster Is Out",
+     "url": "https://www.thehansindia.com/cinema/salman-khans-pre-look-poster-from-monster-is-out-1156057",
+     "published_date": "2026-12-26"
+    }
+   },
+   {
+    "id": "6D",
+    "direction": "down",
+    "row": 6,
+    "col": 8,
+    "answer": "UREA",
+    "clue": "Besides salt, which chemical are J&K teams carrying to keep roads clear?",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Srinagar Airport cancels 40 flights for second consecutive day as snowfall disrupts operations",
+     "url": "https://www.cnbctv18.com/business/aviation/srinagar-airport-cancels-40-flights-for-second-consecutive-day-as-snowfall-disrupts-operations-20060948.htm",
+     "published_date": "2026-12-26"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 8,
+    "col": 1,
+    "answer": "DOOM",
+    "clue": "Which antagonist has Iron Man's old actor turned into, in Saturday's box-office hit?",
+    "topic": "entertainment",
+    "source": {
+     "title": "Avengers Doomsday box office collection day 10: Marvel film sees slight dip after Christmas boost, crosses ₹460 crore",
+     "url": "https://www.hindustantimes.com/entertainment/hollywood/avengers-doomsday-box-office-collection-day-10-marvel-film-sees-slight-dip-after-christmas-boost-crosses-460-crore-101798302204489-amp.html",
+     "published_date": "2026-12-26"
+    }
+   },
+   {
+    "id": "8A",
+    "direction": "across",
+    "row": 9,
+    "col": 5,
+    "answer": "SIRAJ",
+    "clue": "Which fiery India pacer does Travis Head enjoy battling?",
+    "topic": "sports",
+    "source": {
+     "title": "‘He's fierce and he'll always say something’: Travis Head on his on-field battles with Siraj",
+     "url": "https://www.thehansindia.com/sports/hes-fierce-and-hell-always-say-something-travis-head-on-his-on-field-battles-with-siraj-1156012",
+     "published_date": "2026-12-26"
+    }
+   }
+  ]
+ },
+ "predictions": {
+  "puzzle_id": "official-4-2026-12-26",
+  "playbook": {
+   "version": 3,
+   "weights": {
+    "always": -1.0475880715988115,
+    "detail_clue": -0.5532669613271174,
+    "own_topic": 2.834409190862628,
+    "in_headline": 0.8494012471425125,
+    "no_news_rank": 1.1332826131593914,
+    "headlines_rank": 1.5692374942200353,
+    "letters_shown": 2.5938322040830113,
+    "sports_fan": 0.08016894216669017,
+    "entertainment_fan": -0.015539487495500173,
+    "current_affairs_fan": -0.11221752627000131
+   },
+   "shifts": {
+    "headline_answers": 0,
+    "detail_clues": 0,
+    "well_known_answers": 0,
+    "sports": 0,
+    "entertainment": 0,
+    "current_affairs": 0
+   },
+   "last_change": null,
+   "pointed_to": [],
+   "lessons": [
+    "Scores sports_fan 7, entertainment_fan 8, current_affairs_fan 7.",
+    "Scores sports_fan 4, entertainment_fan 4, current_affairs_fan 4.",
+    "Scores sports_fan 6, entertainment_fan 5, current_affairs_fan 5."
+   ]
+  },
+  "seed": 20261226,
+  "search": {
+   "grids": 300,
+   "options": 2400,
+   "topics": [
+    {
+     "sports": 2,
+     "entertainment": 3,
+     "current_affairs": 3
+    },
+    {
+     "sports": 3,
+     "entertainment": 2,
+     "current_affairs": 3
+    },
+    {
+     "sports": 3,
+     "entertainment": 3,
+     "current_affairs": 2
+    }
+   ],
+   "seconds": 26.4
+  },
+  "preferences": {},
+  "chance_all_on_target": 0.309,
+  "personas": {
+   "sports_fan": {
+    "chance_on_target": 0.643,
+    "average_solved": 5.19,
+    "score_chances": {
+     "0": 0.0,
+     "1": 0.002,
+     "2": 0.011,
+     "3": 0.051,
+     "4": 0.189,
+     "5": 0.338,
+     "6": 0.305,
+     "7": 0.09,
+     "8": 0.013
+    }
+   },
+   "entertainment_fan": {
+    "chance_on_target": 0.627,
+    "average_solved": 5.73,
+    "score_chances": {
+     "0": 0.0,
+     "1": 0.001,
+     "2": 0.003,
+     "3": 0.028,
+     "4": 0.099,
+     "5": 0.249,
+     "6": 0.378,
+     "7": 0.203,
+     "8": 0.039
+    }
+   },
+   "current_affairs_fan": {
+    "chance_on_target": 0.766,
+    "average_solved": 5.42,
+    "score_chances": {
+     "0": 0.0,
+     "1": 0.0,
+     "2": 0.001,
+     "3": 0.016,
+     "4": 0.109,
+     "5": 0.431,
+     "6": 0.335,
+     "7": 0.098,
+     "8": 0.01
+    }
+   }
+  },
+  "clues": [
+   {
+    "word": "1A",
+    "answer": "DHARMAN",
+    "type": "detail",
+    "topic": "entertainment",
+    "story_id": 13,
+    "in_headline": false,
+    "well_known": false,
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "personas": {
+     "sports_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 1.0,
+       "own_topic": 0.0,
+       "in_headline": 0.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 0.0,
+       "sports_fan": 1.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.179,
+       0.24
+      ],
+      "chance_solved_by_the_end": 0.185
+     },
+     "entertainment_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 1.0,
+       "own_topic": 1.0,
+       "in_headline": 0.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 0.0,
+       "sports_fan": 0.0,
+       "entertainment_fan": 1.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.772,
+       0.83
+      ],
+      "chance_solved_by_the_end": 0.826
+     },
+     "current_affairs_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 1.0,
+       "own_topic": 0.0,
+       "in_headline": 0.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 0.0,
+       "sports_fan": 0.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 1.0
+      },
+      "chance_by_letters_shown": [
+       0.153,
+       0.207
+      ],
+      "chance_solved_by_the_end": 0.203
+     }
+    }
+   },
+   {
+    "word": "2D",
+    "answer": "HYPERLOOP",
+    "type": "familiar",
+    "topic": "current_affairs",
+    "story_id": 15,
+    "in_headline": false,
+    "well_known": true,
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "personas": {
+     "sports_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 0.0,
+       "own_topic": 0.0,
+       "in_headline": 0.0,
+       "no_news_rank": 1.0,
+       "headlines_rank": 1.0,
+       "sports_fan": 1.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.85,
+       0.883,
+       0.91,
+       0.931,
+       0.947
+      ],
+      "chance_solved_by_the_end": 0.908
+     },
+     "entertainment_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 0.0,
+       "own_topic": 0.0,
+       "in_headline": 0.0,
+       "no_news_rank": 1.0,
+       "headlines_rank": 1.0,
+       "sports_fan": 0.0,
+       "entertainment_fan": 1.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.837,
+       0.873,
+       0.902,
+       0.924,
+       0.942
+      ],
+      "chance_solved_by_the_end": 0.917
+     },
+     "current_affairs_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 0.0,
+       "own_topic": 1.0,
+       "in_headline": 0.0,
+       "no_news_rank": 1.0,
+       "headlines_rank": 1.0,
+       "sports_fan": 0.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 1.0
+      },
+      "chance_by_letters_shown": [
+       0.988,
+       0.991,
+       0.993,
+       0.995,
+       0.996
+      ],
+      "chance_solved_by_the_end": 0.994
+     }
+    }
+   },
+   {
+    "word": "3A",
+    "answer": "TAPE",
+    "type": "detail",
+    "topic": "sports",
+    "story_id": 5,
+    "in_headline": false,
+    "well_known": false,
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "personas": {
+     "sports_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 1.0,
+       "own_topic": 1.0,
+       "in_headline": 0.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 0.0,
+       "sports_fan": 1.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.788,
+       0.877
+      ],
+      "chance_solved_by_the_end": 0.866
+     },
+     "entertainment_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 1.0,
+       "own_topic": 0.0,
+       "in_headline": 0.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 0.0,
+       "sports_fan": 0.0,
+       "entertainment_fan": 1.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.166,
+       0.275
+      ],
+      "chance_solved_by_the_end": 0.268
+     },
+     "current_affairs_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 1.0,
+       "own_topic": 0.0,
+       "in_headline": 0.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 0.0,
+       "sports_fan": 0.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 1.0
+      },
+      "chance_by_letters_shown": [
+       0.153,
+       0.256
+      ],
+      "chance_solved_by_the_end": 0.255
+     }
+    }
+   },
+   {
+    "word": "4D",
+    "answer": "PANAJI",
+    "type": "detail",
+    "topic": "current_affairs",
+    "story_id": 19,
+    "in_headline": false,
+    "well_known": true,
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "personas": {
+     "sports_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 1.0,
+       "own_topic": 0.0,
+       "in_headline": 0.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 0.0,
+       "sports_fan": 1.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.179,
+       0.252,
+       0.342
+      ],
+      "chance_solved_by_the_end": 0.326
+     },
+     "entertainment_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 1.0,
+       "own_topic": 0.0,
+       "in_headline": 0.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 0.0,
+       "sports_fan": 0.0,
+       "entertainment_fan": 1.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.166,
+       0.234,
+       0.32
+      ],
+      "chance_solved_by_the_end": 0.304
+     },
+     "current_affairs_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 1.0,
+       "own_topic": 1.0,
+       "in_headline": 0.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 0.0,
+       "sports_fan": 0.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 1.0
+      },
+      "chance_by_letters_shown": [
+       0.754,
+       0.825,
+       0.879
+      ],
+      "chance_solved_by_the_end": 0.861
+     }
+    }
+   },
+   {
+    "word": "5A",
+    "answer": "SALMAN",
+    "type": "familiar",
+    "topic": "entertainment",
+    "story_id": 12,
+    "in_headline": true,
+    "well_known": true,
+    "ranks": {
+     "no_news": 1,
+     "headlines": 1,
+     "article": 1
+    },
+    "personas": {
+     "sports_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 0.0,
+       "own_topic": 0.0,
+       "in_headline": 1.0,
+       "no_news_rank": 1.0,
+       "headlines_rank": 1.0,
+       "sports_fan": 1.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.93,
+       0.953,
+       0.969
+      ],
+      "chance_solved_by_the_end": 0.954
+     },
+     "entertainment_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 0.0,
+       "own_topic": 1.0,
+       "in_headline": 1.0,
+       "no_news_rank": 1.0,
+       "headlines_rank": 1.0,
+       "sports_fan": 0.0,
+       "entertainment_fan": 1.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.995,
+       0.997,
+       0.998
+      ],
+      "chance_solved_by_the_end": 0.996
+     },
+     "current_affairs_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 0.0,
+       "own_topic": 0.0,
+       "in_headline": 1.0,
+       "no_news_rank": 1.0,
+       "headlines_rank": 1.0,
+       "sports_fan": 0.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 1.0
+      },
+      "chance_by_letters_shown": [
+       0.916,
+       0.944,
+       0.963
+      ],
+      "chance_solved_by_the_end": 0.958
+     }
+    }
+   },
+   {
+    "word": "6D",
+    "answer": "UREA",
+    "type": "familiar",
+    "topic": "current_affairs",
+    "story_id": 17,
+    "in_headline": false,
+    "well_known": true,
+    "ranks": {
+     "no_news": 1,
+     "headlines": null,
+     "article": 1
+    },
+    "personas": {
+     "sports_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 0.0,
+       "own_topic": 0.0,
+       "in_headline": 0.0,
+       "no_news_rank": 1.0,
+       "headlines_rank": 0.0,
+       "sports_fan": 1.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.541,
+       0.693
+      ],
+      "chance_solved_by_the_end": 0.686
+     },
+     "entertainment_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 0.0,
+       "own_topic": 0.0,
+       "in_headline": 0.0,
+       "no_news_rank": 1.0,
+       "headlines_rank": 0.0,
+       "sports_fan": 0.0,
+       "entertainment_fan": 1.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.518,
+       0.672
+      ],
+      "chance_solved_by_the_end": 0.658
+     },
+     "current_affairs_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 0.0,
+       "own_topic": 1.0,
+       "in_headline": 0.0,
+       "no_news_rank": 1.0,
+       "headlines_rank": 0.0,
+       "sports_fan": 0.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 1.0
+      },
+      "chance_by_letters_shown": [
+       0.943,
+       0.969
+      ],
+      "chance_solved_by_the_end": 0.964
+     }
+    }
+   },
+   {
+    "word": "7A",
+    "answer": "DOOM",
+    "type": "detail",
+    "topic": "entertainment",
+    "story_id": 10,
+    "in_headline": false,
+    "well_known": true,
+    "ranks": {
+     "no_news": null,
+     "headlines": null,
+     "article": 1
+    },
+    "personas": {
+     "sports_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 1.0,
+       "own_topic": 0.0,
+       "in_headline": 0.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 0.0,
+       "sports_fan": 1.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.179,
+       0.295
+      ],
+      "chance_solved_by_the_end": 0.272
+     },
+     "entertainment_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 1.0,
+       "own_topic": 1.0,
+       "in_headline": 0.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 0.0,
+       "sports_fan": 0.0,
+       "entertainment_fan": 1.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.772,
+       0.866
+      ],
+      "chance_solved_by_the_end": 0.862
+     },
+     "current_affairs_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 1.0,
+       "own_topic": 0.0,
+       "in_headline": 0.0,
+       "no_news_rank": 0.0,
+       "headlines_rank": 0.0,
+       "sports_fan": 0.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 1.0
+      },
+      "chance_by_letters_shown": [
+       0.153,
+       0.256
+      ],
+      "chance_solved_by_the_end": 0.241
+     }
+    }
+   },
+   {
+    "word": "8A",
+    "answer": "SIRAJ",
+    "type": "familiar",
+    "topic": "sports",
+    "story_id": 8,
+    "in_headline": true,
+    "well_known": false,
+    "ranks": {
+     "no_news": 2,
+     "headlines": 1,
+     "article": 1
+    },
+    "personas": {
+     "sports_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 0.0,
+       "own_topic": 1.0,
+       "in_headline": 1.0,
+       "no_news_rank": 0.5,
+       "headlines_rank": 1.0,
+       "sports_fan": 1.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.992,
+       0.995,
+       0.997
+      ],
+      "chance_solved_by_the_end": 0.992
+     },
+     "entertainment_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 0.0,
+       "own_topic": 0.0,
+       "in_headline": 1.0,
+       "no_news_rank": 0.5,
+       "headlines_rank": 1.0,
+       "sports_fan": 0.0,
+       "entertainment_fan": 1.0,
+       "current_affairs_fan": 0.0
+      },
+      "chance_by_letters_shown": [
+       0.872,
+       0.92,
+       0.951
+      ],
+      "chance_solved_by_the_end": 0.902
+     },
+     "current_affairs_fan": {
+      "inputs": {
+       "always": 1.0,
+       "detail_clue": 0.0,
+       "own_topic": 0.0,
+       "in_headline": 1.0,
+       "no_news_rank": 0.5,
+       "headlines_rank": 1.0,
+       "sports_fan": 0.0,
+       "entertainment_fan": 0.0,
+       "current_affairs_fan": 1.0
+      },
+      "chance_by_letters_shown": [
+       0.861,
+       0.912,
+       0.946
+      ],
+      "chance_solved_by_the_end": 0.943
+     }
+    }
+   }
+  ],
+  "compared_with_start": {
+   "expected_solved": {
+    "sports_fan": [
+     5.34,
+     5.9
+    ],
+    "entertainment_fan": [
+     5.1,
+     5.7
+    ],
+    "current_affairs_fan": [
+     5.51,
+     5.87
+    ]
+   },
+   "counts": {
+    "detail clues": [
+     5,
+     4
+    ],
+    "answers in a headline": [
+     2,
+     2
+    ],
+    "well-known answers": [
+     5,
+     5
+    ],
+    "sports answers": [
+     3,
+     2
+    ],
+    "entertainment answers": [
+     2,
+     3
+    ],
+    "current affairs answers": [
+     3,
+     3
+    ]
+   },
+   "clues_changed": 4
+  }
+ },
+ "games": [
+  {
+   "persona": "sports_fan",
+   "stop_reason": "no clue left to try",
+   "words_solved": 6,
+   "status": {
+    "1A": "missed",
+    "2D": "solved",
+    "3A": "solved",
+    "4D": "missed",
+    "5A": "solved",
+    "6D": "solved",
+    "7A": "solved",
+    "8A": "solved"
+   },
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "SIRAJ",
+     "correct": true,
+     "letters_before": ".....",
+     "reason": "Travis Head article names Mohammed Siraj as his fiery pacer rival; 5 letters fits.",
+     "answers": [
+      "Siraj"
+     ],
+     "clue_asked_for": "8A"
+    },
+    {
+     "word": "7A",
+     "guess": "DOOM",
+     "correct": true,
+     "letters_before": "....",
+     "reason": "Box-office hit Avengers Doomsday; Robert Downey Jr returns as Doctor Doom, a 4-letter answer.",
+     "answers": [
+      "Doom"
+     ],
+     "clue_asked_for": "7A"
+    },
+    {
+     "word": "5A",
+     "guess": "SALMAN",
+     "correct": true,
+     "letters_before": "......",
+     "reason": "Salman Khan is the 'Bhaijaan' turning 61; the 6-letter answer fits SALMAN.",
+     "answers": [
+      "Salman Khan",
+      "Salman"
+     ],
+     "clue_asked_for": "5A"
+    },
+    {
+     "word": "3A",
+     "guess": "TAPE",
+     "correct": true,
+     "letters_before": "....",
+     "reason": "Starc improvised with tape on his hamstring; 4 letters, likely 'tape'.",
+     "answers": [
+      "Tape"
+     ],
+     "clue_asked_for": "3A"
+    },
+    {
+     "word": "6D",
+     "guess": "UREA",
+     "correct": true,
+     "letters_before": "...A",
+     "reason": "Salt is used to clear roads; the other chemical for snow in J&K is likely calcium chloride, not in the articles; a 4-letter answer.",
+     "answers": [
+      "Urea"
+     ],
+     "clue_asked_for": "6D"
+    },
+    {
+     "word": "1A",
+     "guess": "",
+     "correct": false,
+     "letters_before": ".......",
+     "reason": "Not covered in the articles; no reliable knowledge of Ram Pothineni's villain role, so no answer offered.",
+     "answers": [],
+     "clue_asked_for": "1A"
+    },
+    {
+     "word": "2D",
+     "guess": "HYPERLOOP",
+     "correct": true,
+     "letters_before": "..P..L.O.",
+     "reason": "Railway Minister Vaishnaw on Railways Amendment Bill; futuristic transport alongside maglev likely hyperloop.",
+     "answers": [
+      "Hyperloop"
+     ],
+     "clue_asked_for": "2D"
+    },
+    {
+     "word": "1A",
+     "guess": "SHANKAR",
+     "correct": false,
+     "letters_before": ".H.....",
+     "reason": "Ram Pothineni villain film; 7 letters H at position 2, guessing a Telugu film title",
+     "answers": [
+      "Skanda",
+      "Ismart Shankar",
+      "Devadas"
+     ],
+     "clue_asked_for": "1A"
+    },
+    {
+     "word": "4D",
+     "guess": "KUNDLI",
+     "correct": false,
+     "letters_before": "..N..I",
+     "reason": "Pattern 6 letters, third letter N; likely a Punjab/Goa/UP seat name; no news confirms, guess common Indian constituency.",
+     "answers": [
+      "Kundli",
+      "Ludhiana"
+     ],
+     "clue_asked_for": "4D"
+    }
+   ],
+   "solved_by_topic": {
+    "entertainment": [
+     2,
+     3
+    ],
+    "current_affairs": [
+     2,
+     3
+    ],
+    "sports": [
+     2,
+     2
+    ]
+   },
+   "game": "official, round 4",
+   "cost_usd": 0.003487,
+   "seconds": 13.7
+  },
+  {
+   "persona": "entertainment_fan",
+   "stop_reason": "no clue left to try",
+   "words_solved": 5,
+   "status": {
+    "1A": "solved",
+    "2D": "solved",
+    "3A": "missed",
+    "4D": "missed",
+    "5A": "solved",
+    "6D": "missed",
+    "7A": "solved",
+    "8A": "solved"
+   },
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": "DHARMAN",
+     "correct": true,
+     "letters_before": ".......",
+     "reason": "Articles say Ram Pothineni plays the primary antagonist in Dharman, starring Rajinikanth.",
+     "answers": [
+      "Dharman"
+     ],
+     "clue_asked_for": "1A"
+    },
+    {
+     "word": "5A",
+     "guess": "SALMAN",
+     "correct": true,
+     "letters_before": "......",
+     "reason": "Salman Khan, known as Bhaijaan, turns 61 tomorrow per the article; 6 letters fits SALMAN.",
+     "answers": [
+      "Salman Khan",
+      "Salman"
+     ],
+     "clue_asked_for": "5A"
+    },
+    {
+     "word": "2D",
+     "guess": "HYPERLOOP",
+     "correct": true,
+     "letters_before": "H....L...",
+     "reason": "Railway Minister Vaishnaw mentioned hyperloop alongside maglev; nine letters H_ _ _ _L_ _ _ fits HYPERLOOP.",
+     "answers": [
+      "Hyperloop"
+     ],
+     "clue_asked_for": "2D"
+    },
+    {
+     "word": "7A",
+     "guess": "DOOM",
+     "correct": true,
+     "letters_before": "..O.",
+     "reason": "Pattern ??O? fits DOOM (Doctor Doom), villain in Avengers Doomsday, a Saturday box-office film.",
+     "answers": [
+      "DOOM",
+      "Doom"
+     ],
+     "clue_asked_for": "7A"
+    },
+    {
+     "word": "8A",
+     "guess": "SIRAJ",
+     "correct": true,
+     "letters_before": ".....",
+     "reason": "Travis Head's on-field battles with Siraj, per the headline about his fiery bowler rival.",
+     "answers": [
+      "Siraj"
+     ],
+     "clue_asked_for": "8A"
+    },
+    {
+     "word": "6D",
+     "guess": "SODA",
+     "correct": false,
+     "letters_before": "...A",
+     "reason": "Salt-alternative for clearing roads in J&K; common knowledge suggests calcium chloride, 4 letters ending in A is not matching; likely SAND fits 4 letters ending in D? Best guess ending A: SODA (sodium) - uncertain.",
+     "answers": [
+      "SODA"
+     ],
+     "clue_asked_for": "6D"
+    },
+    {
+     "word": "3A",
+     "guess": "",
+     "correct": false,
+     "letters_before": "..P.",
+     "reason": "Starc improvised with a 4-letter item; 4th letter unknown, pattern ??P?, likely a bat or helmet term.",
+     "answers": [
+      "HELM",
+      "BOOT",
+      "BALL"
+     ],
+     "clue_asked_for": "3A"
+    },
+    {
+     "word": "4D",
+     "guess": "",
+     "correct": false,
+     "letters_before": "..N..I",
+     "reason": "Clue asks a seat/constituency; pattern _ _ N _ _ I, 6 letters; no article here covers it, so guessing a common word.",
+     "answers": [
+      "PUNJAB",
+      "MOHALI",
+      "RAJYA"
+     ],
+     "clue_asked_for": "4D"
+    }
+   ],
+   "solved_by_topic": {
+    "entertainment": [
+     3,
+     3
+    ],
+    "current_affairs": [
+     1,
+     3
+    ],
+    "sports": [
+     1,
+     2
+    ]
+   },
+   "game": "official, round 4",
+   "cost_usd": 0.003751,
+   "seconds": 11.2
+  },
+  {
+   "persona": "current_affairs_fan",
+   "stop_reason": "no clue left to try",
+   "words_solved": 7,
+   "status": {
+    "1A": "missed",
+    "2D": "solved",
+    "3A": "solved",
+    "4D": "solved",
+    "5A": "solved",
+    "6D": "solved",
+    "7A": "solved",
+    "8A": "solved"
+   },
+   "attempts": [
+    {
+     "word": "6D",
+     "guess": "UREA",
+     "correct": true,
+     "letters_before": "....",
+     "reason": "Articles say J&K teams use snow cutters, dewatering pumps, salt and urea; urea fits 4 letters.",
+     "answers": [
+      "Urea"
+     ],
+     "clue_asked_for": "6D"
+    },
+    {
+     "word": "2D",
+     "guess": "HYPERLOOP",
+     "correct": true,
+     "letters_before": ".........",
+     "reason": "Railway Minister Vaishnaw's bill named high-speed trains alongside maglev and hyperloop, so hyperloop fits 9 letters.",
+     "answers": [
+      "Hyperloop"
+     ],
+     "clue_asked_for": "2D"
+    },
+    {
+     "word": "4D",
+     "guess": "PANAJI",
+     "correct": true,
+     "letters_before": "......",
+     "reason": "Former AAP man Jack Sukhija got Congress ticket for Panaji this month; 6 letters fits Sukhija? No, seat is Panaji.",
+     "answers": [
+      "PANAJI"
+     ],
+     "clue_asked_for": "4D"
+    },
+    {
+     "word": "1A",
+     "guess": "",
+     "correct": false,
+     "letters_before": ".H.....",
+     "reason": "Ram Pothineni villain film with 7 letters H at position 2; Double iSmart is a recent Ram film.",
+     "answers": [
+      "Double iSmart"
+     ],
+     "clue_asked_for": "1A"
+    },
+    {
+     "word": "7A",
+     "guess": "DOOM",
+     "correct": true,
+     "letters_before": "..O.",
+     "reason": "Saturday box-office hit Avengers Doomsday; 4-letter villain with O at position 3 likely DOOM.",
+     "answers": [
+      "DOOM",
+      "Doom"
+     ],
+     "clue_asked_for": "7A"
+    },
+    {
+     "word": "8A",
+     "guess": "SIRAJ",
+     "correct": true,
+     "letters_before": ".I.A.",
+     "reason": "Travis Head's on-field battles were with Siraj per headline; pattern _I_A_ fits SIRAJ? Letters: S-I-R-A-J has I at 2 and A at 4, fits.",
+     "answers": [
+      "Siraj"
+     ],
+     "clue_asked_for": "8A"
+    },
+    {
+     "word": "5A",
+     "guess": "SALMAN",
+     "correct": true,
+     "letters_before": "..L..N",
+     "reason": "Salman Khan is the Bollywood 'Bhaijaan' born 1965, turning 61; pattern 6 letters with L at 3 and N at 6 fits 'Salman' minus... checking: SALMAN has L at 3 and N at 6.",
+     "answers": [
+      "SALMAN"
+     ],
+     "clue_asked_for": "5A"
+    },
+    {
+     "word": "3A",
+     "guess": "TAPE",
+     "correct": true,
+     "letters_before": "..P.",
+     "reason": "Grid row 3 pattern ..P.# fits a 4-letter word; no article clearly mentions it, so guessing a common cricket/news term.",
+     "answers": [
+      "TAPE",
+      "PUMP",
+      "STOP"
+     ],
+     "clue_asked_for": "3A"
+    }
+   ],
+   "solved_by_topic": {
+    "entertainment": [
+     2,
+     3
+    ],
+    "current_affairs": [
+     3,
+     3
+    ],
+    "sports": [
+     2,
+     2
+    ]
+   },
+   "game": "official, round 4",
+   "cost_usd": 0.004405,
+   "seconds": 11.1
+  }
+ ],
+ "playbook_before": {
+  "version": 3,
+  "weights": {
+   "always": -1.0475880715988115,
+   "detail_clue": -0.5532669613271174,
+   "own_topic": 2.834409190862628,
+   "in_headline": 0.8494012471425125,
+   "no_news_rank": 1.1332826131593914,
+   "headlines_rank": 1.5692374942200353,
+   "letters_shown": 2.5938322040830113,
+   "sports_fan": 0.08016894216669017,
+   "entertainment_fan": -0.015539487495500173,
+   "current_affairs_fan": -0.11221752627000131
+  },
+  "shifts": {
+   "headline_answers": 0,
+   "detail_clues": 0,
+   "well_known_answers": 0,
+   "sports": 0,
+   "entertainment": 0,
+   "current_affairs": 0
+  },
+  "last_change": null,
+  "pointed_to": [],
+  "lessons": [
+   "Scores sports_fan 7, entertainment_fan 8, current_affairs_fan 7.",
+   "Scores sports_fan 4, entertainment_fan 4, current_affairs_fan 4.",
+   "Scores sports_fan 6, entertainment_fan 5, current_affairs_fan 5."
+  ]
+ },
+ "learned": {
+  "scores": {
+   "sports_fan": 6,
+   "entertainment_fan": 5,
+   "current_affairs_fan": 7
+  },
+  "solve_rates": {
+   "all": {
+    "solved": 18,
+    "tried": 24
+   },
+   "sports_fan": {
+    "solved": 6,
+    "tried": 8
+   },
+   "entertainment_fan": {
+    "solved": 5,
+    "tried": 8
+   },
+   "current_affairs_fan": {
+    "solved": 7,
+    "tried": 8
+   }
+  },
+  "prediction_error": 0.122,
+  "surprises": [
+   {
+    "persona": "sports_fan",
+    "answer": "DOOM",
+    "chance": 0.18,
+    "solved": true
+   },
+   {
+    "persona": "current_affairs_fan",
+    "answer": "DOOM",
+    "chance": 0.26,
+    "solved": true
+   },
+   {
+    "persona": "current_affairs_fan",
+    "answer": "TAPE",
+    "chance": 0.26,
+    "solved": true
+   }
+  ],
+  "weight_changes": {
+   "always": [
+    -1.048,
+    -0.993
+   ],
+   "detail_clue": [
+    -0.553,
+    -0.446
+   ],
+   "own_topic": [
+    2.834,
+    2.97
+   ],
+   "in_headline": [
+    0.849,
+    0.782
+   ],
+   "no_news_rank": [
+    1.133,
+    1.121
+   ],
+   "headlines_rank": [
+    1.569,
+    1.676
+   ],
+   "letters_shown": [
+    2.594,
+    2.478
+   ],
+   "sports_fan": [
+    0.08,
+    0.157
+   ],
+   "entertainment_fan": [
+    -0.016,
+    -0.228
+   ],
+   "current_affairs_fan": [
+    -0.112,
+    0.078
+   ]
+  },
+  "previous_change": null,
+  "menu": [],
+  "change": null,
+  "note": "Playbook settings stay the same, because playbook changes are turned off."
+ },
+ "playbook_after": {
+  "version": 4,
+  "weights": {
+   "always": -0.9927821365387753,
+   "detail_clue": -0.4457659838469045,
+   "own_topic": 2.970411253689319,
+   "in_headline": 0.7820803809173068,
+   "no_news_rank": 1.121200497999474,
+   "headlines_rank": 1.6756470476076761,
+   "letters_shown": 2.478056812183318,
+   "sports_fan": 0.15739204171127663,
+   "entertainment_fan": -0.22794635048341078,
+   "current_affairs_fan": 0.07777217223335925
+  },
+  "shifts": {
+   "headline_answers": 0,
+   "detail_clues": 0,
+   "well_known_answers": 0,
+   "sports": 0,
+   "entertainment": 0,
+   "current_affairs": 0
+  },
+  "last_change": null,
+  "pointed_to": [
+   [
+    "detail_clues",
+    1
+   ],
+   [
+    "well_known_answers",
+    -1
+   ],
+   [
+    "current_affairs",
+    -1
+   ]
+  ],
+  "lessons": [
+   "Scores sports_fan 7, entertainment_fan 8, current_affairs_fan 7.",
+   "Scores sports_fan 4, entertainment_fan 4, current_affairs_fan 4.",
+   "Scores sports_fan 6, entertainment_fan 5, current_affairs_fan 5.",
+   "Scores sports_fan 6, entertainment_fan 5, current_affairs_fan 7."
+  ]
+ },
+ "usage": {
+  "calls": 63,
+  "input_tokens": 723443,
+  "output_tokens": 35943,
+  "seconds": 258.8,
+  "cost_usd": 0.373296
+ }
+}
