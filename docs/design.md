@@ -247,6 +247,19 @@ Use bounded configuration values with clearly documented scales. An action must 
 
 No-op is a valid choice when evidence is weak or the current policy is working. Avoid accumulating unbounded free-form instructions.
 
+### How the loop works now
+
+Code: `src/crossword/learn.py` and `src/crossword/train.py`.
+
+- **Weights.** After each round the prediction weights are refitted on every official try so far, held close to their starting values. No weight may move more than 0.5 in one round. The strength of that hold was chosen on fake players only.
+- **Retries.** A clue tried n times gives n rows of weight 1/n, so together they count as one try. Clues never tried have no row.
+- **Playbook settings.** Each is a shift, from -2 to +2, in the number of headline answers, detail clues, well-known answers, or answers from one topic. A shift of +1 asks for one more than the creator would have chosen for that day without it. If the day's stories do not allow it, the closest option is used, the log says so, and the change is judged "inconclusive".
+- **Well-known answer:** one that the no-news check guessed first from one of its clues. This is the "familiarity" setting.
+- **Choosing a change.** Code makes a menu of allowed changes, each with its evidence. `claude-haiku-5-5` picks one of them or none, so it cannot invent a change or a number. A change is offered only if a persona's latest score and its average so far both miss the target on the same side, and results with and without the setting differ by at least 20 points with at least 4 tried clues on each side.
+- **Undoing.** If the previous change is undone, that is the round's only change.
+- **Resuming.** `round-N.json` is written last and marks a round as finished. A finished round is only read. A round that was cut short continues from its saved predictions and AI replies.
+- **Integrity.** Official training refuses to continue if the code, prompts or settings changed after it began. A restart keeps the old run and its reason.
+
 ### Improvement log
 
 Write one entry per official learning round automatically, including:

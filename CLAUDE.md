@@ -86,7 +86,7 @@ Today's development corpus and official training corpus are distinct. The final 
 - Python 3.11+.
 - Standard library wherever practical; `pytest` for tests.
 - Centralised LLM provider interface with configurable models and structured request/response validation.
-- Models: `claude-sonnet-5-6` only for picking answers and writing clues; `claude-haiku-5-5` for the clue check, the fact check and the player. Haiku runs with thinking off. Sonnet 5.6 cannot turn thinking off, so it runs at low effort.
+- Models: `claude-sonnet-5-6` only for picking answers and writing clues; `claude-haiku-5-5` for the clue check, the fact check, the player and picking a playbook change from a menu made by code. Haiku runs with thinking off. Sonnet 5.6 cannot turn thinking off, so it runs at low effort.
 - Cost: the whole project stays under $5, and one day's creator run stops at $0.50. Send clues in batches and cache repeated article text. Make each date's clue set only once. The before and after versions share it on each final date. Use mocked replies for all testing and debugging. Ask me before any real AI run, and show the running project total after each one.
 - Free News API (freenewsapi.ai) behind a small news-provider interface. The free plan allows 3,000 requests a month and 2 per second, and shows articles 24 hours late.
 - Local JSON or other simple standard-library persistence for playbooks, logs, cached metadata and puzzles.
