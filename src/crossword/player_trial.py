@@ -13,11 +13,12 @@ from datetime import date
 
 from crossword import config
 from crossword.ai import AiError, Claude, project_total
+from crossword.choose_grid import puzzle_from
 from crossword.clues import load_clue_set
 from crossword.grid import GridError, build_grids
 from crossword.news import DATA, PROJECT, NewsError, load_day
 from crossword.player import play_ai_game
-from crossword.puzzle_writer import make_puzzle, save_puzzle
+from crossword.puzzle_writer import save_puzzle
 from crossword.referee import PlayerError, normalise
 from crossword.saved_run import save_run
 
@@ -36,13 +37,7 @@ def build_test_puzzle(clue_set, seed=1):
             grid = build_grids(sorted(chosen), rng.random(), max_grids=1, time_limit=0.3)[0]
         except GridError:
             continue
-        clues = {}
-        for answer, clue in chosen.items():
-            article = clue_set["articles"][clue["article_id"]]
-            clues[answer] = {"clue": clue["clue"], "topic": topics[answer], "source": {
-                "title": article["title"], "url": article["url"],
-                "published_date": clue_set["news_date"]}}
-        return make_puzzle(f"TEST-DATA-{clue_set['news_date']}", clue_set["news_date"], grid, clues)
+        return puzzle_from(grid, chosen.values(), clue_set, f"TEST-DATA-{clue_set['news_date']}")
     raise GridError("no eight of these words fit together")
 
 
