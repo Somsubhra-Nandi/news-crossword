@@ -10,6 +10,11 @@ from crossword.choose_grid import START_PLAYBOOK
 W = predict.START_WEIGHTS
 
 
+@pytest.fixture(autouse=True)
+def playbook_changes_on(monkeypatch):
+    monkeypatch.setattr(config, "PLAYBOOK_CHANGES", True)  # off in official training, still tested
+
+
 def predictions():
     """Eight clues: the first four are headline words with familiar clues."""
     topics = ["sports", "entertainment", "current_affairs", "sports"] * 2
@@ -82,10 +87,10 @@ def test_learning_lowers_the_error_on_what_it_saw():
 
 # ----- Choosing a change -----
 
-def menu_for(*games, shifts=None, averages=None):
+def menu_for(*games, shifts=None):
     tries = learn.tries_of(predictions(), games)
     scores = {g["persona"]: g["words_solved"] for g in games}
-    return learn.possible_changes(scores, averages or scores, learn.solve_rates(tries), tries,
+    return learn.possible_changes(scores, learn.solve_rates(tries), tries,
                                   shifts or START_PLAYBOOK["shifts"])
 
 
@@ -102,9 +107,30 @@ def test_no_change_when_every_score_is_on_target():
     assert menu_for(five) == []
 
 
-def test_one_odd_game_is_not_enough_for_a_change():
-    games = [first_four_solved(p) for p in config.INTERESTS]
-    assert menu_for(*games, averages=dict.fromkeys(config.INTERESTS, 5.5)) == []
+def test_a_change_needs_two_rounds_in_a_row():
+    low = [first_four_solved(p) for p in config.INTERESTS]
+    fine = [game(p, *[(n, n < 5, ".....") for n in range(8)]) for p in config.INTERESTS]
+
+    def after(playbook, games, past):
+        return learn.learn(playbook, predictions(), games, past, learn.biggest_gap)
+    one, learned, tries = after(START_PLAYBOOK, low, [])
+    assert learned["change"] is None and one["pointed_to"]
+    _, learned, _ = after(one, low, tries)
+    assert learned["change"] is not None  # the second round agreed
+    between, _, more = after(one, fine, tries)
+    _, learned, _ = after(between, low, tries + more)
+    assert learned["change"] is None  # the two low rounds were not in a row
+
+
+def test_playbook_changes_can_be_turned_off(monkeypatch):
+    monkeypatch.setattr(config, "PLAYBOOK_CHANGES", False)
+    low = [first_four_solved(p) for p in config.INTERESTS]
+    playbook, tries = START_PLAYBOOK, []
+    for _ in range(3):
+        playbook, learned, new = learn.learn(playbook, predictions(), low, tries,
+                                             lambda *a: pytest.fail("nothing to choose"))
+        tries += new
+    assert playbook["shifts"] == START_PLAYBOOK["shifts"] and playbook["weights"] != W
 
 
 def test_no_change_without_enough_results():
@@ -124,7 +150,7 @@ def test_a_setting_never_goes_past_its_limit():
 
 
 @pytest.mark.parametrize("solved, tried, result", [
-    (18, 24, "worked"),  # 75%, up from 50%
+    (18, 24, "went as expected"),  # 75%, up from 50%
     (14, 24, "inconclusive"),
     (10, 24, "inconclusive"),
     (7, 24, "undone"),  # 29%
@@ -151,8 +177,9 @@ def test_a_failed_change_is_undone_and_nothing_else_changes():
 
 def test_at_most_one_setting_changes_and_the_start_is_untouched():
     before = json.dumps(START_PLAYBOOK)
-    after, learned, _ = learn.learn(START_PLAYBOOK, predictions(),
-                                    [first_four_solved(p) for p in config.INTERESTS], [], learn.biggest_gap)
+    low = [first_four_solved(p) for p in config.INTERESTS]
+    one, _, tries = learn.learn(START_PLAYBOOK, predictions(), low, [], learn.biggest_gap)
+    after, learned, _ = learn.learn(one, predictions(), low, tries, learn.biggest_gap)
     changed = [n for n in after["shifts"] if after["shifts"][n] != START_PLAYBOOK["shifts"][n]]
     assert changed == [learned["change"]["setting"]]
     assert json.dumps(START_PLAYBOOK) == before

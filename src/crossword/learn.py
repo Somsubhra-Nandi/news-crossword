@@ -30,15 +30,16 @@ def learn(playbook, predictions, games, past_tries, choose):
     shifts = dict(playbook["shifts"])
     check = check_change(playbook["last_change"], rates, predictions["preferences"])
     change, menu, note = None, [], ""
+    pointers = possible_changes(scores, rates, everything, shifts)  # what this round points to
     if check and check["result"] == "undone":
         shifts[check["setting"]] -= check["step"]
         note = "The undo is this round's only change."
     else:
-        rounds = playbook["version"] + 1
-        averages = {who: sum(t["correct"] for t in everything if t["persona"] == who) / rounds
-                    for who in scores}
-        menu = possible_changes(scores, averages, rates, everything, shifts)
-        note = "No change had enough evidence behind it, or scores were on target on average."
+        last_time = [tuple(pointer) for pointer in playbook["pointed_to"]]
+        menu = [item for item in pointers if (item["setting"], item["step"]) in last_time]
+        note = "No change was supported by two rounds in a row."
+        if not config.PLAYBOOK_CHANGES:
+            menu, note = [], "Playbook changes are turned off; only the weights learn."
     if menu:
         number, why = choose(menu, {"scores": scores, "lessons": playbook["lessons"]})
         note = why
@@ -48,7 +49,9 @@ def learn(playbook, predictions, games, past_tries, choose):
 
     lesson = _lesson(scores, change, check)
     next_playbook = {"version": playbook["version"] + 1, "weights": after, "shifts": shifts,
-                     "last_change": change, "lessons": [*playbook["lessons"], lesson][-5:]}
+                     "last_change": change,
+                     "pointed_to": [[item["setting"], item["step"]] for item in pointers],
+                     "lessons": [*playbook["lessons"], lesson][-5:]}
     return next_playbook, {
         "scores": scores,
         "solve_rates": {who: {"solved": s, "tried": t} for who, (s, t) in rates.items()},
@@ -148,15 +151,15 @@ def updated_weights(now, tries):
 
 # ----- Playbook changes -----
 
-def possible_changes(scores, averages, rates, tries, shifts):
-    """Every allowed change that the results support, with its evidence and expected effect.
+def possible_changes(scores, rates, tries, shifts):
+    """Every allowed change that this round points to, with its evidence and expected effect.
 
-    tries: all official rounds so far. A persona needs a change only if this round's score and
-    its average score so far both miss the target on the same side, so one odd game is not enough.
+    tries: all official rounds so far. A change is only made if the round before pointed to the
+    same one, so a single odd round is not enough.
     """
     low, high = config.TARGET_SOLVED
     wanted = {who: "down" if score > high else "up" for who, score in scores.items()
-              if min(score, averages[who]) > high or max(score, averages[who]) < low}
+              if not low <= score <= high}
     if not wanted:
         return []
     same_way = len(set(wanted.values())) == 1
@@ -197,7 +200,8 @@ def _offer(menu, setting, who, direction, rates, tries, shifts):
 def check_change(change, rates, preferences):
     """Did the metric named by the last change move the way it was expected to?
 
-    If the day's stories did not allow the change, it cannot have caused anything.
+    If the day's stories did not allow the change, it cannot have caused anything. "Went as
+    expected" is not proof either: an unusual round is often followed by a normal one.
     """
     if change is None:
         return None
@@ -209,7 +213,7 @@ def check_change(change, rates, preferences):
     if happened and tried >= config.MIN_TRIED:
         moved = (after - change["before"]) * (1 if change["direction"] == "up" else -1)
         if moved >= config.CHANGE_POINTS:
-            result = "worked"
+            result = "went as expected"
         elif moved <= -config.CHANGE_POINTS:
             result = "undone"
     return {**{k: change[k] for k in ("setting", "step", "what", "metric", "direction", "before")},
