@@ -342,6 +342,12 @@ This is a diagnostic of predictive learning, not proof that the complete creator
 
 Do not claim improvement unless the actual measurements support it.
 
+Limits seen in official training (23 to 27 December). They were left as they are, because a fix would have meant discarding the run and starting again:
+
+- **Ambiguous clues can pass every check.** In round 5, "First name of India's keeper who cleared long-on to finish the chase" meant RICHA (Richa Ghosh), but it does not say that it is about the women's team. All three personas thought of men's keepers. It was not only the clue's fault: the sports fan had read the article and named Richa Ghosh in its reasoning, then answered ISHAN. That was its third miss in a row, so the game ended on 2 of 8. The checker sees the source article, so it does not notice what someone without it could fairly answer.
+- **Answers repeat across days.** SUHANA was in three of the five puzzles and UREA in two. Each day is built on its own, and nothing looks at earlier puzzles. The clues differed, but a daily player would notice.
+- **Round 2 overcorrected.** Round 1 was too easy (7, 8 and 7), so the creator learned that everything is easier: its starting point moved from -1.00 to -0.60. It then chose 5 detail clues instead of 3, and all three personas solved only 4. Its prediction error was 0.142, against 0.096 for the starting weights. One day is about 24 tries on only 8 clues, so one unusual puzzle can mislead it.
+
 ## Project layout
 
 ```text
