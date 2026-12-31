@@ -9,7 +9,8 @@ from crossword import config
 
 VERSION = "start"
 
-# Common-sense round numbers, chosen before any official game and not fitted to any results.
+# Common-sense round numbers, chosen before any official game. They were not fitted to results,
+# but they were chosen after seeing the player trials.
 # Each input runs from about 0 to 1, so a weight is the most that input can add.
 START_WEIGHTS = {
     "always": -1.0,
@@ -21,6 +22,9 @@ START_WEIGHTS = {
     "article_rank": 0.0,
     "length": 0.0,
     "letters_shown": 3.0,
+    "sports_fan": 0.0,
+    "entertainment_fan": 0.0,
+    "current_affairs_fan": 0.0,
 }
 REASONS = {
     "always": "With nothing in its favour, a clue is more likely missed than solved (27%).",
@@ -32,6 +36,7 @@ REASONS = {
     "article_rank": "Zero: every clue we keep has rank 1 here, so it cannot separate clues.",
     "length": "Zero: long words are harder to recall but have fewer alternatives. No clear direction.",
     "letters_shown": "Letters rule out wrong words. Half the letters turn a 50% clue into about 80%.",
+    **dict.fromkeys(config.INTERESTS, "Zero: no persona is assumed stronger. Real games can change this."),
 }
 
 
@@ -46,6 +51,7 @@ def features(clue, answer, persona):
         "headlines_rank": closeness(clue["ranks"]["headlines"]),
         "article_rank": closeness(clue["ranks"]["article"]),
         "length": (len(answer["answer"]) - 6) / 3,  # 3 letters is -1, 6 is 0, 9 is +1
+        **{name: float(name == persona) for name in config.INTERESTS},  # 1 for this persona only
     }
 
 

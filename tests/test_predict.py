@@ -2,6 +2,7 @@
 import pytest
 
 from crossword import predict
+from crossword.config import INTERESTS
 
 W = predict.START_WEIGHTS
 
@@ -30,3 +31,11 @@ def test_every_weight_has_a_reason():
     inputs = predict.features(clue, {"answer": "CAT", "topic": "sports", "in_headline": False},
                               "sports_fan")
     assert set(W) == set(predict.REASONS) == {*inputs, "letters_shown"}
+
+
+def test_each_persona_has_its_own_adjustment_starting_at_zero():
+    assert all(W[persona] == 0 for persona in INTERESTS)
+    stronger = {**W, "current_affairs_fan": 1.0}
+    for persona in INTERESTS:
+        before, after = chance(persona=persona), chance(persona=persona, weights=stronger)
+        assert (after > before) if persona == "current_affairs_fan" else (after == before)
