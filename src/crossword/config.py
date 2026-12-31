@@ -129,7 +129,8 @@ CLUES_PER_CHECK = 10  # clues sent together in one check
 # ----- Choosing the grid: the search budget, the same for every version of the creator -----
 
 GRIDS_TO_BUILD = 300
-GRID_SECONDS = 600  # only a safety stop: if it ends the search, a seed is not repeatable
+GRID_ATTEMPTS = 10_000  # random starts for one topic split; 300 grids usually take 2,000-5,000
+GRID_SECONDS = 600  # only a safety stop: reaching it is an error
 CLUE_CHOICES = 8  # ways to pick clue types that are tried for each grid
 QUICK_GAMES = 40  # pretend games per persona for every option
 SHORTLIST = 40  # the best options, which then get...
@@ -141,6 +142,7 @@ REPORT_GAMES = 5000  # fresh pretend games behind the saved predictions
 REHEARSAL_DATES = ["2026-12-20", "2026-12-21"]
 TRAINING_DATES = ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"]
 LEARNING_PULL = 2.0  # how strongly weights are held near their start; chosen on fake players
+PLAYBOOK_CHANGES = False  # tested on fake players and rejected; see docs/design.md
 MAX_WEIGHT_STEP = 0.5  # the most one weight may move in one round
 MAX_SHIFT = 2  # the furthest a playbook setting may go, in answers out of eight
 CHANGE_POINTS = 20  # percentage points that count as a real difference
@@ -148,3 +150,4 @@ MIN_TRIED = 6  # tried clues needed to judge the previous change
 MIN_GROUP = 4  # tried clues needed on each side to support a new change
 CLUE_SET_COST = 0.36  # dollars, from the real run on 20 December; only for estimates
 GAME_COST = 0.004  # dollars, from the real trial games; only for estimates
+COMPARE_WITH_START = True  # work out what learning changed, for the log (doubles the search time)
