@@ -1,0 +1,14 @@
+# Secrets
+.env
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+
+# The assignment brief belongs to dubdub
+docs/*.pdf
+
+# Saved news (full article text must never be published)
+data/

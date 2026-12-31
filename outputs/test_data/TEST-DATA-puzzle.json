@@ -1,0 +1,268 @@
+{
+  "puzzle_id": "TEST-DATA-seed-1",
+  "news_date": "2000-01-01",
+  "grid": [
+    "#A####T##",
+    "#CONCERT#",
+    "#T####O#K",
+    "ROBOT#P#E",
+    "#R##R#H#E",
+    "####E#Y#P",
+    "####A###E",
+    "####TIGER",
+    "RELAY####"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "ACTOR",
+      "clue": "Imaginary film star now directing",
+      "topic": "entertainment",
+      "source": {
+        "title": "[TEST DATA] Made-up entertainment story 10",
+        "url": "https://example.com/test-data/story-10",
+        "published_date": "2000-01-01"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "TROPHY",
+      "clue": "Silver prize dropped during a pretend parade",
+      "topic": "sports",
+      "source": {
+        "title": "[TEST DATA] Made-up sports story 5",
+        "url": "https://example.com/test-data/story-5",
+        "published_date": "2000-01-01"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 2,
+      "answer": "CONCERT",
+      "clue": "Live music night moved indoors by made-up rain",
+      "topic": "entertainment",
+      "source": {
+        "title": "[TEST DATA] Made-up entertainment story 13",
+        "url": "https://example.com/test-data/story-13",
+        "published_date": "2000-01-01"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "KEEPER",
+      "clue": "Gloved player who saved three spot kicks",
+      "topic": "sports",
+      "source": {
+        "title": "[TEST DATA] Made-up sports story 7",
+        "url": "https://example.com/test-data/story-7",
+        "published_date": "2000-01-01"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "ROBOT",
+      "clue": "Machine that served tea at a made-up tech fair",
+      "topic": "current_affairs",
+      "source": {
+        "title": "[TEST DATA] Made-up current_affairs story 22",
+        "url": "https://example.com/test-data/story-22",
+        "published_date": "2000-01-01"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 5,
+      "answer": "TREATY",
+      "clue": "Pact signed by two fictional nations",
+      "topic": "current_affairs",
+      "source": {
+        "title": "[TEST DATA] Made-up current_affairs story 24",
+        "url": "https://example.com/test-data/story-24",
+        "published_date": "2000-01-01"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 5,
+      "answer": "TIGER",
+      "clue": "Striped cat spotted in an invented forest",
+      "topic": "other",
+      "source": {
+        "title": "[TEST DATA] Made-up other story 26",
+        "url": "https://example.com/test-data/story-26",
+        "published_date": "2000-01-01"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "RELAY",
+      "clue": "Four runners shared this made-up race win",
+      "topic": "sports",
+      "source": {
+        "title": "[TEST DATA] Made-up sports story 6",
+        "url": "https://example.com/test-data/story-6",
+        "published_date": "2000-01-01"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "CONCERT"
+        },
+        {
+          "word": "5A",
+          "guess": "ROBOT"
+        },
+        {
+          "word": "1D",
+          "guess": "ACTOR"
+        },
+        {
+          "word": "4D",
+          "guess": "KEEPER"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": "TROPHY"
+        },
+        {
+          "word": "7A",
+          "guess": "XXXXX"
+        },
+        {
+          "word": "6D",
+          "guess": "TREATY"
+        },
+        {
+          "word": "8A",
+          "guess": "XXXXX"
+        },
+        {
+          "word": "7A",
+          "guess": "TIGER"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": "ROBOT"
+        },
+        {
+          "word": "6D",
+          "guess": "TREATY"
+        },
+        {
+          "word": "3A",
+          "guess": "CONCERT"
+        },
+        {
+          "word": "4D",
+          "guess": "KEEPER"
+        },
+        {
+          "word": "7A",
+          "guess": "TIGER"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": "RELAY"
+        },
+        {
+          "word": "1D",
+          "guess": "ACTOR"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "TREATY"
+        },
+        {
+          "word": "7A",
+          "guess": "TIGER"
+        },
+        {
+          "word": "4D",
+          "guess": "XXXXXX"
+        },
+        {
+          "word": "3A",
+          "guess": "CONCERT"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": "XXXXX"
+        },
+        {
+          "word": "2D",
+          "guess": "TROPHY"
+        },
+        {
+          "word": "5A",
+          "guess": "ROBOT"
+        },
+        {
+          "word": "1D",
+          "guess": "XXXXX"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

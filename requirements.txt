@@ -1,0 +1,3 @@
+# Installs this project from src/ (see pyproject.toml), plus the test runner.
+-e .
+pytest>=8,<10
