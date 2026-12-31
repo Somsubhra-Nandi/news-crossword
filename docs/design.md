@@ -47,6 +47,8 @@ Do not use final or extra held-out evaluation dates when developing or debugging
 - Prefer meaningful entities, names, keywords and news-specific details. Every answer must have supporting evidence in its source article.
 - Retain the article reference, answer length, topic and whether the answer appears in a headline.
 - If the valid pool cannot support a crossword, allow bounded candidate-pool expansion using the same day's news before gameplay, without changing the learned policy or consulting the player. Log the expansion.
+- Group articles about the same story first. Give every candidate a `story_id`. A story may supply up to two candidates, but the final crossword may contain only one answer per story. Aim for at least 8 answers per topic where the stories allow it.
+- Do not take answers from articles whose main story is a death, accident, violent crime, arrest or court accusation (a passing mention is fine), or from weak articles such as gold rates and "where to watch" pieces. They stay in the player's reading material.
 - Keep candidate limits configurable. Avoid unnecessary NLP dependencies.
 
 ### 2. Clue generation
@@ -58,6 +60,15 @@ Use an LLM to generate news-grounded clue options for candidate answers.
 - Prefer a mixture of recognisable stories and interesting details; avoid overusing one article, obscure filler and repetitive wording.
 - Preserve the evidence and source reference privately.
 - Reject clues containing their answer or unsupported facts. A clue should have one defensible intended answer given its length and news context.
+- Write 2 clues per answer, each under 14 words, of different types and using different facts. For political claims, say who made them and stay neutral.
+  - "familiar": a casual reader who knows the person or thing can get it.
+  - "detail": depends on a specific fact from that day's article. It fails if the no-news check ranks the answer first.
+- Do not prefer either type. The creator learns that from real games.
+- The playbook never affects how clues are written, only which answers and clue types are chosen for the grid. So each date's clue set is made once, saved, and reused for training restarts and for the before/after test.
+- A clue asks for exactly what the answer is (a city, not a franchise named after it) and never about the order of a list. For people, use surnames unless the public knows the person by the first name.
+- Never give another part of the answer's name, and never write a fill-in-the-blank clue.
+- Fact check: `claude-haiku-5-5` compares each clue with its article. Every part must be supported.
+- Allow at most one rewrite per clue across all the checks together, then drop it.
 - Generate only a bounded number of alternatives and rewrites. Batch independent requests where practical.
 
 ### 3. Three-context blind clue assessment
@@ -70,10 +81,11 @@ A separate, fixed prompt ranks plausible answers to each clue while being unawar
 | Headlines | Clue, length and the same day's headline corpus | Estimate accessibility to casual news readers |
 | Source article | Clue, length and the relevant full source article | Check whether the intended answer is supported and discoverable |
 
-Run the conditions independently. Deterministic code compares the ranked guesses against the private intended answer.
+Run the conditions independently, on `claude-haiku-5-5`. Clues are sent in batches, and no batch holds two clues from the same story. In the source article condition each clue comes with its own article. For the headlines condition, use all of that day's chosen headlines. Deterministic code compares the ranked guesses against the private intended answer.
 
 - Reject or rewrite generic dictionary-style clues. A high no-news rank is a warning, not automatic proof that a clue is generic: a well-grounded news clue can also be easy.
 - Require evidence that the clue is fairly answerable with the source article; reject ambiguous, unsupported or misleading clues.
+- The headline check measures accessibility; it is not a pass/fail condition. Report first-rank success rates separately for familiar and detail clues.
 - Treat answer rank, missing answers and differences between contexts as features, not ground-truth difficulty labels.
 - Never reward ambiguity simply because it makes a clue harder.
 - The assessment is allowed to reject a clue or supply prediction features. It does not produce learning labels, adjust the playbook or simulate a full game.
@@ -90,7 +102,7 @@ Features may include:
 - Headline visibility and headline/source article assessment ranks.
 - No-news guessability.
 - Answer length and familiarity.
-- Clue specificity.
+- Clue type (familiar or detail).
 - Known crossing letters at the time of the prediction.
 
 Start from neutral, documented priors rather than fabricated training observations.
@@ -161,7 +173,7 @@ The referee and session state are deterministic and unit-testable. LLM calls are
 The creator's persistent state is a readable, versioned playbook containing:
 
 - Word-mix preferences, rather than rigid hardcoded quotas.
-- Clue-style preferences.
+- Clue-type preference: how many familiar and detail clues to choose. It never changes how clues are written.
 - A few short lessons from previous official games.
 - Prediction-model weights and feature definitions.
 - The most recent policy change, evidence and expected effect.
@@ -188,7 +200,7 @@ With 6 clues, one clue is worth about 17 points, so 20 points is only a little m
 | --- | --- |
 | Increase or decrease headline-accessible answer preference | One nominal answer out of eight |
 | Increase or decrease a topic's representation preference | One nominal answer out of eight; preserve total and feasible balance |
-| Increase or decrease clue specificity preference | One bounded level |
+| Increase or decrease detail-clue preference (choosing detail over familiar clues) | One nominal answer out of eight |
 | Increase or decrease answer familiarity preference | One bounded increment |
 | No change | Zero |
 
@@ -219,9 +231,9 @@ Keep real results distinct from simulated predictions. Never manually edit the r
 
 Save the original creator state before the first official training round.
 
-Once training has completed and the trained creator is frozen, compare the original creator with the trained creator on the same held-out news dates, corpora, fixed player configurations and comparable generation budgets.
+Once training has completed and the trained creator is frozen, compare the original creator with the trained creator on the same held-out news dates, corpora, the same saved clue sets, fixed player configurations and the same grid search budget. Only the playbook and prediction model differ, so any difference comes from what was chosen.
 
-- Use the extra comparison dates for additional evaluation; the three final puzzle files must come from the frozen trained creator.
+- Compare on the three final dates only. Both versions must be frozen before any final-date news is seen, use identical news corpora, and never learn from their results. Both choose from one shared clue set per date, made after both are frozen. The three final puzzle files must come from the frozen trained creator.
 - Do not choose whichever version performs better for submission.
 - Report per-persona target outcomes, fraction of personas reaching the target, fraction of puzzles where all personas reach it, and distance outside the target range.
 - Do not interpret improvements between different training-date scores alone as proof of learning.

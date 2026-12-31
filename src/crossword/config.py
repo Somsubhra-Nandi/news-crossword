@@ -75,3 +75,35 @@ LOCKED_DATES = {
     date(2026, 12, 31),
     date(2027, 1, 2),
 }
+
+# ----- Claude -----
+
+CREATOR_MODEL = "claude-sonnet-5-6"  # only for picking answers and writing clues
+CHECKER_MODEL = "claude-haiku-5-5"  # the clue check and the fact check
+# Haiku's thinking is off. Sonnet 5.6 does not allow that, so it thinks at low effort.
+THINKING = {CREATOR_MODEL: "adaptive", CHECKER_MODEL: "disabled"}
+
+# Dollars per million tokens, from Anthropic's price list on 31 December 2026.
+PRICES = {
+    CREATOR_MODEL: {"input": 2.00, "cache_write": 2.50, "cache_read": 0.10, "output": 10.00},
+    CHECKER_MODEL: {"input": 0.10, "cache_write": 0.125, "cache_read": 0.01, "output": 0.50},
+}
+RUN_LIMIT = 0.50  # dollars for one day's creator run
+PROJECT_LIMIT = 5.00  # dollars for the whole project
+CHARACTERS_PER_TOKEN = 2.7  # a little below the 2.8 measured; used before a call is sent
+
+# The most a reply may use, thinking included.
+PICK_MAX_TOKENS = 10_000
+WRITE_MAX_TOKENS = 12_000
+REWRITE_MAX_TOKENS = 7_000
+CHECK_MAX_TOKENS = 2_000
+
+# ----- Answers and clues -----
+
+ANSWERS_WANTED = 30
+MIN_ANSWERS = 25  # fewer than this and the creator is asked once more
+MIN_ANSWERS_PER_TOPIC = 8  # where the stories allow it
+MAX_ANSWERS_PER_TOPIC = 11
+MAX_ANSWERS_PER_STORY = 2  # possible answers; a finished puzzle uses at most one per story
+MAX_CLUE_WORDS = 13
+CLUES_PER_CHECK = 10  # clues sent together in one check

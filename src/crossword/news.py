@@ -7,6 +7,7 @@ Field names follow https://freenewsapi.ai/docs/search and /docs/fields
 """
 import argparse
 import hashlib
+import html
 import json
 import os
 import re
@@ -120,7 +121,7 @@ class FreeNewsApi:
         published, time_problem = read_time(raw)
         return {
             "id": raw["id"],
-            "title": re.sub(r"<[^>]+>", "", raw.get("title") or "").strip(),
+            "title": clean_title(raw.get("title") or ""),
             "body": body,
             "url": raw["url"],
             "source": raw["host"].removeprefix("www."),
@@ -183,17 +184,17 @@ def _utc_text(moment):
     return moment.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
-def read_api_key():
+def read_api_key(wanted="FREENEWSAPI_AI_KEY"):
     """Get the key from the environment, or else from .env. It is never printed."""
-    key = os.environ.get("FREENEWSAPI_AI_KEY")
+    key = os.environ.get(wanted)
     env_file = PROJECT / ".env"
     if not key and env_file.exists():
         for line in env_file.read_text(encoding="utf-8-sig").splitlines():
             name, _, value = line.partition("=")
-            if name.strip() == "FREENEWSAPI_AI_KEY":
+            if name.strip() == wanted:
                 key = value.strip().strip("\"'")
     if not key:
-        raise NewsError("FREENEWSAPI_AI_KEY is missing: copy .env.example to .env and fill it in")
+        raise NewsError(f"{wanted} is missing: copy .env.example to .env and fill it in")
     return key
 
 
@@ -236,6 +237,11 @@ def fetch_pool(news_date, provider, data_dir):
         "sites": sites,
         "latest_article_ist": max((a["published_ist"] for a in articles.values()), default=None),
     }
+
+
+def clean_title(title):
+    """Remove HTML tags and turn codes such as &#8217; into the characters they stand for."""
+    return html.unescape(re.sub(r"<[^>]+>", "", title)).strip()
 
 
 def clean_text(text):
@@ -383,6 +389,8 @@ def load_day(news_date, provider=None, final_evaluation=False, refetch=False, re
         provider = provider or FreeNewsApi(read_api_key())
         _write(pool_file, fetch_pool(news_date, provider, data_dir))
     pool = _read(pool_file)
+    for article in pool["articles"]:  # days saved before clean_title existed
+        article["title"] = clean_title(article["title"])
 
     articles, skipped = choose(pool["articles"])
     counts = Counter(a["topic"] for a in articles)

@@ -1,3 +1,4 @@
-# Installs this project from src/ (see pyproject.toml), plus the test runner.
+# Installs this project from src/ (see pyproject.toml), plus the Claude library and the test runner.
 -e .
+anthropic>=2.25,<3
 pytest>=8,<10

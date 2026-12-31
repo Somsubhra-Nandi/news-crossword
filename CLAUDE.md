@@ -57,7 +57,7 @@ Never violate these rules to obtain better scores.
 4. The player tries to solve as many words as possible. Never tell it about the 5–6 target, the requested difficulty, predicted probabilities or how to optimise the evaluation score.
 5. The creator does not trial drafts on the player, run repeated games to select a favourable puzzle or choose a puzzle after seeing its actual score. Generate and select one puzzle before official gameplay.
 6. The clue assessor is a fixed creator-side quality and feature-extraction utility, not a second gameplay agent. It must not update model weights or playbook settings. Only real official training plays may update them.
-7. Freeze the trained creator before accessing evaluation-date news. Do not fetch, open, print or inspect held-out news during development. No learning, prompt edits or settings changes based on held-out results.
+7. Freeze the trained creator before accessing evaluation-date news. Do not fetch, open, print or inspect held-out news during development. No learning, prompt edits or settings changes based on held-out results. Both the original ("before") and the trained ("after") creator must be frozen before any final-date news is seen, must use identical news corpora, and must never learn from their results there.
 8. Start from a plain, sensible topic-balanced policy, not the anticipated best headline/deep-article split. Do not intentionally cripple the baseline or hardcode the answer to the learning problem.
 9. Do not cherry-pick dates, reruns, personas or puzzle results. Report every official run outcome, including failures.
 10. Human playtests, debugging fixtures and assessment calls do not enter the official learning dataset.
@@ -69,15 +69,16 @@ Never violate these rules to obtain better scores.
 | Building and debugging | 20, 21, 22 December 2026 |
 | Official five learning rounds | 23, 24, 25, 26, 27 December 2026 |
 | Final submission puzzles | 28, 29 December 2026 and 2 January 2027 |
-| Extra before/after comparison | 30, 31 December 2026 |
+| Not used; stay locked | 30, 31 December 2026 |
 
 The submission-date assumption is 3 January 2027; therefore, the 2 January puzzle satisfies the day-before-submission requirement.
 
-Today's development corpus and official training corpus are distinct. Both the final dates and the extra comparison dates remain held out until the creator is frozen.
+Today's development corpus and official training corpus are distinct. The final dates remain held out until the creator is frozen. The before/after comparison uses only the three final dates.
 
 ### Rehearsal and restarts
 
-- Run the full loop on 20–22 December first. Official training starts only when that rehearsal works.
+- Run the full loop on 20 and 21 December first, using the saved 20 December clues. Official training starts only when that rehearsal works.
+- Each date's clue set is made once, saved, and reused for restarts and for the before/after test. Freeze the clue-writing prompts before the first official clue set is made.
 - If code, prompts or settings change after official round 1 begins, discard that run, restart from round 1 with the original playbook, and record the restart and its reason in the log. The loop's own automatic playbook updates do not count as such a change.
 
 ## Technology choices
@@ -85,7 +86,8 @@ Today's development corpus and official training corpus are distinct. Both the f
 - Python 3.11+.
 - Standard library wherever practical; `pytest` for tests.
 - Centralised LLM provider interface with configurable models and structured request/response validation.
-- Models: the creator and the clue check use `claude-sonnet-5-6`; the player uses `claude-haiku-5-5`.
+- Models: `claude-sonnet-5-6` only for picking answers and writing clues; `claude-haiku-5-5` for the clue check, the fact check and the player. Haiku runs with thinking off. Sonnet 5.6 cannot turn thinking off, so it runs at low effort.
+- Cost: the whole project stays under $5, and one day's creator run stops at $0.50. Send clues in batches and cache repeated article text. Make each date's clue set only once. The before and after versions share it on each final date. Use mocked replies for all testing and debugging. Ask me before any real AI run, and show the running project total after each one.
 - Free News API (freenewsapi.ai) behind a small news-provider interface. The free plan allows 3,000 requests a month and 2 per second, and shows articles 24 hours late.
 - Local JSON or other simple standard-library persistence for playbooks, logs, cached metadata and puzzles.
 - API keys in `.env` or shell environment only; never commit `.env`. Provide `.env.example` containing placeholder names, not secrets.

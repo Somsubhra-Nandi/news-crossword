@@ -296,6 +296,17 @@ def test_article_endings_are_cleaned(raw, cleaned):
     assert news.is_cut_off(news.clean_text(raw)) is cleaned.endswith("mid")
 
 
+def test_html_codes_are_decoded_in_new_and_saved_headlines(tmp_path):
+    assert pooled(raw_article(title="Kapoor&#8217;s A &amp; B"))[0]["title"] == "Kapoor\u2019s A & B"
+    api = FakeApi(full_day())
+    load(api, tmp_path)
+    pool_file = tmp_path / "2026-12-20" / "pool.json"  # a day saved before codes were decoded
+    pool_file.write_text(pool_file.read_text(encoding="utf-8").replace("Headline", "It&#8217;s "),
+                         encoding="utf-8")
+    day = load(api, tmp_path, rechoose=True)
+    assert all(a["title"].startswith("It\u2019s ") for a in day["articles"])
+
+
 def test_html_is_removed_from_headlines():
     title = "Bank returns <span class='webrupee'>\u20b9</span>3 crore"
     assert pooled(raw_article(title=title))[0]["title"] == "Bank returns \u20b93 crore"
