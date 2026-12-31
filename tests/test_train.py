@@ -128,6 +128,34 @@ def test_official_training_stops_if_the_code_changed(tmp_path, monkeypatch):
     assert (tmp_path / "training-discarded-1" / "run.json").exists()
 
 
+def test_the_official_run_has_its_own_spending_limit(monkeypatch):
+    limits = []
+    monkeypatch.setattr(train, "Claude", lambda d, tag, limit: limits.append(limit))
+    monkeypatch.setattr(train, "load_day", lambda d: {"articles": []})
+    monkeypatch.setattr(train, "load_clue_set", lambda day, claude: {})
+    monkeypatch.setattr(train, "usage_of", lambda tag: {"cost_usd": 0.1})
+    monkeypatch.setattr(train, "spent_under", lambda prefix: 2.0)  # 1.9 earlier, 0.1 in this round
+    train.RealWorld("official").start_round(5, DATES[0])
+    train.RealWorld("rehearsal").start_round(1, DATES[0])
+    assert limits == [pytest.approx(0.3), config.RUN_LIMIT]
+
+
+def test_a_frozen_creator_cannot_change(tmp_path):
+    train.freeze_creator("before", train.START_PLAYBOOK, tmp_path)
+    train.freeze_creator("before", train.START_PLAYBOOK, tmp_path)  # the same again is fine
+    with pytest.raises(train.TrainingError, match="already frozen"):
+        train.freeze_creator("before", {**train.START_PLAYBOOK, "version": 9}, tmp_path)
+
+
+def test_the_log_says_that_the_weights_changed(tmp_path, monkeypatch):
+    monkeypatch.setattr(config, "PLAYBOOK_CHANGES", False)
+    train.run_rounds("fake", DATES[:2], tmp_path, CrashingWorld(), quiet)
+    log = (tmp_path / "log.md").read_text(encoding="utf-8")
+    assert log.count("prediction weights, most of all") == 2
+    assert log.count("The next puzzle is chosen with the new weights.") == 2
+    assert "No new change" not in log
+
+
 def test_a_round_remembers_its_cost_after_a_crash(tmp_path):
     entry = {"tag": "official, round 1", "input_tokens": 5, "cache_write_tokens": 0,
              "cache_read_tokens": 10, "output_tokens": 2, "seconds": 1.5, "cost_usd": 0.4}
@@ -175,7 +203,7 @@ def test_the_real_path_with_mocked_replies(tmp_path, clue_set, monkeypatch):
 
     client = Client()
     clue_set["corpus_id"] = "test"
-    monkeypatch.setattr(train, "Claude", lambda d, tag: ai.Claude(d, tmp_path / "data", client, tag=tag))
+    monkeypatch.setattr(train, "Claude", lambda d, tag, limit: ai.Claude(d, tmp_path / "data", client, tag=tag))
     monkeypatch.setattr(train, "usage_of", lambda tag: ai.usage_of(tag, tmp_path / "data"))
     monkeypatch.setattr(train, "load_day", lambda d: {"articles": []})
     monkeypatch.setattr(train, "load_clue_set", lambda day, claude: clue_set)

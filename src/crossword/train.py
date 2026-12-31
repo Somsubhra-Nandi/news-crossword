@@ -14,7 +14,7 @@ from datetime import date
 from pathlib import Path
 
 from crossword import config, learn
-from crossword.ai import AiError, Claude, project_total, usage_of
+from crossword.ai import AiError, Claude, project_total, spent_under, usage_of
 from crossword.choose_grid import START_PLAYBOOK, choose_puzzle, compare_with_start
 from crossword.clues import load_clue_set
 from crossword.grid import GridError
@@ -39,7 +39,10 @@ class RealWorld:
 
     def start_round(self, number, news_date):
         self.tag = f"{self.run_name}, round {number}"
-        self.claude = Claude(news_date, tag=self.tag)
+        # An official run, with any restarts, may not pass its own limit.
+        earlier = spent_under("official") - usage_of(self.tag)["cost_usd"]
+        left = config.OFFICIAL_LIMIT - earlier if self.run_name.startswith("official") else config.RUN_LIMIT
+        self.claude = Claude(news_date, tag=self.tag, limit=min(config.RUN_LIMIT, left))
         self.day = load_day(news_date)
         return load_clue_set(self.day, self.claude), self.day["articles"]
 
@@ -114,8 +117,7 @@ def _run_round(name, number, news_date, folder, world, playbook, past_tries, say
     }
     save_run(folder / f"playbook-after-round-{number}.json", next_playbook, articles)
     save_run(folder / f"round-{number}.json", done, articles)
-    change = learned["change"]
-    say(f"  Next puzzle: {change['what'] if change else 'no playbook change'}")
+    say(f"  Learned: {_change_made(learned)}")
     # Read it back, so a resumed run and an uninterrupted one continue from the same numbers.
     return json.loads((folder / f"round-{number}.json").read_text(encoding="utf-8"))
 
@@ -137,7 +139,7 @@ def log_text(name, rounds, folder):
         reason = json.loads((old / "restart.json").read_text(encoding="utf-8"))["reason"]
         lines += [f"**Restarted from round 1.** An earlier run was discarded: {reason}", ""]
     lines += ["| Round | News date | " + " | ".join(config.MISS_LIMITS)
-              + " | Prediction error | Playbook change |", "|---" * (4 + len(config.MISS_LIMITS)) + "|"]
+              + " | Prediction error | What the creator changed |", "|---" * (4 + len(config.MISS_LIMITS)) + "|"]
     for r in rounds:
         learned = r["learned"]
         lines.append(f"| {r['round']} | {r['news_date']} | "
@@ -151,10 +153,18 @@ def log_text(name, rounds, folder):
 
 
 def _change_made(learned):
-    if learned["change"]:
-        return learned["change"]["what"]
+    moves = _biggest_moves(learned)
+    made = [f"{len(moves)} prediction weights, most of all \"{moves[0][0].replace('_', ' ')}\""] if moves else []
     check = learned["previous_change"]
-    return f"undid: {check['what']}" if check and check["result"] == "undone" else "none"
+    if learned["change"]:
+        made.append(learned["change"]["what"])
+    elif check and check["result"] == "undone":
+        made.append(f"undid: {check['what']}")
+    return "; ".join(made) or "nothing"
+
+
+def _biggest_moves(learned):
+    return sorted(learned["weight_changes"].items(), key=lambda m: -abs(m[1][1] - m[1][0]))
 
 
 def _round_text(r):
@@ -178,7 +188,7 @@ def _round_text(r):
               f"which had a {s['chance']:.0%} chance." for s in learned["surprises"]] or ["- Nothing."]
 
     lines += ["", "**What it learned about difficulty**", ""]
-    moves = sorted(learned["weight_changes"].items(), key=lambda m: -abs(m[1][1] - m[1][0]))
+    moves = _biggest_moves(learned)
     lines += [f"- {name.replace('_', ' ')}: {old:+.2f} to {new:+.2f}" for name, (old, new) in moves[:5]]
     if len(moves) > 5:
         lines.append(f"- {len(moves) - 5} smaller weight changes are in the round file.")
@@ -200,13 +210,16 @@ def _round_text(r):
 
     lines += ["", "**What it changes next, and why**", ""]
     change = learned["change"]
+    if moves:
+        lines.append(f"- It changed {len(moves)} of its {len(r['playbook_after']['weights'])} prediction weights, "
+                     "listed above. The next puzzle is chosen with the new weights.")
     if change:
         lines += [f"- Change: {change['what']}.", f"- Evidence so far: {change['evidence']}.",
                   f"- Reason: {change['why']}",
                   f"- It expects the share of tried clues solved by {change['metric']} to go "
                   f"{change['direction']} from {change['before']}%."]
     else:
-        lines.append(f"- No new change. {learned['note']}")
+        lines.append(f"- {learned['note']}")
 
     lines += ["", "**Every clue: chance before play, then the result**", "",
               "| Answer | Type | " + " | ".join(config.MISS_LIMITS) + " |",
@@ -237,7 +250,7 @@ def _learning_effect(predictions):
                          "on the puzzle it would have chosen without learning.")
     if not lines:
         lines.append("- Its expectations of the three personas have hardly changed.")
-    different = [f"{after} {name} instead of {before}"
+    different = [f"{after} {_one(name) if after == 1 else name} instead of {before}"
                  for name, (before, after) in compared["counts"].items() if after != before]
     if different:
         lines.append(f"- So it chose {', '.join(different)}.")
@@ -246,6 +259,10 @@ def _learning_effect(predictions):
     else:
         lines.append("- It still chose the same clues.")
     return lines
+
+
+def _one(name):
+    return name.replace("clues", "clue").replace("answers", "answer")
 
 
 def _capital(text):
@@ -270,6 +287,15 @@ def open_run(name, folder):
         raise TrainingError('the code changed after official training began. Start over with --restart "why"')
 
 
+def freeze_creator(name, playbook, outputs):
+    """Save a creator for the before/after test. A saved one is never changed."""
+    path = outputs / "creators" / f"{name}.json"
+    record = {"creator": name, "code": code_fingerprint(), "playbook": playbook}
+    if path.exists() and json.loads(path.read_text(encoding="utf-8")) != json.loads(json.dumps(record)):
+        raise TrainingError(f"a different \"{name}\" creator is already frozen")
+    save_run(path, record, [])
+
+
 def discard_run(folder, reason):
     """Set the current run aside, with the reason, so the next one starts from round 1."""
     if not folder.exists():
@@ -290,12 +316,17 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("name", choices=DATES)
     parser.add_argument("--run", action="store_true", help="call Claude (costs money)")
+    parser.add_argument("--freeze-before", action="store_true", help="save the untrained creator")
     parser.add_argument("--restart", metavar="REASON", help="discard the current run")
     args = parser.parse_args()
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     folder = PROJECT / "outputs" / ("rehearsal" if args.name == "rehearsal" else "training")
     dates = [date.fromisoformat(d) for d in DATES[args.name]]
     try:
+        if args.freeze_before:
+            freeze_creator("before", START_PLAYBOOK, PROJECT / "outputs")
+            print("Saved the untrained creator in outputs/creators/before.json")
+            return
         if args.restart:
             discard_run(folder, args.restart)
             print("The old run was set aside. Use --run to begin again from round 1.")
@@ -310,7 +341,9 @@ def main():
         open_run(args.name, folder)
         restarts = len(list(folder.parent.glob(f"{folder.name}-discarded-*")))
         world = RealWorld(args.name + (f" (restart {restarts})" if restarts else ""))
-        run_rounds(args.name, dates, folder, world)
+        rounds = run_rounds(args.name, dates, folder, world)
+        if args.name == "official":
+            freeze_creator("after", rounds[-1]["playbook_after"], PROJECT / "outputs")
         print(f"\nAll rounds are finished. Log: outputs/{folder.name}/log.md\n"
               f"Project total: ${project_total():.4f} of ${config.PROJECT_LIMIT:.2f}.")
     except (AiError, GridError, NewsError, PlayerError, TrainingError) as problem:
