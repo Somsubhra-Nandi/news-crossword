@@ -7,8 +7,6 @@ import math
 
 from crossword import config
 
-VERSION = "start"
-
 # Common-sense round numbers, chosen before any official game. They were not fitted to results,
 # but they were chosen after seeing the player trials.
 # Each input runs from about 0 to 1, so a weight is the most that input can add.
@@ -62,6 +60,9 @@ def closeness(rank):
 
 def chance(weights, inputs, letters_shown, length):
     """The chance of a correct guess with this many of the answer's letters showing."""
-    total = weights["letters_shown"] * letters_shown / length
-    total += sum(weights[name] * value for name, value in inputs.items())
-    return 1 / (1 + math.exp(-total))
+    return squash(weights, {**inputs, "letters_shown": letters_shown / length})
+
+
+def squash(weights, inputs):
+    """Add up every input times its weight, then turn the total into a chance."""
+    return 1 / (1 + math.exp(-sum(weights[name] * value for name, value in inputs.items())))
