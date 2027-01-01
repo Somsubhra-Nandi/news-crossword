@@ -1,5 +1,113 @@
 # News Crossword Engine
 
-Two agents: one turns a day's news into a crossword, the other plays it as three personas.
+An AI **creator** turns one day's news into a 9×9 crossword of 8 words, and an AI **player** solves it as three separate fans: sports, entertainment and current affairs. The goal is for every fan to solve **5 or 6 of the 8 words**. After each day, the creator learns from the real games how hard its clues are, with no human changes.
 
-News articles found through [Free News API](https://freenewsapi.ai/). Every article belongs to its publisher; each puzzle links to the originals.
+**Play it:** download `outputs/crossword.html` and open it in any browser. It needs no keys, no installation and no internet.
+
+**Main result:** on two news days neither version had seen, fans landed on 5-6 in **20 of 30 games after training, up from 15 of 30 before**. This is an early sign, not proof: scores improved on one day and got worse on the other. [Full results](#results)
+
+```text
+ news -> CREATOR -> REFEREE -> PLAYER (3 fans)
+            ^      (keeps the        |
+            |    answers secret)     |
+            +---- real scores -------+
+```
+
+## Try it without keys
+
+**Replay the results:** you need Python 3.11 or newer. Run these in the project folder.
+
+Windows (PowerShell):
+
+```powershell
+python -m venv .venv
+.venv\Scripts\python -m pip install -r requirements.txt
+.venv\Scripts\python -m crossword.show.replay
+```
+
+Mac or Linux:
+
+```bash
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python -m crossword.show.replay
+```
+
+The replay works out the results again from the saved games. To run the tests (3 to 6 minutes, also free), use the same Python with `-m pytest -q`.
+
+## Run it for real
+
+You need two keys: one from [Anthropic](https://platform.claude.com/) (paid) and one from [Free News API](https://freenewsapi.ai/) (the free plan is enough). Use a separate copy of the repository, because this replaces the saved training results.
+
+Windows (PowerShell), after the setup above:
+
+```powershell
+Copy-Item .env.example .env      # then put your two keys in .env
+Remove-Item -Recurse outputs\training, outputs\creators\after.json
+.venv\Scripts\python -m crossword.train official --run
+```
+
+Mac or Linux:
+
+```bash
+cp .env.example .env             # then put your two keys in .env
+rm -r outputs/training outputs/creators/after.json
+.venv/bin/python -m crossword.train official --run
+```
+
+That one command fetches the news, makes the puzzles, plays them and learns, for all five rounds. My run took **32 minutes and cost $1.77**; it stops before passing $2.20. If it is interrupted, the same command carries on. Without `--run` it only shows the plan and cost.
+
+Your scores will differ from mine, because the AI does not answer the same way twice. It also needs the news service to still offer 23 to 27 December 2026.
+
+## Results
+
+### Five learning rounds
+
+Words solved out of 8. Bold is on target. Prediction error is the Brier score: how far the predicted chances were from what happened, so lower is better.
+
+| Round | News date | Sports fan | Entertainment fan | Current affairs fan | Prediction error |
+|---|---|---|---|---|---|
+| 1 | 23 December | 7 | 8 | 7 | 0.118 |
+| 2 | 24 December | 4 | 4 | 4 | 0.142 |
+| 3 | 25 December | **6** | **5** | **5** | 0.102 |
+| 4 | 26 December | **6** | **5** | 7 | 0.122 |
+| 5 | 27 December | 2 | 7 | **5** | 0.124 |
+
+These rounds alone do not show steady improvement: each day has different news, and 6 of the 15 games were on target.
+
+### Before and after training
+
+The untrained and the trained creator each chose a puzzle from the same clues, on days neither had seen. Every fan played each puzzle 5 times. The measures were [written down](docs/design.md) before the results.
+
+| 28 and 29 December (2 of 3 test days) | Before | After | |
+|---|---|---|---|
+| Prediction error, same games | 0.098 | 0.074 | better |
+| Games on 5-6 | 15 of 30 | 20 of 30 | better |
+| Average distance from 5-6, in words | 0.57 | 0.37 | better |
+| - 28 December only | 0.73 | 0.20 | better |
+| - 29 December only | 0.40 | 0.53 | **worse** |
+| All three fans on 5-6 together | 0 of 10 | 2 of 10 | better |
+
+**Limits:** this is an early sign, not proof, because it covers only two days and 22 different answers, the fans are AI players rather than people, and the scores improved on only one of the two days.
+
+The third test day, 2 January 2027, will be added on 3 January.
+
+## Where to find things
+
+| What | Where |
+|---|---|
+| Final puzzles, with each fan's play | `outputs/final/final-1.json` (28 December), `final-2.json` (29 December); `final-3.json` comes on 3 January |
+| Improvement log, one entry per round | `outputs/training/log.md` |
+| Full before/after report | `outputs/evaluation/report.md` |
+| Design, rules and known limits | `docs/design.md` |
+| News fetching | `src/crossword/news.py` |
+| Picking answers, writing and checking clues | `src/crossword/candidates.py`, `clues.py` |
+| Predicting difficulty, choosing the puzzle | `src/crossword/predict.py`, `choose_grid.py`, `grid.py` |
+| The player and the referee | `src/crossword/player.py`, `referee.py` |
+| Learning and the five-round loop | `src/crossword/learn.py`, `train.py` |
+| Before/after test | `src/crossword/evaluation/` |
+| Replay and playable page | `src/crossword/show/` |
+
+To run the official checker on a puzzle: `python starter/check_puzzle.py outputs/final/final-1.json`
+
+News articles were found through [Free News API](https://freenewsapi.ai/). Every article belongs to its publisher. Full articles are not included here; each puzzle links to the originals.
