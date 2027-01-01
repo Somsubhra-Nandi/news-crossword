@@ -127,6 +127,18 @@ th:first-child, td:first-child { text-align: left; }
 .compare td:nth-child(n+2) { white-space: nowrap; padding-left: 6px; }
 .compare .better { color: var(--good); font-weight: 600; }
 .compare .worse { color: var(--bad); font-weight: 600; }
+.curve { display: block; width: 100%; max-width: 480px; margin: 12px 0 4px; }
+.curve text { font: 11px var(--sans); fill: var(--soft); }
+.curve .value { fill: var(--ink); font-weight: 600; }
+.curve .grid { stroke: var(--line); stroke-width: 1; }
+.curve path { fill: none; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.curve circle { stroke: var(--paper); stroke-width: 2; }
+.curve .line0 path { stroke: var(--here); } .curve .line0 circle { fill: var(--here); }
+.curve .line1 path { stroke: #b8560f; } .curve .line1 circle { fill: #b8560f; }
+.curve g .hit-area { fill: transparent; stroke: none; }
+.key { display: inline-block; width: 14px; height: 3px; margin-right: 6px; vertical-align: middle; background: var(--here); }
+.key.line1 { background: #b8560f; }
+.points td { border-bottom: 1px solid var(--line); }
 .limits { border-left: 3px solid var(--ink); padding-left: 14px; }
 
 /* ----- Phones and tablets: the clue and the keyboard stay at the bottom ----- */
@@ -625,6 +637,46 @@ function tableRow(tag, parts) {
   for (const part of parts) { const box = make(tag); box.append(part); tr.append(box); }
   return tr;
 }
+function shape(tag, attributes, text) {  // like make(), for drawings
+  const node = document.createElementNS("http://www.w3.org/2000/svg", tag);
+  for (const [name, value] of Object.entries(attributes)) node.setAttribute(name, value);
+  if (text !== undefined) node.textContent = text;
+  return node;
+}
+function drawCurve({stages, lines}) {
+  const top = Math.ceil(Math.max(...lines.flatMap((l) => l.errors)) / 0.05) * 0.05;  // the scale starts at 0
+  const x = (n) => 50 + n * 54, y = (error) => 160 - error / top * 140;
+  const svg = shape("svg", {class: "curve", viewBox: "0 0 340 185", role: "img",
+    "aria-label": "Prediction error on the test days after each round. The table below has every number."});
+  for (let error = 0; error < top + 0.001; error += 0.05) {
+    svg.append(shape("line", {class: "grid", x1: 32, x2: 334, y1: y(error), y2: y(error)}),
+      shape("text", {x: 26, y: y(error) + 4, "text-anchor": "end"}, error.toFixed(2)));
+  }
+  stages.forEach((stage, n) => svg.append(shape("text", {x: x(n), y: 179, "text-anchor": "middle"}, stage)));
+  lines.forEach((line, i) => {
+    const group = shape("g", {class: `line${i}`});
+    group.append(shape("path", {d: "M" + line.errors.map((e, n) => `${x(n)} ${y(e)}`).join("L")}));
+    line.errors.forEach((e, n) => {
+      const area = shape("circle", {class: "hit-area", cx: x(n), cy: y(e), r: 16});
+      area.append(shape("title", {}, `${line.days}, ${stages[n]}: ${e.toFixed(3)}`));
+      group.append(shape("circle", {cx: x(n), cy: y(e), r: 5}), area);
+      if (lines.length === 1 && (n === 0 || n === stages.length - 1))
+        group.append(shape("text", {class: "value", x: x(n), y: y(e) - 11, "text-anchor": "middle"}, e.toFixed(3)));
+    });
+    svg.append(group);
+  });
+  const table = make("table", "points");
+  table.append(tableRow("th", ["", ...stages.map((s) => s.replace("Round ", "R"))]));
+  const notes = lines.map((line, i) => {
+    const name = make("span");
+    name.append(make("span", `key line${i}`), line.days);
+    table.append(tableRow("td", [name, ...line.errors.map((e) => e.toFixed(3))]));
+    const note = make("p", "note");
+    note.append(make("b", "", `${line.days}, ${line.label}.`), ` ${line.summary}`);
+    return note;
+  });
+  return [svg, table, ...notes];
+}
 function drawStory() {
   const {rows, limits, done, left} = data.compare;
   const rounds = make("table", "rounds"), compare = make("table", "compare");
@@ -651,6 +703,9 @@ function drawStory() {
     make("h2", "", "Before and after"),
     make("p", "", `On ${done}, the untrained and the trained creator each chose a puzzle from the same clues. Every fan played each puzzle five times.${left ? ` ${plural(left, "more test day")} to come.` : ""}`),
     compare,
+    make("h2", "", "The learning curve"),
+    make("p", "", "How well would the creator have predicted the test games if it had stopped learning earlier? Each point scores the same games with what it knew after that round. Lower is better."),
+    ...drawCurve(data.curve),
     make("h2", "", "How sure is this?"),
     make("p", "limits", limits));
 }

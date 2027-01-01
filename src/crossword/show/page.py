@@ -8,6 +8,7 @@ import json
 import sys
 
 from crossword.saved_run import PrivateDataError, private_problem
+from crossword.evaluation.evidence import STAGES
 from crossword.show import saved
 from crossword.show.saved import FANS, FINAL_DATES, MissingResults, day_name
 
@@ -28,6 +29,7 @@ def page_data(outputs=saved.OUTPUTS):
         "fans": [{"id": p, "name": fan.capitalize()} for p, fan in FANS.items()],
         "rounds": [{"round": r["round"], "day": day_name(r["news_date"]), "scores": list(r["scores"].values()),
                     "error": f"{r['error']:.3f}", "lessons": r["lessons"]} for r in saved.training_rounds(outputs)],
+        "curve": {"stages": STAGES, "lines": result["curves"]},  # unrounded, so the page rounds like the replay
         "compare": {"rows": result["rows"], "limits": result["limits"],
                     "done": " and ".join(map(day_name, result["dates"])),
                     "left": result["planned"] - len(result["dates"])},

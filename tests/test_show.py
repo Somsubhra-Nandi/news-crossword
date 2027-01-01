@@ -50,6 +50,18 @@ def test_the_replay_shows_every_round_and_the_comparison():
     assert "not proof" in text
 
 
+def test_the_learning_curve_is_in_the_replay_and_the_page():
+    curves = saved.before_after()["curves"]
+    shown = read_page(page.build())["curve"]
+    assert shown["stages"] == ["Start", "Round 1", "Round 2", "Round 3", "Round 4", "Round 5"]
+    text = replay.replay_text()
+    for curve, line in zip(curves, shown["lines"], strict=True):
+        assert len(curve["errors"]) == 6
+        assert line["errors"] == curve["errors"]  # rounding here could make the page and replay disagree
+        assert curve["label"] in text and curve["summary"] in text
+    assert curves[0]["label"] == "exploratory: checked after seeing the results"
+
+
 def test_the_replay_never_loads_the_ai_library():
     code = "import sys; from crossword.show import replay; replay.replay_text(); sys.exit('anthropic' in sys.modules)"
     assert subprocess.run([sys.executable, "-c", code]).returncode == 0
