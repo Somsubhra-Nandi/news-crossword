@@ -68,10 +68,10 @@ Never violate these rules to obtain better scores.
 | --- | --- |
 | Building and debugging | 20, 21, 22 December 2026 |
 | Official five learning rounds | 23, 24, 25, 26, 27 December 2026 |
-| Final submission puzzles | 28, 29 December 2026 and 2 January 2027 |
-| Not used; stay locked | 30, 31 December 2026 |
+| Final submission puzzles | 28, 29 and 31 December 2026 |
+| Not used; stay locked | 30 December 2026 and 2 January 2027 |
 
-The submission-date assumption is 3 January 2027; therefore, the 2 January puzzle satisfies the day-before-submission requirement.
+The submission date is 1 January 2027; therefore, the 31 December puzzle satisfies the day-before-submission requirement. It was 2 January until the evening of 1 January; the reason is in docs/design.md, "The third date changed".
 
 Today's development corpus and official training corpus are distinct. The final dates remain held out until the creator is frozen. The before/after comparison uses only the three final dates.
 

@@ -34,7 +34,7 @@ Use Free News API (freenewsapi.ai) through a small provider interface so another
 8. Log every API request and the monthly requests left as reported by the API. Stop clearly before exceeding the free plan's 3,000 requests a month, and send at most 2 per second.
 9. The API has no topic for each article. Take the topic from the section in the article URL and skip articles whose section is unclear.
 10. Skip articles whose text is missing or cut off, shopping guides, gift lists and opinion pieces. Remove trailing "Also read" lists and stray characters before checking for cut-off text.
-11. The free plan shows articles 24 hours late, so fetch a day only once it is fully visible. The exception is 2 January 2027: fetch it from 18:00 IST on 3 January and log the latest article time available.
+11. The free plan shows articles 24 hours late, so fetch a day only once it is fully visible. The exception is the last final date, 31 December 2026: fetch it from 18:00 IST on 1 January and log the latest article time available.
 
 Do not use final or extra held-out evaluation dates when developing or debugging the news pipeline.
 
@@ -355,6 +355,18 @@ Written on 1 January 2027, before any news from a final date was fetched. They d
 
 **Deciding on version 2, after 28 and 29 December only.** Training counts as "helped so far" if the prediction error is lower overall and on both dates, and the average distance from 5-6 over all personas is not worse. Anything else counts as "not shown". This only decides whether to look into a version 2. It is not the final result, which needs all three dates.
 
+### The third date changed: 31 December instead of 2 January
+
+Written on the evening of 1 January 2027, before any news from 31 December was fetched. The request log held no request for that day.
+
+- **The change.** The third final date was 2 January 2027. It is now 31 December 2026.
+- **The reason.** Travel on 2 January, so the work is submitted on 1 January. The assignment asks for the day before submission, which is then 31 December.
+- **What was known.** The results of 28 and 29 December were already known. Nothing about 31 December was.
+- **What stays the same.** The creator, player, prompts, weights and settings are still the frozen ones: every file directly in `src/crossword/` is identical to the `official-start` tag. Every measure, the rule for "clearly better", and every extra check planned for 2 January now apply to 31 December unchanged.
+- **The early fetch.** 2 January was allowed to be fetched from 18:00 IST the next day, before the free plan shows the whole day. 31 December now gets that same exception. It is set in `evaluation/run.py`, because `config.py` is part of the frozen code.
+- **The limit.** News is shown 24 hours late, so an evening fetch misses the late evening of 31 December. The run prints the time of the latest article.
+- 31 December is run once. It is not rerun, and nothing is changed, because of its result.
+
 ### Extra checks, added after seeing 28 and 29 December
 
 Written on 1 January 2027, when the results of 28 and 29 December were already known. On those two days they are therefore **exploratory: checked after seeing the results**. They cannot change the verdict or any measure above.
@@ -369,7 +381,7 @@ Code: `src/crossword/evaluation/evidence.py`. It reads saved files only and writ
 
 On 28 and 29 December the trained creator's error was 0.0743 and the two-part rule's 0.0780. That is close, and the rule was better on 28 December (0.0592 against 0.0634). So most of what the creator learned can be said in two facts: whether the fan reads that topic, and whether the headlines give the answer away.
 
-**On 2 January the same checks are repeated unchanged**, on that day alone, whatever they show. That is a fairer test, because they were fixed before its news was seen. It is still only one day.
+**On 31 December the same checks are repeated unchanged**, on that day alone, whatever they show. That is a fairer test, because they were fixed before its news was seen. It is still only one day.
 
 **No other round is ever chosen because of these checks.** The submitted creator is the one after round 5, as frozen before the final dates. On 28 and 29 December the weights after round 4 had a slightly lower error (0.0730 against 0.0743). Switching to them would mean learning from the test. The same goes for a simple rule, even if it wins.
 
