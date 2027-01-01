@@ -1,0 +1,240 @@
+{
+  "puzzle_id": "final-3-2026-12-31",
+  "news_date": "2026-12-31",
+  "grid": [
+    "AMETHI#T#",
+    "###I###A#",
+    "###T#W#R#",
+    "###ADANI#",
+    "LYON#R#F#",
+    "U##I#T#F#",
+    "U##C#H#S#",
+    "S####O###",
+    "##KANGANA"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "AMETHI",
+      "clue": "Which traditional Congress stronghold is often paired with Rae Bareli?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "SP offers Congress 44 seats for 2027 UP polls, but eight come with a catch",
+        "url": "https://www.cnbctv18.com/india/politics/sp-offers-congress-44-seats-for-2027-up-polls-but-eight-come-with-a-catch-20063309.htm",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "TITANIC",
+      "clue": "James Cameron's 1997 blockbuster starring Leonardo DiCaprio and Kate Winslet",
+      "topic": "entertainment",
+      "source": {
+        "title": "Avengers: Doomsday knocks Titanic out of North American box office Top 10",
+        "url": "https://www.cnbctv18.com/entertainment/avengers-doomsday-knocks-titanic-out-of-north-american-box-office-top-10-20063582.htm",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "TARIFFS",
+      "clue": "Hindustan Copper shares snapped a four-day slide after news of which American charges?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Explained - Why Hindustan Copper shares are up 11% on Thursday",
+        "url": "https://www.cnbctv18.com/market/explained-why-hindustan-copper-shares-are-up-11-on-thursday-20063265.htm",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "answer": "WARTHOG",
+      "clue": "A reviewer's rare 'bursts of comic energy' include a chase by which beast?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Jumanji: Open World Review: Game Over!",
+        "url": "https://www.rediff.com/movies/review/jumanji-open-world-movie-review-dwayne-johnson-karen-gillan-return-in-a-tired-sequel/20261231.htm",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 4,
+      "answer": "ADANI",
+      "clue": "Which group did Rahul Gandhi claim was handed tribal land?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Adani Group rejects Congress’ 1.5 lakh acre Adivasi land allegation, gives project-wise explanation",
+        "url": "https://news24online.com/business/adani-group-rejects-congress-1-5-lakh-acre-adivasi-land-allegation-gives-project-wise-explanation/967379/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "LYON",
+      "clue": "Left out against New Zealand, who is still 'in the plans' for India?",
+      "topic": "sports",
+      "source": {
+        "title": "‘This is a pitch for Steve Smith to go to India from me’: Australia coach Andrew McDonald wants the batter to keep on playing",
+        "url": "https://www.hindustantimes.com/cricket/this-is-a-pitch-for-steve-smith-to-go-to-india-from-me-australia-coach-andrew-mcdonald-wants-the-batter-to-keep-on-playing-101798684513805-amp.html",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 1,
+      "answer": "LUUS",
+      "clue": "By surname, who stayed assured after opening partner Tazmin Brits fell early?",
+      "topic": "sports",
+      "source": {
+        "title": "South Africa women bounce back to hand India T20I series defeat",
+        "url": "https://www.rediff.com/cricket/report/south-africa-women-bounce-back-to-hand-india-t20i-series-defeat/20261231.htm",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "KANGANA",
+      "clue": "Which actor hit back at Karan Johar, calling him a 'clown'?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Kangana Ranaut calls Karan Johar a 'clown, sore loser’ over his claim that he refused to cut her nepotism remark from Koffee With Karan",
+        "url": "https://www.hindustantimes.com/entertainment/bollywood/kangana-ranaut-calls-karan-johar-sore-loser-refused-to-cut-nepotism-remark-koffee-with-karan-season-9-101798689356794.html",
+        "published_date": "2026-12-31"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "AMETHI"
+        },
+        {
+          "word": "2D",
+          "guess": "TITANIC"
+        },
+        {
+          "word": "6D",
+          "guess": "LUUS"
+        },
+        {
+          "word": "6A",
+          "guess": "LYON"
+        },
+        {
+          "word": "5A",
+          "guess": "ADANI"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "KANGANA"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "TITANIC"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": "KAPP"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 1
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "AMETHI"
+        },
+        {
+          "word": "2D",
+          "guess": "TITANIC"
+        },
+        {
+          "word": "5A",
+          "guess": "ADANI"
+        },
+        {
+          "word": "3D",
+          "guess": "TARIFFS"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "KANGANA"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": "KAPP"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

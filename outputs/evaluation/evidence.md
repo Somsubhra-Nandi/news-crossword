@@ -85,3 +85,67 @@ Game 1 is the official game, so it leaves out the repeats.
 | 2026-12-28, first games only | 0.0922 | 0.0700 | 1 of 3 | 3 of 3 | 1.00 | 0.00 | 0 of 1 | 1 of 1 |
 | 2026-12-29, all games | 0.1058 | 0.0852 | 9 of 15 | 8 of 15 | 0.40 | 0.53 | 0 of 5 | 0 of 5 |
 | 2026-12-29, first games only | 0.1038 | 0.0837 | 1 of 3 | 2 of 3 | 0.67 | 0.33 | 0 of 1 | 0 of 1 |
+
+## 2026-12-31
+
+**repeat: the checks were fixed before this day's news was seen**
+
+### Prediction error after each round
+
+| Weights | 2026-12-31 |
+|---|---|
+| Start | 0.0903 |
+| Round 1 | 0.0909 |
+| Round 2 | 0.0743 |
+| Round 3 | 0.0714 |
+| Round 4 | 0.0720 |
+| Round 5 | 0.0715 |
+
+### Against simple rules
+
+Prediction error on the same tries, best first. If a simple rule is above the trained creator, the rule predicted better.
+
+| Who predicts | 2026-12-31 |
+|---|---|
+| **The creator after training** | 0.0715 |
+| Own topic and headlines rank | 0.0767 |
+| The creator before training | 0.0903 |
+| Headlines rank only (first or not) | 0.1372 |
+| Own topic only | 0.1661 |
+| One fixed chance | 0.1960 |
+
+### Undoing one learned weight at a time
+
+Each row puts one weight back to its starting value and keeps the others as trained. Weights work together, so the changes do not add up to the whole improvement.
+
+| Weight put back | Start | Trained | Error | Change in error |
+|---|---|---|---|---|
+| own_topic | 2.00 | 2.93 | 0.0830 | worse by 0.0115 |
+| headlines_rank | 1.00 | 1.78 | 0.0776 | worse by 0.0061 |
+| letters_shown | 3.00 | 2.59 | 0.0727 | worse by 0.0012 |
+| no_news_rank | 1.00 | 1.27 | 0.0727 | worse by 0.0011 |
+| always | -1.00 | -1.19 | 0.0723 | worse by 0.0008 |
+| in_headline | 0.50 | 0.70 | 0.0720 | worse by 0.0005 |
+| current_affairs_fan | 0.00 | -0.04 | 0.0717 | worse by 0.0002 |
+| sports_fan | 0.00 | -0.07 | 0.0714 | better by 0.0001 |
+| entertainment_fan | 0.00 | -0.08 | 0.0714 | better by 0.0002 |
+| detail_clue | -0.50 | -0.27 | 0.0711 | better by 0.0004 |
+
+### Where the predictions got better or worse
+
+| Tries | Number | Solved | Before | After | Change in error |
+|---|---|---|---|---|---|
+| First tries | 237 | 73% | 0.0879 | 0.0690 | better by 0.0189 |
+| Retries | 10 | 20% | 0.2029 | 0.1871 | better by 0.0158 |
+| Own topic | 79 | 99% | 0.0545 | 0.0239 | better by 0.0306 |
+| Other topics | 168 | 58% | 0.1081 | 0.0954 | better by 0.0128 |
+| Headlines rank 1 | 119 | 97% | 0.0405 | 0.0281 | better by 0.0124 |
+| Headlines rank 2 or lower, or not guessed | 128 | 47% | 0.1405 | 0.1154 | better by 0.0251 |
+
+### First games only, and each day
+
+Game 1 is the official game, so it leaves out the repeats.
+
+| Games | Error before | after | On 5-6 before | after | Distance before | after | All three on 5-6 before | after |
+|---|---|---|---|---|---|---|---|---|
+| First games only | 0.1072 | 0.0904 | 2 of 3 | 2 of 3 | 0.67 | 1.33 | 0 of 1 | 0 of 1 |

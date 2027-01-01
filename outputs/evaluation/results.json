@@ -1,14 +1,15 @@
 {
  "dates": [
   "2026-12-28",
-  "2026-12-29"
+  "2026-12-29",
+  "2026-12-31"
  ],
  "same_puzzle": [],
  "prediction_error": {
   "all": {
-   "tries": 509,
-   "before": 0.0979,
-   "after": 0.0743
+   "tries": 756,
+   "before": 0.0954,
+   "after": 0.0734
   },
   "by_date": {
    "2026-12-28": {
@@ -20,28 +21,33 @@
     "tries": 255,
     "before": 0.1058,
     "after": 0.0852
+   },
+   "2026-12-31": {
+    "tries": 247,
+    "before": 0.0903,
+    "after": 0.0715
    }
   },
   "by_puzzle": {
    "before": {
-    "tries": 255,
-    "before": 0.094,
-    "after": 0.0745
+    "tries": 380,
+    "before": 0.0927,
+    "after": 0.0738
    },
    "after": {
-    "tries": 254,
-    "before": 0.1018,
-    "after": 0.0741
+    "tries": 376,
+    "before": 0.0981,
+    "after": 0.0729
    }
   }
  },
- "different_clues": 23,
+ "different_clues": 36,
  "targets": {
   "before": {
    "sports_fan": {
-    "games": 10,
-    "on_target": 6,
-    "average_distance": 0.4,
+    "games": 15,
+    "on_target": 7,
+    "average_distance": 0.53,
     "scores": [
      7,
      7,
@@ -52,13 +58,18 @@
      6,
      6,
      6,
-     6
+     6,
+     6,
+     7,
+     7,
+     7,
+     7
     ]
    },
    "entertainment_fan": {
-    "games": 10,
-    "on_target": 6,
-    "average_distance": 0.6,
+    "games": 15,
+    "on_target": 9,
+    "average_distance": 0.67,
     "scores": [
      8,
      7,
@@ -69,13 +80,18 @@
      5,
      5,
      5,
+     6,
+     8,
+     5,
+     6,
+     8,
      6
     ]
    },
    "current_affairs_fan": {
-    "games": 10,
-    "on_target": 3,
-    "average_distance": 0.7,
+    "games": 15,
+    "on_target": 7,
+    "average_distance": 0.53,
     "scores": [
      6,
      6,
@@ -86,13 +102,18 @@
      7,
      7,
      7,
-     7
+     7,
+     6,
+     6,
+     7,
+     6,
+     6
     ]
    },
    "all": {
-    "games": 30,
-    "on_target": 15,
-    "average_distance": 0.57,
+    "games": 45,
+    "on_target": 23,
+    "average_distance": 0.58,
     "scores": [
      7,
      8,
@@ -123,15 +144,30 @@
      7,
      6,
      6,
-     7
+     7,
+     6,
+     8,
+     6,
+     7,
+     5,
+     6,
+     7,
+     6,
+     7,
+     7,
+     8,
+     6,
+     7,
+     6,
+     6
     ]
    }
   },
   "after": {
    "sports_fan": {
-    "games": 10,
-    "on_target": 8,
-    "average_distance": 0.2,
+    "games": 15,
+    "on_target": 13,
+    "average_distance": 0.13,
     "scores": [
      6,
      5,
@@ -142,13 +178,18 @@
      6,
      7,
      6,
-     7
+     7,
+     6,
+     6,
+     6,
+     6,
+     6
     ]
    },
    "entertainment_fan": {
-    "games": 10,
-    "on_target": 8,
-    "average_distance": 0.2,
+    "games": 15,
+    "on_target": 12,
+    "average_distance": 0.4,
     "scores": [
      6,
      7,
@@ -159,13 +200,18 @@
      5,
      6,
      5,
-     5
+     5,
+     1,
+     5,
+     5,
+     5,
+     6
     ]
    },
    "current_affairs_fan": {
-    "games": 10,
-    "on_target": 4,
-    "average_distance": 0.7,
+    "games": 15,
+    "on_target": 9,
+    "average_distance": 0.47,
     "scores": [
      5,
      6,
@@ -176,13 +222,18 @@
      7,
      7,
      7,
-     8
+     8,
+     5,
+     5,
+     5,
+     6,
+     5
     ]
    },
    "all": {
-    "games": 30,
-    "on_target": 20,
-    "average_distance": 0.37,
+    "games": 45,
+    "on_target": 34,
+    "average_distance": 0.33,
     "scores": [
      6,
      6,
@@ -213,7 +264,22 @@
      7,
      7,
      5,
-     8
+     8,
+     6,
+     1,
+     5,
+     6,
+     5,
+     5,
+     6,
+     5,
+     5,
+     6,
+     5,
+     6,
+     6,
+     6,
+     5
     ]
    }
   }
@@ -221,20 +287,20 @@
  "all_three": {
   "before": {
    "hits": 0,
-   "sets": 10
+   "sets": 15
   },
   "after": {
-   "hits": 2,
-   "sets": 10
+   "hits": 6,
+   "sets": 15
   }
  },
  "fake_feedback": {
   "shuffles": 200,
   "real_training_rank": 1,
   "start_rank": 1,
-  "best": 0.1172,
-  "middle": 0.1654,
-  "worst": 0.24
+  "best": 0.1189,
+  "middle": 0.1689,
+  "worst": 0.2442
  },
  "verdict": "clearly better"
 }
