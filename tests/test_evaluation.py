@@ -150,7 +150,7 @@ def test_the_verdict_follows_the_written_rule(overall, dates, rank, expected):
 # ----- Fake feedback, on the saved official training -----
 
 def test_retraining_on_the_real_results_gives_the_frozen_creator():
-    assert measures.retrain(run.training_tries()) == run.frozen_creators()["after"]["weights"]
+    assert measures.same_weights(measures.retrain(run.training_tries()), run.frozen_creators()["after"]["weights"])
 
 
 def test_a_shuffle_only_moves_results_within_a_persona():
@@ -169,7 +169,7 @@ def test_a_shuffle_only_moves_results_within_a_persona():
 def test_the_saved_shuffles_are_complete_and_can_be_made_again():
     saved = run.saved_shuffles(run.OUTPUTS / "evaluation" / "shuffled-weights.json")
     assert len(saved) == 200
-    assert measures.shuffled_weights(7, run.training_tries()) == saved[7]
+    assert measures.same_weights(measures.shuffled_weights(7, run.training_tries()), saved[7])
 
 
 def test_the_ranking_counts_better_shuffles():

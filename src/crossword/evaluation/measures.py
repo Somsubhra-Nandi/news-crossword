@@ -1,4 +1,5 @@
 """The measures written down in docs/design.md before any final result. No AI calls."""
+import math
 import random
 import statistics
 
@@ -8,6 +9,7 @@ from crossword.choose_grid import START_PLAYBOOK
 VERSIONS = ("before", "after")
 SHUFFLES = 200
 BEST_SHARE = 0.05  # "clearly better" needs the real training in this best share of shuffles
+TOLERANCE = 1e-9  # how far a retrained weight may be from the saved one
 
 
 # ----- Fake feedback -----
@@ -19,6 +21,11 @@ def retrain(rounds):
         so_far = so_far + tries
         weights = learn.updated_weights(weights, so_far)
     return weights
+
+
+def same_weights(a, b):
+    """Equal up to a tiny rounding gap, because other computers may round the last digits differently."""
+    return a.keys() == b.keys() and all(math.isclose(a[n], b[n], rel_tol=0, abs_tol=TOLERANCE) for n in a)
 
 
 def shuffled(rounds, seed):

@@ -176,7 +176,7 @@ def training_tries(outputs=OUTPUTS):
 def make_shuffles(creators, path):
     """Train on every shuffle once and save the weights, before any final date is seen."""
     rounds = training_tries()
-    if measures.retrain(rounds) != creators["after"]["weights"]:
+    if not measures.same_weights(measures.retrain(rounds), creators["after"]["weights"]):
         raise TrainingError("retraining on the real results did not give the frozen weights")
     with ProcessPoolExecutor() as pool:
         weights = list(pool.map(partial(measures.shuffled_weights, rounds=rounds), range(measures.SHUFFLES)))
