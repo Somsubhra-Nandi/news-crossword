@@ -6,7 +6,7 @@ An AI **creator** turns one day's news into a 9×9 crossword of 8 words, and an 
 
 **Puzzle files to review:** they are in [`submission/`](submission/), one JSON file per day, with each fan's play.
 
-**Main result:** on two news days neither version had seen, fans landed on 5-6 in **20 of 30 games after training, up from 15 of 30 before**. This is an early sign, not proof: scores improved on one day and got worse on the other. [Full results](#results)
+**Main result:** on three news days neither version had seen, fans landed on 5-6 in **34 of 45 games after training, up from 23 of 45 before**. This is a small test, not proof: scores got closer to the target on 28 and 31 December and further from it on 29 December. [Full results](#results)
 
 ```text
  news -> CREATOR -> REFEREE -> PLAYER (3 fans)
@@ -81,39 +81,48 @@ These rounds alone do not show steady improvement: each day has different news, 
 
 The untrained and the trained creator each chose a puzzle from the same clues, on days neither had seen. Every fan played each puzzle 5 times. The measures were [written down](docs/design.md) before the results.
 
-| 28 and 29 December (2 of 3 test days) | Before | After | |
+**The trained creator predicted clearly better than the untrained one.** That is the report's verdict, under a rule [fixed before any test day was fetched](docs/design.md).
+
+| 28, 29 and 31 December (all 3 test days) | Before | After | |
 |---|---|---|---|
-| Prediction error, same games | 0.098 | 0.074 | better |
-| Games on 5-6 | 15 of 30 | 20 of 30 | better |
-| Average distance from 5-6, in words | 0.57 | 0.37 | better |
+| Prediction error, same games | 0.095 | 0.073 | better |
+| Games on 5-6 | 23 of 45 | 34 of 45 | better |
+| Average distance from 5-6, in words | 0.58 | 0.33 | better |
 | - 28 December only | 0.73 | 0.20 | better |
 | - 29 December only | 0.40 | 0.53 | **worse** |
-| All three fans on 5-6 together | 0 of 10 | 2 of 10 | better |
+| - 31 December only | 0.60 | 0.27 | better |
+| All three fans on 5-6 together | 0 of 15 | 6 of 15 | better |
+
+Prediction error was lower on each of the three days. Two results to read with care:
+
+- On 31 December the entertainment fan solved only **1 of 8** in the official game, the one in `submission/final-3.json`, and gave up after four misses in a row. In the four repeats it solved 5, 5, 5 and 6. Counting only that day's official games, the trained creator was further from the target than the untrained one (1.33 words against 0.67).
+- Real training beat all 200 trainings on shuffled results, but so did the untrained creator, so that test is weak evidence.
 
 ### Learning curve
 
-*Exploratory: checked after seeing the results.* This scores the same 28 and 29 December games with the weights saved after each training round. Lower is better.
+This scores the same test games with the weights saved after each training round. Lower is better. The checks were written after the results of 28 and 29 December were known, so they are *exploratory* there. They were fixed before the news of 31 December was seen, and repeated on it unchanged.
 
-| Weights | Start | Round 1 | Round 2 | Round 3 | Round 4 | Round 5 |
+| Prediction error | Start | Round 1 | Round 2 | Round 3 | Round 4 | Round 5 |
 |---|---|---|---|---|---|---|
-| Prediction error | 0.098 | 0.085 | 0.079 | 0.077 | 0.073 | 0.074 |
+| 28 and 29 December (*exploratory: checked after seeing the results*) | 0.098 | 0.085 | 0.079 | 0.077 | 0.073 | 0.074 |
+| 31 December (*repeat: the checks were fixed before this day's news was seen*) | 0.090 | 0.091 | 0.074 | 0.071 | 0.072 | 0.072 |
 
-- Most of the gain came early, and round 5 was slightly worse than round 4. The final creator is still round 5's: picking another round now would mean learning from the test.
-- Two learned weights matter most: having read the full article, and being guessable from headlines. Undoing either one raises the error by about 0.01. Undoing the learned starting point would lower it slightly (by 0.001).
-- A simple rule is almost as good. Knowing only whether the fan reads that topic and whether the headlines give the answer away, fitted on the same five training rounds, gives 0.078 against the trained creator's 0.074. The rule was better on 28 December and worse on 29 December.
-- Retries improved least (0.232 to 0.226, only 29 tries).
+- Most of the gain came by round 3, and the last two rounds added little or nothing. The lowest error was after round 4 on the first two days and after round 3 on 31 December. The final creator is still round 5's: picking another round now would mean learning from the test.
+- Two learned weights matter most: having read the full article, and being guessable from headlines. Undoing either one raises the error by about 0.01 on the first two days, and by 0.012 and 0.006 on 31 December.
+- A simple rule is almost as good. Knowing only whether the fan reads that topic and whether the headlines give the answer away, fitted on the same five training rounds, gives 0.078 against the trained creator's 0.074 on the first two days, and 0.077 against 0.072 on 31 December. The rule was better on 28 December and worse on the other two days.
+- Retries are still predicted worst (0.232 to 0.226 on the first two days, 0.203 to 0.187 on 31 December), with only 39 tries in all.
 
-The same checks will be repeated unchanged on 31 December. [All the extra checks](outputs/evaluation/evidence.md)
+[All the extra checks](outputs/evaluation/evidence.md)
 
-**Limits:** this is an early sign, not proof, because it covers only two days and 22 different answers, the fans are AI players rather than people, and the scores improved on only one of the two days.
+**Limits:** this is a small test, not proof, because it covers only 3 news days and 35 different answers, and the fans are AI players, not people. On 29 December the trained creator's scores were further from the target.
 
-The third test day is 31 December. It replaced 2 January because of travel, [before any of its news was fetched](docs/design.md).
+The third test day was changed from 2 January to 31 December because of travel, [before any of its news was fetched](docs/design.md). The free news plan shows articles 24 hours late, so that puzzle uses news up to 19:34 IST, not the whole day. The run stopped once on a false alarm in the check for API keys and then carried on; no game was played twice.
 
 ## Where to find things
 
 | What | Where |
 |---|---|
-| **Puzzle files to review**, with each fan's play | `submission/final-1.json` (28 December), `final-2.json` (29 December); `final-3.json` (31 December) comes next |
+| **Puzzle files to review**, with each fan's play | `submission/final-1.json` (28 December), `final-2.json` (29 December), `final-3.json` (31 December) |
 | Improvement log, one entry per round | `outputs/training/log.md` |
 | Full before/after report | `outputs/evaluation/report.md` |
 | Extra checks, including the learning curve | `outputs/evaluation/evidence.md` |
