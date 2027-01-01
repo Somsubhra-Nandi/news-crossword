@@ -18,17 +18,55 @@ from crossword.show.saved import FANS, FINAL_DATES, MissingResults, day_name
 TEMPLATE = saved.Path(__file__).with_name("page.html")
 PAGE = saved.OUTPUTS / "crossword.html"
 COMING = "Coming soon"
+DATA = saved.OUTPUTS.parent / "data"  # private: holds the full clue sets
+SECOND_CLUES = "second-clues.json"
+
+
+def save_second_clues(outputs=saved.OUTPUTS, data_dir=DATA):
+    """Copies the unused clue of each final word out of the private clue sets, for "Another clue".
+
+    Only the clue text is copied. A date without a saved clue set keeps what was copied before.
+    """
+    path = outputs / "final" / SECOND_CLUES
+    found = saved.read(path) if path.exists() else {}
+    for number, news_date in enumerate(FINAL_DATES, start=1):
+        puzzle, clue_set = outputs / "final" / f"final-{number}.json", data_dir / news_date / "clues.json"
+        if puzzle.exists() and clue_set.exists():
+            found[news_date] = second_clues(saved.read(puzzle)["words"], saved.read(clue_set)["clues"])
+    text = json.dumps(found, indent=1, ensure_ascii=False) + "\n"
+    problem = private_problem(text)
+    if problem:
+        raise PrivateDataError(f"not saved: the second clues contain {problem}")
+    path.write_text(text, encoding="utf-8", newline="\n")
+
+
+def second_clues(words, clues):
+    """{word id: its other clue}. Left out: clues that failed a check, and clues naming another answer.
+
+    "A solver without any news guessed it" is no fault here, because an easy clue is a good hint.
+    """
+    found = {}
+    for word in words:
+        for clue in clues:
+            letters = "".join(c for c in clue["clue"].upper() if c.isalpha())
+            if (clue["answer"] == word["answer"] and clue["clue"] != word["clue"]
+                    and set(clue["problems"]) <= {"no_news"}
+                    and not any(w["answer"] in letters for w in words)):
+                found[word["id"]] = clue["clue"]
+    return found
 
 
 def page_data(outputs=saved.OUTPUTS):
     puzzles = []
+    second = outputs / "final" / SECOND_CLUES
+    second = saved.read(second) if second.exists() else {}
     for number, news_date in enumerate(FINAL_DATES, start=1):
         path = outputs / "final" / f"final-{number}.json"
         entry = {"day": day_name(news_date), "date": day_name(news_date, year=True)}
         if path.exists():
             games = [g for g in saved.read(outputs / "evaluation" / f"{news_date}.json")["games"]
                      if g["puzzle"] == "after" and g["number"] == 1]  # the official games
-            puzzles.append({**entry, **puzzle_data(saved.read(path), games)})
+            puzzles.append({**entry, **puzzle_data(saved.read(path), games, second.get(news_date))})
         else:
             puzzles.append({**entry, "coming": COMING})
     result = saved.before_after(outputs)
@@ -65,10 +103,11 @@ def changed_data(outputs):
     return changed
 
 
-def puzzle_data(puzzle, games):
+def puzzle_data(puzzle, games, second=None):
     """The puzzle for the page. Everything that gives answers away goes into "sealed".
 
     games: our own fuller record of the same plays, with the AI's reasons and why each game stopped.
+    second: {word id: another clue}, for the words that have one.
     """
     words = puzzle["words"]
     fans = {}
@@ -85,7 +124,8 @@ def puzzle_data(puzzle, games):
             "stopped": record["stop_reason"],
         }
     hidden = {"answers": {w["id"]: w["answer"] for w in words}, "fans": fans,
-              "news": {w["id"]: {"title": w["source"]["title"], "url": w["source"]["url"]} for w in words}}
+              "news": {w["id"]: {"title": w["source"]["title"], "url": w["source"]["url"]} for w in words},
+              "second": second or {}}
     problem = private_problem(json.dumps(hidden, ensure_ascii=False))
     if problem:
         raise PrivateDataError(f"not built: {puzzle['puzzle_id']} contains {problem}")
@@ -110,6 +150,7 @@ def build(outputs=saved.OUTPUTS):
 
 def main():
     try:
+        save_second_clues()
         PAGE.write_text(build(), encoding="utf-8", newline="\n")
     except (MissingResults, PrivateDataError) as problem:
         sys.exit(f"Stopped: {problem}")

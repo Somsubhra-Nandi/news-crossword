@@ -209,6 +209,46 @@ def test_a_missing_puzzle_says_coming_and_a_new_one_appears(outputs):
     assert "coming" not in page.page_data(outputs)["puzzles"][2]
 
 
+def test_every_second_clue_is_a_sound_one():
+    words = [{"id": "1A", "answer": "ROOT", "clue": "used"}, {"id": "2D", "answer": "LEACH", "clue": "used"},
+             {"id": "3A", "answer": "WHIP", "clue": "used"}, {"id": "4D", "answer": "GST", "clue": "used"}]
+    def clue(answer, text, *problems):
+        return {"answer": answer, "clue": text, "problems": dict.fromkeys(problems, "why")}
+    assert page.second_clues(words, [
+        clue("ROOT", "used"), clue("ROOT", "easy but true", "no_news"),
+        clue("LEACH", "used"), clue("LEACH", "not in the article", "facts"),
+        clue("WHIP", "used"), clue("WHIP", "Said by Root"),  # would give 1A away
+        clue("GST", "used"),
+    ]) == {"1A": "easy but true"}
+
+
+def test_second_clues_are_copied_and_kept_without_the_private_clue_sets(outputs, tmp_path):
+    path = outputs / "final" / page.SECOND_CLUES
+    before = saved.read(path)
+    page.save_second_clues(outputs, tmp_path / "no-data")
+    assert saved.read(path) == before
+    word = saved.read(outputs / "final" / "final-1.json")["words"][0]
+    folder = tmp_path / "data" / "2026-12-28"
+    folder.mkdir(parents=True)
+    (folder / "clues.json").write_text(json.dumps(
+        {"clues": [{"answer": word["answer"], "clue": "A new one", "problems": {}}]}), encoding="utf-8")
+    page.save_second_clues(outputs, tmp_path / "data")
+    assert saved.read(path) == {**before, "2026-12-28": {word["id"]: "A new one"}}
+    assert unseal(page.page_data(outputs)["puzzles"][0])["second"] == {word["id"]: "A new one"}
+
+
+def test_second_clues_are_sealed_and_do_not_contain_their_answer():
+    text = page.build()
+    for puzzle in read_page(text)["puzzles"]:
+        if "coming" in puzzle:
+            continue
+        hidden = unseal(puzzle)
+        assert hidden["second"]
+        for word, clue in hidden["second"].items():
+            assert clue not in json.dumps(puzzle["words"], ensure_ascii=False)
+            assert hidden["answers"][word] not in "".join(c for c in clue.upper() if c.isalpha())
+
+
 def test_text_from_the_news_cannot_break_the_page(outputs):
     path = outputs / "final" / "final-1.json"
     puzzle = saved.read(path)

@@ -55,6 +55,7 @@ h1 { font-size: 21px; letter-spacing: -.01em; white-space: nowrap; }
 .actions { display: flex; gap: 8px; justify-content: center; margin: 12px auto; }
 .actions button, .plain { min-height: 44px; padding: 0 16px; border: 1px solid var(--line); border-radius: 6px; font-size: 15px; background: #fff; }
 .actions button:hover, .plain:hover { border-color: var(--ink); }
+.actions button { white-space: nowrap; }
 .holder { position: relative; }
 .menu { position: absolute; z-index: 15; bottom: 48px; left: 0; width: 168px; background: #fff; border: 1px solid var(--ink); border-radius: 6px; padding: 4px; box-shadow: 0 8px 24px #16191d2e; }
 .actions .menu button { display: block; width: 100%; text-align: left; border: 0; padding: 0 12px; }
@@ -64,6 +65,7 @@ h1 { font-size: 21px; letter-spacing: -.01em; white-space: nowrap; }
 .bar { display: flex; align-items: center; background: var(--word); border-radius: 6px; min-height: 56px; }
 .bar button { min-width: 44px; align-self: stretch; font-size: 24px; line-height: 1; }
 .bar .now { flex: 1; min-width: 0; min-height: 52px; padding: 5px 0; text-align: left; font-size: 16px; line-height: 1.3; }
+.extra { display: block; margin-top: 3px; }
 .bar b { margin-right: 6px; white-space: nowrap; }
 .keys { display: none; user-select: none; -webkit-user-select: none; }
 .keys div { display: flex; justify-content: center; gap: 5px; margin-top: 6px; }
@@ -104,6 +106,9 @@ dialog button { flex: 1; white-space: nowrap; }
 .row.top { font-size: 12px; color: var(--soft); padding: 4px 0; border-color: var(--ink); text-align: center; }
 .row b { overflow-wrap: anywhere; }
 .row b small { color: var(--soft); font-weight: 400; margin-right: 6px; }
+.row b a, .row b em { display: block; font: 400 14px/1.4 var(--sans); }
+.row b a { padding: 5px 0; }
+.row b em { color: var(--soft); }
 .row p { grid-column: 1 / -1; margin: 3px 0 0; font-size: 15px; line-height: 1.4; }
 .row a { color: var(--here); }
 .mark { text-align: center; font-size: 18px; font-weight: 700; color: var(--good); }
@@ -203,6 +208,8 @@ th:first-child, td:first-child { text-align: left; }
 @media (max-width: 719px) {  /* three tabs need their own line */
   header .wrap { display: block; }
   h1 { padding-top: 8px; }
+  .actions { gap: 6px; }
+  .actions > button, .holder > button { padding: 0 9px; }
   .tabs { height: 38px; justify-content: space-between; max-width: 400px; }
 }
 @media (min-width: 720px) {
@@ -254,6 +261,7 @@ th:first-child, td:first-child { text-align: left; }
           <div class="menu" id="check" hidden><button data-do="check-word">This word</button><button data-do="check-all">Whole puzzle</button></div></div>
         <div class="holder"><button data-menu="reveal" aria-expanded="false">Reveal</button>
           <div class="menu" id="reveal" hidden><button data-do="reveal-letter">This letter</button><button data-do="reveal-word">This word</button></div></div>
+        <button id="another" data-do="another-clue" title="The word will not count towards your score">Another clue</button>
         <button data-do="give-up">Give up</button>
       </div>
     </div>
@@ -324,8 +332,8 @@ function open(next) {
     }
   }
   words.sort((a, b) => a.down - b.down || parseInt(a.id, 10) - parseInt(b.id, 10));  // the order of the clue list
-  // sure: checked and right. shown: revealed. helped: words with a reveal. done: words solved alone, once finished.
-  const fresh = {letters: {}, sure: {}, shown: {}, wrong: {}, helped: [], checks: 0, done: null};
+  // sure: checked and right. shown: revealed. helped: words with a reveal. hinted: words with another clue. done: words solved alone, once finished.
+  const fresh = {letters: {}, sure: {}, shown: {}, wrong: {}, helped: [], hinted: [], checks: 0, done: null};
   state = {...fresh, ...load(puzzle.id)};
   word = words.find((w) => !isFull(w)) || words[0];
   at = word.cells[0];
@@ -335,7 +343,8 @@ function open(next) {
 
 const isFull = (w) => w.cells.every((c) => state.letters[c.key]);
 const isRight = (w) => w.cells.every((c) => state.letters[c.key] === c.answer);
-const solvedAlone = () => words.filter((w) => isRight(w) && !state.helped.includes(w.id)).map((w) => w.id);
+const withHint = (w) => isRight(w) && state.hinted.includes(w.id) && !state.helped.includes(w.id);
+const solvedAlone = () => words.filter((w) => isRight(w) && !state.helped.includes(w.id) && !state.hinted.includes(w.id)).map((w) => w.id);
 
 // ----- Drawing -----
 function drawDays() {
@@ -378,7 +387,8 @@ function drawClues() {
     const box = make("div"), list = make("ol");
     for (const w of words.filter((some) => some.down === down)) {
       const item = make("li"), button = make("button");
-      button.append(make("b", "", parseInt(w.id, 10)), make("span", "", `${w.clue} (${w.length})`));
+      w.text = make("span");
+      button.append(make("b", "", parseInt(w.id, 10)), w.text);
       button.onclick = () => { scrollTo({top: 0}); choose(w); };
       item.append(button);
       w.item = item;
@@ -399,6 +409,12 @@ function fit() {  // the biggest squares that fit next to the clue and the keybo
   document.documentElement.style.setProperty("--cell", Math.floor(size) + "px");
 }
 
+function clueText(w) {  // the clue, and under it the second one if the player asked for it
+  const text = [`${w.clue} (${w.length})`];
+  if (state.hinted.includes(w.id)) text.push(make("span", "extra", `Or: ${secret.second[w.id]}`));
+  return text;
+}
+
 function refresh() {
   const over = !!state.done;
   document.body.classList.toggle("playing", !over);
@@ -413,8 +429,12 @@ function refresh() {
     const names = cell.words.map((w) => `${parseInt(w.id, 10)} ${w.down ? "down" : "across"}`).join(" and ");
     cell.node.setAttribute("aria-label", `${names}, ${over ? cell.answer : letter || "empty"}${wrong ? ", wrong" : ""}`);
   }
-  for (const w of words) w.item.className = [w === word && "current", isFull(w) && "full"].filter(Boolean).join(" ");
-  $("#now").replaceChildren(make("b", "", `${parseInt(word.id, 10)} ${word.down ? "Down" : "Across"}`), `${word.clue} (${word.length})`);
+  for (const w of words) {
+    w.item.className = [w === word && "current", isFull(w) && "full"].filter(Boolean).join(" ");
+    w.text.replaceChildren(...clueText(w));
+  }
+  $("#another").hidden = !secret.second[word.id] || state.hinted.includes(word.id);
+  $("#now").replaceChildren(make("b", "", `${parseInt(word.id, 10)} ${word.down ? "Down" : "Across"}`), ...clueText(word));
 }
 
 // ----- Moving -----
@@ -511,6 +531,12 @@ function reveal(some) {
   at = word.cells.find((c) => !state.letters[c.key]) || at;
   changed();
 }
+function anotherClue() {
+  if (word.cells.every(fixed)) { say("You already know that is right."); return; }
+  state.hinted.push(word.id);
+  save(); moved();
+  say("Here is another clue. This word no longer counts towards your score.");
+}
 function finish() {
   state.done = solvedAlone();
   save(); drawDays(); refresh(); fit(); drawResults();
@@ -519,9 +545,10 @@ function finish() {
 }
 
 function resultText() {
-  const marks = words.map((w) => `${w.id} ${state.done.includes(w.id) ? "\u2705" : state.helped.includes(w.id) ? "\uD83D\uDCA1" : "\u274C"}`);
+  const marks = words.map((w) => `${w.id} ${state.done.includes(w.id) ? "\u2705" : state.helped.includes(w.id) || withHint(w) ? "\uD83D\uDCA1" : "\u274C"}`);
   const help = [state.checks && plural(state.checks, "check"),
-    state.helped.length && `${plural(state.helped.length, "word")} with a reveal`].filter(Boolean);
+    state.helped.length && `${plural(state.helped.length, "word")} with a reveal`,
+    words.some(withHint) && `${plural(words.filter(withHint).length, "word")} with a hint`].filter(Boolean);
   return [`News Crossword, ${puzzle.date}`,
     `I solved ${state.done.length} of ${words.length} (${help.join(", ") || "no help used"})`,
     marks.slice(0, 4).join("  "), marks.slice(4).join("  ")].join("\n");
@@ -573,7 +600,8 @@ function drawResults() {
     const row = make("div", "row"), name = make("b", "", secret.answers[w.id]);
     name.prepend(make("small", "", w.id));
     row.append(name, state.done.includes(w.id) ? mark("yes", "You solved it")
-      : state.helped.includes(w.id) ? mark("help", "You used a reveal") : mark("no", "You missed it"));
+      : state.helped.includes(w.id) ? mark("help", "You used a reveal")
+      : withHint(w) ? mark("help", "You solved it with a hint") : mark("no", "You missed it"));
     for (const fan of data.fans) {
       const {solved, tried} = secret.fans[fan.id];
       row.append(solved.includes(w.id) ? mark("yes", `${fan.name} solved it`)
@@ -585,6 +613,13 @@ function drawResults() {
     link.rel = "noopener noreferrer";
     source.append(link);
     row.append(make("p", "", w.clue), source);
+    if (withHint(w)) name.append(make("em", "", "with a hint"));
+    else if (!state.done.includes(w.id)) {  // missed or revealed
+      const story = link.cloneNode();
+      story.textContent = "Read the story";
+      story.setAttribute("aria-label", `Read the story: ${news.title}`);
+      name.append(story);
+    }
     table.append(row);
   }
 
@@ -598,8 +633,8 @@ function drawResults() {
     make("h2", "", `You solved ${mine} of ${words.length}`), score,
     make("p", "", beaten ? `You beat ${beaten === 3 ? "all 3" : `${beaten} of the 3`} AI fans.` : "None of the 3 AI fans scored lower than you."),
     share, make("h3", "", "Word by word"), table,
-    make("p", "note", "\u2713 solved \u00A0 \u2717 missed \u00A0 \u25D0 used a reveal \u00A0 \u2013 not tried"),
-    make("p", "note", "Each AI fan read every story on its own topic that day, and only the headlines of the rest. Words where you used a reveal do not count towards your score."),
+    make("p", "note", "\u2713 solved \u00A0 \u2717 missed \u00A0 \u25D0 used a reveal or a hint \u00A0 \u2013 not tried"),
+    make("p", "note", "Each AI fan read every story on its own topic that day, and only the headlines of the rest. Words where you used a reveal or another clue do not count towards your score."),
     again);
   $("#results").hidden = false;
 }
@@ -630,7 +665,7 @@ for (const button of document.querySelectorAll("[data-menu]")) {
 document.addEventListener("click", (event) => { if (!event.target.closest(".holder")) closeMenus(); });
 const jobs = {
   "check-word": () => check(word.cells), "check-all": () => check([...cells.values()]),
-  "reveal-letter": () => reveal([at]), "reveal-word": () => reveal(word.cells),
+  "reveal-letter": () => reveal([at]), "reveal-word": () => reveal(word.cells), "another-clue": anotherClue,
   "give-up": () => {
     $("dialog p").textContent = `This ends the puzzle. Your score will be ${solvedAlone().length} of ${words.length}.`;
     $("dialog").showModal();
