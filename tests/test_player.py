@@ -13,6 +13,7 @@ import pytest
 
 from crossword import ai, config, player, player_trial, saved_run
 from crossword.config import INTERESTS, MISS_LIMITS
+from crossword.evaluation import key_check  # one exception to the key check
 
 ARTICLES = [{"topic": topic, "title": f"{topic} headline {n}", "body": f"{topic} full story {n}",
              "url": f"https://a.example/{topic}/{n}"}

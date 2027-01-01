@@ -6,7 +6,7 @@ from types import SimpleNamespace as Obj
 
 import pytest
 
-from crossword import ai, config, learn, train
+from crossword import ai, config, learn, saved_run, train
 from crossword.choose_grid import START_PLAYBOOK
 from crossword.evaluation import measures, run
 from crossword.evaluation.report import days_that_got_worse, report_text
@@ -250,6 +250,16 @@ def test_31_december_can_be_fetched_on_the_evening_of_1_january():
         check_date_allowed(date(2026, 12, 31), final_evaluation=True, now=evening - timedelta(minutes=1))
     with pytest.raises(LockedDateError):
         check_date_allowed(date(2026, 12, 31), now=evening)
+
+
+@pytest.mark.parametrize("text, problem", [
+    ("the flag bearer of nepotism", None), ("Flag bearer named", None),
+    ("the standard bearer of hope", "an API key"), ("a pallbearer said", "an API key"),
+    ("unflag bearer x", "an API key"), ("Authorization: Bearer abc123", "an API key"),
+    ("flag bearer, then Bearer abc123", "an API key"), ("flag bearer sk-ant-abc", "an API key"),
+    ("flag bearer API_KEY", "an API key")])
+def test_only_the_phrase_flag_bearer_passes_the_key_check(text, problem):
+    assert saved_run.private_problem(text) == problem
 
 
 def test_all_final_dates_share_one_spending_cap(monkeypatch):

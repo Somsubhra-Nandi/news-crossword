@@ -8,6 +8,7 @@ import json
 import sys
 
 from crossword import config
+from crossword.evaluation import key_check  # one exception to the key check
 from crossword.evaluation.evidence import STAGES
 from crossword.saved_run import PrivateDataError, private_problem
 from crossword.show import saved

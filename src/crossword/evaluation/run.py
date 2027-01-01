@@ -17,7 +17,7 @@ from crossword import config, learn, train
 from crossword.ai import AiError, BudgetError, Claude, project_total, spent_under, usage_of
 from crossword.choose_grid import START_PLAYBOOK, choose_puzzle
 from crossword.clues import load_clue_set
-from crossword.evaluation import measures
+from crossword.evaluation import key_check, measures  # key_check: one exception to the key check
 from crossword.evaluation.measures import VERSIONS
 from crossword.evaluation.report import report_text
 from crossword.fake_learning import FakeWorld

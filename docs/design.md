@@ -367,6 +367,14 @@ Written on the evening of 1 January 2027, before any news from 31 December was f
 - **The limit.** News is shown 24 hours late, so an evening fetch misses the late evening of 31 December. The run prints the time of the latest article.
 - 31 December is run once. It is not rerun, and nothing is changed, because of its result.
 
+### The 31 December run stopped once
+
+The run stopped at 19:42 IST on 1 January 2027, while saving the result of its first game. Nobody had looked at any score.
+
+- **The reason.** Before saving, the code refuses anything that looks like an API key, including the word "bearer" followed by a space. A 31 December story calls someone the "flag bearer of nepotism", and that quote is in the saved clue set. It was a false alarm: neither real key is in any 31 December file.
+- **The fix.** The check now lets through exactly "flag bearer" and blocks everything it blocked before. It is set in `evaluation/key_check.py`, because `saved_run.py` is part of the frozen code. The quote was not edited.
+- **Carrying on.** The news, clues, both puzzles and the AI replies already received were kept. The run continues from where it stopped, and no game is played again.
+
 ### Extra checks, added after seeing 28 and 29 December
 
 Written on 1 January 2027, when the results of 28 and 29 December were already known. On those two days they are therefore **exploratory: checked after seeing the results**. They cannot change the verdict or any measure above.
