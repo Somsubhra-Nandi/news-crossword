@@ -12,7 +12,7 @@ import pytest
 from crossword import config
 from crossword.evaluation import run
 from crossword.saved_run import private_problem
-from crossword.show import page, replay, saved
+from crossword.show import changed, page, replay, saved
 
 
 @pytest.fixture(autouse=True)
@@ -114,7 +114,8 @@ def test_the_page_is_one_file_that_loads_nothing():
 
 def test_answers_and_news_are_not_readable_in_the_page():
     text = page.build()
-    for puzzle in read_page(text)["puzzles"]:
+    data = read_page(text)
+    for puzzle in [*data["puzzles"], *data["training"], *data["changed"]["puzzles"].values()]:
         if "coming" in puzzle:
             continue
         hidden = unseal(puzzle)
@@ -136,12 +137,75 @@ def test_the_page_holds_the_official_puzzles_and_plays():
             assert fan["score"] == len(fan["solved"]) == play["words_solved"]
 
 
+def test_the_agents_replay_holds_every_official_game():
+    """Each game's real guesses, in order, with the recorded reasons, miss limit and stop reason."""
+    data = read_page(page.build())
+    files = [saved.OUTPUTS / "final" / f"final-{n}.json" for n, p in enumerate(data["puzzles"], 1) if "coming" not in p]
+    files += [saved.OUTPUTS / "training" / f"puzzle-{n}.json" for n in range(1, 6)]
+    shown = [p for p in data["puzzles"] if "coming" not in p] + data["training"]
+    gave_up = 0
+    for path, puzzle in zip(files, shown, strict=True):
+        for play in saved.read(path)["plays"]:
+            fan = unseal(puzzle)["fans"][play["persona"]]
+            assert [a[:2] for a in fan["attempts"]] == [[a["word"], a["guess"]] for a in play["attempts"]]
+            assert (fan["stopped"] == "miss limit reached") == play["gave_up"]
+            assert fan["stopped"] in ("miss limit reached", "all solved", "no clue left to try")
+            gave_up += play["gave_up"]
+    assert gave_up  # at least one game shows giving up
+    assert {f["id"]: f["limit"] for f in data["fans"]} == config.MISS_LIMITS
+
+
+def test_only_recorded_reasons_are_shown():
+    games = saved.read(saved.OUTPUTS / "training" / "round-5.json")["games"]
+    shown = unseal(read_page(page.build())["training"][4])["fans"]
+    for game in games:
+        assert [a[2:] for a in shown[game["persona"]]["attempts"]] == [[a["reason"], a["answers"]] for a in game["attempts"]]
+
+
+def test_a_record_that_does_not_match_the_play_is_refused(outputs):
+    path = outputs / "training" / "round-5.json"
+    record = saved.read(path)
+    record["games"][0]["attempts"][0]["guess"] = "INVENTED"
+    path.write_text(json.dumps(record), encoding="utf-8")
+    with pytest.raises(saved.MissingResults, match="does not match the plays"):
+        page.build(outputs)
+
+
+def test_29_december_is_explained_from_the_saved_games():
+    day = saved.read(saved.OUTPUTS / "evaluation" / "2026-12-29.json")
+    assert day["puzzles"]["before"]["grid"] == day["puzzles"]["after"]["grid"]
+    told = changed.almost_the_same()
+    assert told["same"] == "The grid, all 8 answers and 6 of the 8 clues." and len(told["different"]) == 2
+    solved = {v: [g["words_solved"] for g in day["games"] if g["puzzle"] == v] for v in ("before", "after")}
+    assert f"{sum(solved['before'])} words" in told["why"][0] and f"and {sum(solved['after'])} in" in told["why"][0]
+    assert all(n >= 5 for some in solved.values() for n in some)  # "all of them above it"
+    assert f"{sum(max(n - 6, 0) for n in solved['before'])} words from the target" in told["why"][1]
+
+
+def test_what_learning_changed_comes_from_the_saved_files():
+    day = saved.read(saved.OUTPUTS / "evaluation" / f"{changed.NEWS_DATE}.json")
+    weights = {v: saved.read(saved.OUTPUTS / "creators" / f"{v}.json")["playbook"]["weights"] for v in ("before", "after")}
+    for version in weights:  # the chances worked out again are the ones saved before play
+        for clue in day["predictions"][version]["clues"]:
+            for fan, known in clue["personas"].items():
+                assert round(changed.first_chance(weights[version], clue, fan), 3) == known["chance_by_letters_shown"][0]
+    result = changed.what_changed()
+    for version, shown in result["puzzles"].items():
+        assert shown["words"] == day["puzzles"][version]["words"]
+        assert sum(map(sum, shown["scores"].values())) == sum(
+            g["words_solved"] for g in day["games"] if g["puzzle"] == version)
+    moves = [abs(c["after"] - c["before"]) for c in result["clues"]]
+    assert len(moves) == 3 and moves == sorted(moves, reverse=True)
+    assert all(c["cause"] in weights["after"] for c in result["clues"])
+
+
 def test_a_missing_puzzle_says_coming_and_a_new_one_appears(outputs):
     third = outputs / "final" / "final-3.json"
     third.unlink(missing_ok=True)
     assert page.page_data(outputs)["puzzles"][2] == {
         "day": "2 January", "date": "2 January 2027", "coming": "Coming 3 January"}
     shutil.copy(outputs / "final" / "final-1.json", third)
+    shutil.copy(outputs / "evaluation" / "2026-12-28.json", outputs / "evaluation" / "2027-01-02.json")
     assert "coming" not in page.page_data(outputs)["puzzles"][2]
 
 

@@ -141,6 +141,55 @@ th:first-child, td:first-child { text-align: left; }
 .points td { border-bottom: 1px solid var(--line); }
 .limits { border-left: 3px solid var(--ink); padding-left: 14px; }
 
+/* ----- What learning changed ----- */
+.facts { margin: 6px 0 14px; padding-left: 20px; }
+.facts li { margin-bottom: 4px; max-width: 62ch; }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 16px 0; --cell: min(30px, calc((100vw - 64px) / 18)); }
+.pair h3 { font-size: 17px; }
+.pair p { white-space: pre-line; margin: 2px 0 8px; font-size: 14px; color: var(--soft); line-height: 1.35; }
+.pair .board { margin: 0 0 12px; }
+.pair .letter i { display: none; }  /* no room for a number and a letter */
+.pair td { padding: 4px 0; font-size: 14px; border-bottom: 1px solid var(--line); }
+.pair td span { display: inline-block; min-width: 17px; padding: 0 3px; text-align: center; }
+.pair td .hit { border-radius: 4px; }
+.still .cell { cursor: default; }
+.moved { border-top: 1px solid var(--line); padding: 10px 0; }
+.moved p { margin: 2px 0; }
+.moved strong { font-variant-numeric: tabular-nums; }
+
+/* ----- Watch the agents ----- */
+.watch { --cell: max(28px, min(40px, calc((100vw - 42px) / 9), calc((100vh - 525px) / 9)));  /* leaves room for the guess */
+  padding-top: 16px; padding-bottom: 40px; }
+.picks { display: flex; gap: 8px; margin-bottom: 12px; }
+.picks label { flex: 1; max-width: 260px; min-width: 0; font-size: 13px; color: var(--soft); }
+.picks select { display: block; width: 100%; min-height: 44px; margin-top: 2px; padding: 0 8px; font: 16px var(--sans); color: var(--ink); background: #fff; border: 1px solid var(--line); border-radius: 6px; }
+.warn { display: flex; align-items: center; gap: 12px; margin: 0 0 14px; padding: 8px 12px; background: #fdf3d8; border-left: 3px solid #a86a00; font-size: 15px; line-height: 1.35; }
+.warn span { flex: 1; }
+.warn .plain { white-space: nowrap; padding: 0 12px; }
+.status { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 8px; font-size: 14px; }
+.status label { white-space: nowrap; }
+.status select { min-height: 40px; padding: 0 4px; font: 15px var(--sans); color: var(--ink); background: #fff; border: 1px solid var(--line); border-radius: 6px; }
+.misses { display: flex; align-items: center; flex-wrap: wrap; gap: 3px 4px; }
+.misses i { width: 11px; height: 11px; border: 2px solid var(--bad); border-radius: 50%; }
+.misses i.on { background: var(--bad); }
+.misses b { margin-left: 2px; }
+.cell.fresh { background: var(--good-wash); color: var(--good); }
+.steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin: 10px 0 12px; }
+.steps button { min-height: 44px; border: 1px solid var(--line); border-radius: 6px; font-size: 15px; background: #fff; }
+.steps button.main { background: var(--ink); color: #fff; border-color: var(--ink); }
+.steps :disabled { color: var(--soft); background: var(--wash); cursor: default; }
+.turn { min-height: 128px; padding: 10px 12px; background: var(--wash); border-radius: 6px; }
+.turn p { margin: 0 0 4px; }
+.turn .guess { font-weight: 700; letter-spacing: .03em; }
+.turn .right { color: var(--good); }
+.turn .miss { color: var(--bad); }
+.turn q { font-style: italic; }
+.log { list-style: none; margin: 0; padding: 0; }
+.log li { display: grid; grid-template-columns: 24px 1fr; gap: 4px; padding: 8px 0; border-bottom: 1px solid var(--line); line-height: 1.35; }
+.log small { display: block; color: var(--soft); font-size: 14px; }
+.log .mark { font-size: 16px; line-height: 1.35; }
+.watch h2 { font-size: 20px; margin: 18px 0 4px; }
+
 /* ----- Phones and tablets: the clue and the keyboard stay at the bottom ----- */
 @media (pointer: coarse), (max-width: 719px) {
   .keys { display: block; }
@@ -151,7 +200,13 @@ th:first-child, td:first-child { text-align: left; }
   .toast { top: 0; left: 0; right: 0; transform: none; width: auto; max-width: none; border-radius: 0; min-height: 52px; display: grid; place-items: center; text-align: center; }
   #results { padding-top: 22px; }
 }
+@media (max-width: 719px) {  /* three tabs need their own line */
+  header .wrap { display: block; }
+  h1 { padding-top: 8px; }
+  .tabs { height: 38px; justify-content: space-between; max-width: 400px; }
+}
 @media (min-width: 720px) {
+  .watch h2 { margin-top: 0; }
   h1 { font-size: 27px; }
   header .wrap { min-height: 64px; }
   .tabs { gap: 24px; }
@@ -174,6 +229,7 @@ th:first-child, td:first-child { text-align: left; }
   <h1>News Crossword</h1>
   <div class="tabs" role="tablist">
     <button role="tab" id="tab-play" aria-controls="play" aria-selected="true">Play</button>
+    <button role="tab" id="tab-watch" aria-controls="watch" aria-selected="false" tabindex="-1">Watch the agents</button>
     <button role="tab" id="tab-learned" aria-controls="learned" aria-selected="false" tabindex="-1">How it learned</button>
   </div>
 </div></header>
@@ -203,6 +259,20 @@ th:first-child, td:first-child { text-align: left; }
     </div>
     <section class="clues" aria-label="Clues"></section>
     <section id="results" aria-label="Your result" tabindex="-1" hidden></section>
+  </div>
+</div>
+<div id="watch" class="wrap watch" role="tabpanel" aria-labelledby="tab-watch" hidden>
+  <div class="picks"><label>Puzzle<select id="which"></select></label><label>Fan<select id="who"></select></label></div>
+  <div class="warn" hidden><span>This shows the answers. To solve this puzzle yourself, play it first.</span><button class="plain">Play it first</button></div>
+  <div class="columns">
+    <div class="left">
+      <div id="stage"></div>
+      <div class="status"><div class="misses"></div>
+        <label>Speed <select id="speed"><option value="4500">Slow</option><option value="2600" selected>Normal</option><option value="1300">Fast</option></select></label></div>
+      <div class="steps"><button id="restart">Restart</button><button id="back">Previous</button><button id="run" class="main">Play</button><button id="ahead">Next</button></div>
+      <div class="turn" role="status"></div>
+    </div>
+    <section aria-label="Every guess so far"><h2>Every guess so far</h2><ol class="log"></ol></section>
   </div>
 </div>
 <div id="learned" class="wrap story" role="tabpanel" aria-labelledby="tab-learned" hidden></div>
@@ -324,7 +394,7 @@ const docked = () => getComputedStyle($(".dock")).position === "fixed";
 function fit() {  // the biggest squares that fit next to the clue and the keyboard
   const phone = docked(), narrow = innerWidth < 720;
   const wide = narrow ? document.documentElement.clientWidth - 33 : Math.min(500, innerWidth * .48);
-  const high = phone && !state.done ? innerHeight - 385 : innerHeight - 320;
+  const high = phone && !state.done ? innerHeight - 410 : innerHeight - 320;
   const size = Math.min(wide / puzzle.cols, Math.max(high / puzzle.rows, 34), 54);
   document.documentElement.style.setProperty("--cell", Math.floor(size) + "px");
 }
@@ -611,8 +681,10 @@ document.addEventListener("keydown", (event) => {
 addEventListener("resize", fit);
 
 // ----- Tabs -----
-const tabs = ["play", "learned"];
+const tabs = ["play", "watch", "learned"];
 function show(name) {
+  pause();
+  if (name === "watch") drawWatch();  // the warning depends on what has been played since
   for (const tab of tabs) {
     $("#" + tab).hidden = tab !== name;
     $("#tab-" + tab).setAttribute("aria-selected", tab === name);
@@ -624,12 +696,223 @@ for (const tab of tabs) {
   $("#tab-" + tab).onclick = () => show(tab);
   $("#tab-" + tab).onkeydown = (event) => {
     if (event.key !== "ArrowLeft" && event.key !== "ArrowRight") return;
-    const other = tabs.find((t) => t !== tab);
+    const other = tabs[(tabs.indexOf(tab) + (event.key === "ArrowRight" ? 1 : 2)) % 3];
     show(other);
     $("#tab-" + other).focus();
     event.stopPropagation();
     event.preventDefault();
   };
+}
+
+// ----- A grid that only shows letters -----
+function stillGrid(puzzleWords) {
+  const spots = new Map();
+  const placed = puzzleWords.map((w) => ({...w, keys: Array.from({length: w.length}, (_, i) => {
+    const row = w.row + (w.down ? i : 0), col = w.col + (w.down ? 0 : i), key = row + "," + col;
+    if (!spots.has(key)) spots.set(key, {row, col, node: make("div", "cell")});
+    if (i === 0) spots.get(key).number = parseInt(w.id, 10);
+    return key;
+  })}));
+  const all = [...spots.values()], top = Math.min(...all.map((s) => s.row)), left = Math.min(...all.map((s) => s.col));
+  const node = make("div", "board still");
+  node.setAttribute("aria-hidden", "true");  // the text beside it says the same
+  node.style.gridAutoRows = node.style.gridAutoColumns = "var(--cell)";
+  for (const spot of all) {
+    spot.node.style.gridArea = `${spot.row - top + 1} / ${spot.col - left + 1}`;
+    if (spot.number) spot.node.append(make("i", "", spot.number));
+    spot.node.append(make("span"));
+    node.append(spot.node);
+  }
+  const put = (key, letter, look = "") => {
+    spots.get(key).node.lastChild.textContent = letter;
+    spots.get(key).node.className = "cell " + look;
+  };
+  return {node, words: placed, put, keys: [...spots.keys()]};
+}
+
+// ----- Watch the agents -----
+let moves, turnNumber = 0, ticking = null, stage, ending, fan;
+const named = (w) => `${parseInt(w.id, 10)} ${w.down ? "Down" : "Across"}`;
+const listed = (names) => (names.length < 2 ? names.join("") : `${names.slice(0, -1).join(", ")} and ${names[names.length - 1]}`);
+const watchable = [...data.puzzles.filter((p) => !p.coming), ...data.training];
+
+function movesOf(placed, hidden, attempts) {  // the same rules as the referee, from the guesses alone
+  const byId = new Map(placed.map((w) => [w.id, w])), shown = new Map(), seen = new Map(), solved = new Set();
+  let misses = 0;
+  return attempts.map(([id, guess, reason, answers]) => {
+    const w = byId.get(id), answer = hidden.answers[id], right = guess === answer;
+    const had = w.keys.filter((k) => shown.has(k)), again = seen.has(id);
+    const gained = again ? had.length - seen.get(id) : 0;
+    seen.set(id, had.length);
+    const before = new Map(shown), fresh = right ? w.keys.filter((k) => !shown.has(k)) : [];
+    misses = right ? 0 : misses + 1;
+    if (right) { solved.add(id); w.keys.forEach((k, i) => shown.set(k, answer[i])); }
+    const helps = placed.filter((o) => !solved.has(o.id) && o.keys.some((k) => fresh.includes(k)));
+    return {w, guess, reason, answers, right, again, gained, misses, fresh, helps, before, after: new Map(shown)};
+  });
+}
+
+function drawWatch() {
+  const p = watchable[$("#which").value], hidden = unseal(p.sealed), play = hidden.fans[$("#who").value];
+  fan = data.fans.find((f) => f.id === $("#who").value);
+  const mine = load(p.id);
+  $(".warn").hidden = data.training.includes(p) || !!(mine && mine.done);
+  $(".warn button").onclick = () => { show("play"); open(p); };
+  stage = stillGrid(p.words);
+  $("#stage").replaceChildren(stage.node);
+  moves = movesOf(stage.words, hidden, play.attempts);
+  const never = p.words.length - play.tried.length;
+  ending = `Solved ${play.score} of ${p.words.length}. ` + {  // the reason the referee recorded
+    "miss limit reached": `Gave up: ${fan.limit} misses in a row is this fan's limit${never ? `. ${plural(never, "clue")} never tried` : ""}.`,
+    "all solved": "Stopped: every clue is solved.",
+    "no clue left to try": "Stopped: no clue left to try. A missed clue can only be tried again after a new crossing letter appears in it.",
+  }[play.stopped];
+  turnNumber = 0;
+  drawTurn();
+}
+
+function notesOf(move) {
+  const notes = [];
+  if (move.again) notes.push(`Retry: ${plural(move.gained, "new crossing letter")} since the last try.`);
+  if (move.right && move.helps.length) notes.push(`New crossing letters for ${listed(move.helps.map(named))}.`);
+  if (!move.right) notes.push(`Misses in a row: ${move.misses} of ${fan.limit}.`);
+  if (!move.guess && move.answers.length) notes.push(`It suggested ${listed(move.answers)}, but none could be used.`);
+  return notes;
+}
+const verdict = (move) => (move.right ? "Right" : move.guess ? "Wrong" : "No answer, which counts as a miss");
+
+function drawTurn() {
+  const move = moves[turnNumber - 1], last = turnNumber === moves.length, box = $(".turn");
+  const misses = move ? move.misses : 0;
+  $(".misses").replaceChildren("Misses in a row", ...Array.from({length: fan.limit}, (_, i) => make("i", i < misses ? "on" : "")),
+    make("b", "", `${misses} of ${fan.limit}`));
+  for (const key of stage.keys) stage.put(key, move ? move.after.get(key) || "" : "");
+  if (move) {
+    move.w.keys.forEach((key, i) => {
+      if (move.fresh.includes(key)) stage.put(key, move.after.get(key), "fresh");
+      else if (move.after.has(key)) stage.put(key, move.after.get(key), "word");
+      else stage.put(key, move.guess[i] || "", move.guess ? "wrong" : "word");
+    });
+    const guess = make("p");
+    guess.append(make("span", "guess", move.guess ? move.guess + " " : ""), make("span", move.right ? "right" : "miss", verdict(move) + "."));
+    const clue = make("p", "", ` ${move.w.clue} (${move.w.length})`);
+    clue.prepend(make("b", "", named(move.w)));
+    box.replaceChildren(clue, guess);
+    if (last) box.append(make("p", "", ending));
+    if (move.reason) {
+      const why = make("p", "note", "The AI's own note: ");
+      why.append(make("q", "", move.reason));
+      box.append(why);
+    }
+    box.append(...notesOf(move).filter((text) => !text.startsWith("Misses")).map((text) => make("p", "note", text)));
+  } else {
+    box.replaceChildren(make("p", "", `The ${fan.name.toLowerCase()} has an empty grid and gives up after ${fan.limit} misses in a row. Press Play, or Next to go one guess at a time.`),
+      make("p", "note", "Everything shown was recorded during the real game. The AI's notes are its own words, and can be wrong."));
+  }
+  $(".log").replaceChildren(...moves.slice(0, turnNumber).map((m) => {
+    const item = make("li"), text = make("div", "", `${named(m.w)}: ${m.guess || "no answer"}`);
+    for (const note of notesOf(m)) text.append(make("small", "", note));
+    item.append(mark(m.right ? "yes" : "no", verdict(m)), text);
+    return item;
+  }));
+  if (last) {
+    const item = make("li");
+    item.append(make("span"), make("b", "", ending));
+    $(".log").append(item);
+  }
+  $("#back").disabled = $("#restart").disabled = turnNumber === 0;
+  $("#ahead").disabled = last;
+  if (last) pause();
+}
+function pause() {
+  clearInterval(ticking);
+  ticking = null;
+  $("#run").textContent = "Play";
+}
+function go(to) { turnNumber = Math.max(0, Math.min(moves.length, to)); drawTurn(); }
+$("#run").onclick = () => {
+  if (ticking) { pause(); return; }
+  $("#run").textContent = "Pause";
+  tick();
+  go(turnNumber === moves.length ? 0 : turnNumber + 1);
+};
+function tick() {
+  clearInterval(ticking);
+  ticking = setInterval(() => go(turnNumber + 1), Number($("#speed").value));
+}
+$("#speed").onchange = () => { if (ticking) tick(); };
+$("#restart").onclick = () => { pause(); go(0); };
+$("#back").onclick = () => { pause(); go(turnNumber - 1); };
+$("#ahead").onclick = () => { pause(); go(turnNumber + 1); };
+
+function choice(value, text) { const node = make("option", "", text); node.value = value; return node; }
+for (const [name, some] of [["Test puzzles", data.puzzles], ["Practice puzzles", data.training]]) {
+  const group = make("optgroup");
+  group.label = name;
+  for (const p of some) if (!p.coming) group.append(choice(watchable.indexOf(p), p.day));
+  $("#which").append(group);
+}
+for (const f of data.fans) $("#who").append(choice(f.id, f.name));
+$("#which").onchange = $("#who").onchange = () => { pause(); drawWatch(); };
+
+// ----- How it learned -----
+function bullets(texts) {
+  const list = make("ul", "facts");
+  list.append(...texts.map((text) => make("li", "", text)));
+  return list;
+}
+function drawChanged({day, facts, puzzles, clues, other}) {
+  const names = {before: "Untrained creator", after: "Trained creator"}, pair = make("div", "pair"), fill = [];
+  for (const version of ["before", "after"]) {
+    const p = puzzles[version], grid = stillGrid(p.words), box = make("div"), table = make("table");
+    for (const f of data.fans) {
+      const scores = make("span");
+      scores.style.padding = 0;
+      scores.append(...p.scores[f.id].map((s) => make("span", s === 5 || s === 6 ? "hit" : "", s)));
+      table.append(tableRow("td", [f.name.replace(" fan", "").replace("Entertainment", "Ent.").replace("Current affairs", "Affairs"), scores]));
+    }
+    fill.push((on) => {
+      const answers = on && unseal(p.sealed).answers;
+      for (const w of grid.words) w.keys.forEach((key, i) => grid.put(key, on ? answers[w.id][i] : "", on ? "letter" : ""));
+    });
+    box.append(make("h3", "", names[version]),
+      make("p", "", `${p.average} words solved on average\n${p.on_target} of ${p.games} games on target`), grid.node, table);
+    pair.append(box);
+  }
+  const button = make("button", "plain", "Show the answers");
+  let on = false;
+  button.onclick = () => { on = !on; fill.forEach((f) => f(on)); button.textContent = on ? "Hide the answers" : "Show the answers"; };
+  const percent = (chance) => Math.round(chance * 100) + "%";
+  return [
+    make("h2", "", "What learning changed"),
+    make("p", "", `These are the two puzzles for ${day}. The aim was for every fan to solve 5 or 6 words.`),
+    pair,
+    make("p", "note", `Each row shows one fan's score in five games. Green is on target. The answers are hidden, because you can play the trained creator's puzzle on the Play tab.`),
+    button, bullets(facts),
+    make("p", "", "These clues changed most. Both chances are for the same clue and the same fan with no letters showing. Only the creator's weights differ: the starting ones, then the trained ones."),
+    ...clues.map((c) => {
+      const box = make("div", "moved"), line = make("p");
+      line.append(`The ${c.fan}'s chance went from `, make("strong", "", percent(c.before)), " to ", make("strong", "", percent(c.after)),
+        `. The biggest reason: it learned that ${c.lesson}.`);
+      box.append(make("p", "", `\u201C${c.clue}\u201D`), line,
+        make("p", "note", `From the ${c.puzzle === "before" ? "untrained" : "trained"} creator's puzzle. This fan solved it in ${c.solved} of ${c.games} games.`));
+      return box;
+    }),
+    make("h2", "", `${other.day}: why the scores did not improve`),
+    make("p", "", `The two creators built almost the same puzzle. The same: ${other.same[0].toLowerCase()}${other.same.slice(1)} Only two clues differed. A familiar clue is for anyone who knows the person or thing; a detail clue depends on a fact from that day's news.`),
+    ...other.different.map((pairOfClues) => {
+      const box = make("div", "moved");
+      for (const version of ["before", "after"]) {
+        const c = pairOfClues[version], line = make("p");
+        line.append(make("b", "", version === "before" ? "Untrained: " : "Trained: "), `\u201C${c.clue}\u201D `,
+          make("span", "note", `${c.detail ? "Detail" : "Familiar"} clue, solved in ${c.solved} of ${c.games} games.`));
+        box.append(line);
+      }
+      return box;
+    }),
+    make("h3", "", "What the saved games show"), bullets(other.why),
+    make("h3", "", "What is not clear"), make("p", "", other.unclear),
+  ];
 }
 
 function tableRow(tag, parts) {
@@ -703,6 +986,7 @@ function drawStory() {
     make("h2", "", "Before and after"),
     make("p", "", `On ${done}, the untrained and the trained creator each chose a puzzle from the same clues. Every fan played each puzzle five times.${left ? ` ${plural(left, "more test day")} to come.` : ""}`),
     compare,
+    ...drawChanged(data.changed),
     make("h2", "", "The learning curve"),
     make("p", "", "How well would the creator have predicted the test games if it had stopped learning earlier? Each point scores the same games with what it knew after that round. Lower is better."),
     ...drawCurve(data.curve),
