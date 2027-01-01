@@ -2,7 +2,7 @@
 
 An AI **creator** turns one day's news into a 9×9 crossword of 8 words, and an AI **player** solves it as three separate fans: sports, entertainment and current affairs. The goal is for every fan to solve **5 or 6 of the 8 words**. After each day, the creator learns from the real games how hard its clues are, with no human changes.
 
-**Play it:** download `outputs/crossword.html` and open it in any browser. It needs no keys, no installation and no internet.
+**Play it:** download `outputs/crossword.html` and open it in any browser. It needs no keys, no installation and no internet. You can also watch each AI fan play, guess by guess, and see what learning changed.
 
 **Puzzle files to review:** they are in [`submission/`](submission/), one JSON file per day, with each fan's play.
 
@@ -100,6 +100,7 @@ The untrained and the trained creator each chose a puzzle from the same clues, o
 
 - Most of the gain came early, and round 5 was slightly worse than round 4. The final creator is still round 5's: picking another round now would mean learning from the test.
 - Two learned weights matter most: having read the full article, and being guessable from headlines. Undoing either one raises the error by about 0.01. Undoing the learned starting point would lower it slightly (by 0.001).
+- A simple rule is almost as good. Knowing only whether the fan reads that topic and whether the headlines give the answer away, fitted on the same five training rounds, gives 0.078 against the trained creator's 0.074. The rule was better on 28 December and worse on 29 December.
 - Retries improved least (0.232 to 0.226, only 29 tries).
 
 The same checks will be repeated unchanged on 2 January. [All the extra checks](outputs/evaluation/evidence.md)
