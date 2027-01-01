@@ -365,10 +365,13 @@ Code: `src/crossword/evaluation/evidence.py`. It reads saved files only and writ
 2. **Undoing one weight.** Each trained weight in turn goes back to its starting value while the others stay trained. The change in error shows how much the predictions rely on it. Weights work together, so these changes do not add up to the whole improvement.
 3. **Where it predicts better.** First tries and retries, the fan's own topic and other topics, and clues whose answer the headlines check ranked first and all others. In each half a clue counts once per game.
 4. **First games only, and each day separately.** Error, games on 5-6, distance from 5-6, and all three fans together.
+5. **Against simple rules.** Could something much simpler predict as well? Four rules are fitted only on the five training rounds: one fixed chance, own topic only, headlines rank only (ranked first or not), and both together. Each predicts the share of training tries solved in its group, a clue tried n times counting once, as in the creator's own training. They are scored on the same tries as the creator, and the table lists all of them in order, whoever wins. A group that never came up in training falls back to the one fixed chance. That fallback was written down after the first results were seen, but it cannot change any result: every possible group came up in training, so it is never used. Added later on 1 January, also after the results of 28 and 29 December were known.
+
+On 28 and 29 December the trained creator's error was 0.0743 and the two-part rule's 0.0780. That is close, and the rule was better on 28 December (0.0592 against 0.0634). So most of what the creator learned can be said in two facts: whether the fan reads that topic, and whether the headlines give the answer away.
 
 **On 2 January the same checks are repeated unchanged**, on that day alone, whatever they show. That is a fairer test, because they were fixed before its news was seen. It is still only one day.
 
-**No other round is ever chosen because of these checks.** The submitted creator is the one after round 5, as frozen before the final dates. On 28 and 29 December the weights after round 4 had a slightly lower error (0.0730 against 0.0743). Switching to them would mean learning from the test.
+**No other round is ever chosen because of these checks.** The submitted creator is the one after round 5, as frozen before the final dates. On 28 and 29 December the weights after round 4 had a slightly lower error (0.0730 against 0.0743). Switching to them would mean learning from the test. The same goes for a simple rule, even if it wins.
 
 ### Enjoyability and limitations
 

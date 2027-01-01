@@ -25,6 +25,38 @@ def test_the_curve_starts_and_ends_at_the_frozen_creators(days, stages):
     assert [round(curve[0], 4), round(curve[-1], 4)] == [0.0979, 0.0743]  # the main measure for these days
 
 
+def test_simple_rules_are_fitted_on_training_only():
+    training = evidence.training_tries()
+    assert training == [t for tries in run.training_tries() for t in tries]
+    solved, tried = sum(t["weight"] * t["correct"] for t in training), sum(t["weight"] for t in training)
+    assert evidence.fit_rule(evidence.RULES["One fixed chance"], training) == {(): (solved / tried, len(training))}
+    both = evidence.fit_rule(evidence.RULES["Own topic and headlines rank"], training)
+    assert set(both) == {(a, b) for a in (True, False) for b in (True, False)}  # no test try can lack a group
+
+
+def test_a_simple_rule_is_scored_like_the_creator():
+    """A fixed 50% chance and weights of zero predict the same, so their errors must be equal."""
+    tries = [{"correct": c, "weight": w, "inputs": {"a": 1.0}} for c, w in ((1, 1), (0, 0.5), (1, 0.5))]
+    assert evidence.rule_error(lambda t: (), {(): (0.5, 1)}, tries, None) == learn.error(tries, {"a": 0.0}) == 0.25
+
+
+def test_a_group_never_seen_in_training_gets_the_fixed_chance():
+    tries = [{"correct": 1, "weight": 1}]
+    assert evidence.rule_error(lambda t: ("new",), {("old",): (1.0, 1)}, tries, fallback=0.5) == 0.25
+
+
+def test_simple_rules_count_a_retried_clue_once():
+    tries = [{"correct": 0, "weight": 0.5}, {"correct": 1, "weight": 0.5}, {"correct": 1, "weight": 1}]
+    assert evidence.fit_rule(lambda t: (), tries) == {(): (0.75, 3)}
+
+
+def test_the_comparison_lists_everyone_best_first(days, stages):
+    rows = evidence.against_simple_rules(evidence.tries_in(days), evidence.training_tries(), stages)
+    assert len(rows) == 6 and [e for _, e in rows] == sorted(e for _, e in rows)
+    errors = dict(rows)
+    assert round(errors["**The creator after training**"], 4) == 0.0743
+
+
 def test_undoing_a_weight_changes_only_that_weight():
     tries = [{"correct": 1, "weight": 1, "inputs": {"a": 1.0, "b": 0.0}}]
     start, trained = {"a": 0.0, "b": 0.0}, {"a": 2.0, "b": 3.0}
@@ -61,11 +93,11 @@ def test_a_later_day_is_repeated_alone_with_the_same_checks(days, stages):
     later = {**days[1], "news_date": "2027-01-02"}
     found = evidence.groups([*days, later])
     assert found == [(evidence.EXPLORATORY, days), (evidence.REPEAT, [later])]
-    text = evidence.evidence_text([*days, later], stages)
+    text = evidence.evidence_text([*days, later], stages, evidence.training_tries())
     old, new = text.split("## 2027-01-02\n")
     assert evidence.EXPLORATORY in old and evidence.EXPLORATORY not in new and evidence.REPEAT in new
     headings = [[line for line in part.splitlines() if line.startswith("### ")] for part in (old, new)]
-    assert headings[0] == headings[1] and len(headings[0]) == 4
+    assert headings[0] == headings[1] and len(headings[0]) == 5
 
 
 def test_nothing_learns(monkeypatch):

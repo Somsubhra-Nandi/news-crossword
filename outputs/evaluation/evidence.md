@@ -4,6 +4,20 @@ Written automatically from saved files. Prediction error is the Brier score: low
 
 The submitted creator is always the one after round 5. No other round is chosen because of anything here.
 
+The simple rules further down were fitted only on the five training rounds. Each predicts the share of training tries that were solved in the same group, and nothing else. As in the creator's own training, a clue tried n times counts as one try. A group that never came up in training would get the one fixed chance, but every possible group did come up, so this is never needed:
+
+| Rule | Group | Predicted chance | Training tries |
+|---|---|---|---|
+| One fixed chance | every try | 69% | 125 |
+| Own topic only | own topic | 96% | 41 |
+| Own topic only | other topic | 54% | 84 |
+| Headlines rank only (first or not) | guessed first from headlines | 96% | 52 |
+| Headlines rank only (first or not) | not guessed first from headlines | 48% | 73 |
+| Own topic and headlines rank | own topic, guessed first from headlines | 100% | 17 |
+| Own topic and headlines rank | own topic, not guessed first from headlines | 93% | 24 |
+| Own topic and headlines rank | other topic, guessed first from headlines | 94% | 35 |
+| Own topic and headlines rank | other topic, not guessed first from headlines | 23% | 49 |
+
 ## 2026-12-28 and 2026-12-29
 
 **exploratory: checked after seeing the results**
@@ -18,6 +32,19 @@ The submitted creator is always the one after round 5. No other round is chosen 
 | Round 3 | 0.0765 | 0.0649 | 0.0881 |
 | Round 4 | 0.0730 | 0.0647 | 0.0813 |
 | Round 5 | 0.0743 | 0.0634 | 0.0852 |
+
+### Against simple rules
+
+Prediction error on the same tries, best first. If a simple rule is above the trained creator, the rule predicted better.
+
+| Who predicts | Together | 2026-12-28 | 2026-12-29 |
+|---|---|---|---|
+| **The creator after training** | 0.0743 | 0.0634 | 0.0852 |
+| Own topic and headlines rank | 0.0780 | 0.0592 | 0.0968 |
+| The creator before training | 0.0979 | 0.0899 | 0.1058 |
+| Headlines rank only (first or not) | 0.1268 | 0.1099 | 0.1437 |
+| Own topic only | 0.1595 | 0.1586 | 0.1604 |
+| One fixed chance | 0.1820 | 0.1778 | 0.1863 |
 
 ### Undoing one learned weight at a time
 

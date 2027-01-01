@@ -31,6 +31,12 @@ def stage_weights(outputs=OUTPUTS, read=read):
     return [playbook["weights"] for playbook in playbooks]
 
 
+def training_tries(outputs=OUTPUTS, read=read):
+    """Every try of the five official training rounds together."""
+    rounds = [read(outputs / "training" / f"round-{n}.json") for n in range(1, len(STAGES))]
+    return [t for r in rounds for t in learn.tries_of(r["predictions"], r["games"])]
+
+
 def groups(days):
     """(label, its days) for the days seen before these checks were written, then each later day alone."""
     seen = [day for day in days if day["news_date"] in SEEN_DATES]
@@ -84,6 +90,42 @@ def splits(tries):
     ]
 
 
+RULES = {  # a simple rule -> how it sorts tries into groups
+    "One fixed chance": lambda t: (),
+    "Own topic only": lambda t: (t["inputs"]["own_topic"] == 1,),
+    "Headlines rank only (first or not)": lambda t: (t["inputs"]["headlines_rank"] == 1,),
+    "Own topic and headlines rank": lambda t: (t["inputs"]["own_topic"] == 1, t["inputs"]["headlines_rank"] == 1),
+}
+
+
+def fit_rule(group_of, training):
+    """group -> (the share solved in training, how many tries). That share is the rule's predicted chance."""
+    found = {}
+    for t in training:
+        found.setdefault(group_of(t), []).append(t)
+    return {group: (sum(t["weight"] * t["correct"] for t in some) / sum(t["weight"] for t in some), len(some))
+            for group, some in found.items()}
+
+
+def rule_error(group_of, chances, tries, fallback):
+    """The same Brier score as learn.error(), for a simple rule.
+
+    fallback: the chance for a group that never came up in training. It is the one fixed chance.
+    """
+    gaps = sum(t["weight"] * (chances.get(group_of(t), (fallback,))[0] - t["correct"]) ** 2 for t in tries)
+    return gaps / sum(t["weight"] for t in tries)
+
+
+def against_simple_rules(tries, training, stages):
+    """(what, its error) for the creator and every simple rule, best first. All score the same tries."""
+    rows = [("**The creator after training**", learn.error(tries, stages[-1])),
+            ("The creator before training", learn.error(tries, stages[0]))]
+    fallback = fit_rule(RULES["One fixed chance"], training)[()][0]
+    rows += [(name, rule_error(group_of, fit_rule(group_of, training), tries, fallback))
+             for name, group_of in RULES.items()]
+    return sorted(rows, key=lambda row: row[1])
+
+
 def slices(days):
     """(what, days, first games only) for first games and for each day separately."""
     found = [("First games only", days, True)]
@@ -96,13 +138,21 @@ def slices(days):
 
 # ----- The report -----
 
-def evidence_text(days, stages):
+def evidence_text(days, stages, training):
     start, trained = stages[0], stages[-1]
     lines = ["# Extra checks on the before/after test", "",
              "Written automatically from saved files. Prediction error is the Brier score: lower is better. "
              "\"Before\" is the starting weights and \"after\" is the weights after round 5.", "",
              "The submitted creator is always the one after round 5. No other round is chosen because of "
-             "anything here.", ""]
+             "anything here.", "",
+             "The simple rules further down were fitted only on the five training rounds. Each predicts the share "
+             "of training tries that were solved in the same group, and nothing else. As in the creator's own training, "
+             "a clue tried n times counts as one try. A group that never came up in training would get the one fixed "
+             "chance, but every possible group did come up, so this is never needed:", ""]
+    lines += _table(["Rule", "Group", "Predicted chance", "Training tries"],
+                    [[name, _group_name(name, group), f"{chance:.0%}", str(number)]
+                     for name, group_of in RULES.items()
+                     for group, (chance, number) in sorted(fit_rule(group_of, training).items(), reverse=True)])
     for label, some in groups(days):
         tries = tries_in(some)
         lines += [f"## {' and '.join(day['news_date'] for day in some)}", "", f"**{label}**", ""]
@@ -113,6 +163,13 @@ def evidence_text(days, stages):
         curves = [learning_curve(t, stages) for _, t in columns]
         lines += _table(["Weights", *(name for name, _ in columns)],
                         [[stage, *(f"{curve[n]:.4f}" for curve in curves)] for n, stage in enumerate(STAGES)])
+
+        lines += ["### Against simple rules", "",
+                  "Prediction error on the same tries, best first. If a simple rule is above the trained creator, "
+                  "the rule predicted better.", ""]
+        scored = [dict(against_simple_rules(t, training, stages)) for _, t in columns]
+        lines += _table(["Who predicts", *(name for name, _ in columns)],
+                        [[who, *(f"{errors[who]:.4f}" for errors in scored)] for who in scored[0]])
 
         lines += ["### Undoing one learned weight at a time", "",
                   "Each row puts one weight back to its starting value and keeps the others as trained. "
@@ -131,6 +188,14 @@ def evidence_text(days, stages):
                          "Distance before", "after", "All three on 5-6 before", "after"],
                         [_slice_row(*one, start, trained) for one in slices(some)])
     return "\n".join(lines)
+
+
+def _group_name(rule, group):
+    if not group:
+        return "every try"
+    topic, rank = ("own topic", "other topic"), ("guessed first from headlines", "not guessed first from headlines")
+    names = {"Own topic only": [topic], "Headlines rank only (first or not)": [rank]}.get(rule, [topic, rank])
+    return ", ".join(name[0 if yes else 1] for name, yes in zip(names, group))
 
 
 def _errors(tries, start, trained):
@@ -165,7 +230,7 @@ def build(outputs=OUTPUTS):
     """The report for every finished final date."""
     folder = outputs / "evaluation"
     days = [read(folder / f"{d}.json") for d in read(folder / "results.json")["dates"]]
-    return evidence_text(days, stage_weights(outputs))
+    return evidence_text(days, stage_weights(outputs), training_tries(outputs))
 
 
 def main():
