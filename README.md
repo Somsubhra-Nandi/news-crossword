@@ -4,6 +4,8 @@ An AI **creator** turns one day's news into a 9×9 crossword of 8 words, and an 
 
 **Play it:** download `outputs/crossword.html` and open it in any browser. It needs no keys, no installation and no internet.
 
+**Puzzle files to review:** they are in [`submission/`](submission/), one JSON file per day, with each fan's play.
+
 **Main result:** on two news days neither version had seen, fans landed on 5-6 in **20 of 30 games after training, up from 15 of 30 before**. This is an early sign, not proof: scores improved on one day and got worse on the other. [Full results](#results)
 
 ```text
@@ -88,8 +90,6 @@ The untrained and the trained creator each chose a puzzle from the same clues, o
 | - 29 December only | 0.40 | 0.53 | **worse** |
 | All three fans on 5-6 together | 0 of 10 | 2 of 10 | better |
 
-**Limits:** this is an early sign, not proof, because it covers only two days and 22 different answers, the fans are AI players rather than people, and the scores improved on only one of the two days.
-
 ### Learning curve
 
 *Exploratory: checked after seeing the results.* This scores the same 28 and 29 December games with the weights saved after each training round. Lower is better.
@@ -104,18 +104,20 @@ The untrained and the trained creator each chose a puzzle from the same clues, o
 
 The same checks will be repeated unchanged on 2 January. [All the extra checks](outputs/evaluation/evidence.md)
 
+**Limits:** this is an early sign, not proof, because it covers only two days and 22 different answers, the fans are AI players rather than people, and the scores improved on only one of the two days.
+
 The third test day, 2 January 2027, will be added on 3 January.
 
 ## Where to find things
 
 | What | Where |
 |---|---|
-| Final puzzles, with each fan's play | `outputs/final/final-1.json` (28 December), `final-2.json` (29 December); `final-3.json` comes on 3 January |
+| **Puzzle files to review**, with each fan's play | `submission/final-1.json` (28 December), `final-2.json` (29 December); `final-3.json` comes on 3 January |
 | Improvement log, one entry per round | `outputs/training/log.md` |
 | Full before/after report | `outputs/evaluation/report.md` |
+| Extra checks, including the learning curve | `outputs/evaluation/evidence.md` |
 | Design, rules and known limits | `docs/design.md` |
 | News fetching | `src/crossword/news.py` |
-| Extra checks, including the learning curve | `outputs/evaluation/evidence.md` |
 | Picking answers, writing and checking clues | `src/crossword/candidates.py`, `clues.py` |
 | Predicting difficulty, choosing the puzzle | `src/crossword/predict.py`, `choose_grid.py`, `grid.py` |
 | The player and the referee | `src/crossword/player.py`, `referee.py` |
@@ -123,6 +125,6 @@ The third test day, 2 January 2027, will be added on 3 January.
 | Before/after test | `src/crossword/evaluation/` |
 | Replay and playable page | `src/crossword/show/` |
 
-To run the official checker on a puzzle: `python starter/check_puzzle.py outputs/final/final-1.json`
+To run the official checker on a puzzle: `python starter/check_puzzle.py submission/final-1.json`
 
 News articles were found through [Free News API](https://freenewsapi.ai/). Every article belongs to its publisher. Full articles are not included here; each puzzle links to the originals.
