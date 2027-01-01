@@ -5,6 +5,7 @@ It needs no keys and no internet.
 """
 import sys
 
+from crossword.evaluation.evidence import STAGES
 from crossword.show import saved
 from crossword.show.saved import FANS, MissingResults, day_name
 
@@ -27,6 +28,11 @@ def replay_text(outputs=saved.OUTPUTS):
               f"{len(result['dates'])} of {result['planned']} test dates are done: {days}.", "",
               f"{'':<40}{'Before':<12}{'After':<12}"]
     lines += [f"{what:<40}{before:<12}{after:<12}{change}" for what, before, after, change in result["rows"]]
+    lines += ["", "LEARNING CURVE", "Prediction error on the test days, with the weights saved after each round."]
+    for curve in result["curves"]:
+        lines += ["", f"{curve['days']} ({curve['label']})",
+                  "".join(f"{stage:<10}" for stage in STAGES),
+                  "".join(f"{f'{error:.3f}':<10}" for error in curve["errors"]), curve["summary"]]
     fake = result["fake_feedback"]
     lines += ["", f"Against {fake['shuffles']} trainings on scrambled results, the real one ranks "
               f"{fake['real_training_rank']} of {fake['shuffles'] + 1}. This is weak evidence: the untrained "

@@ -5,7 +5,7 @@ from datetime import date
 from pathlib import Path
 
 from crossword import config
-from crossword.evaluation import measures
+from crossword.evaluation import evidence, measures
 from crossword.evaluation.measures import VERSIONS
 
 OUTPUTS = Path(__file__).resolve().parents[3] / "outputs"
@@ -96,8 +96,24 @@ def before_after(outputs=OUTPUTS):
     if worse_days:
         limits += f"; on {' and '.join(worse_days)} the trained creator's scores were further from the target"
     return {"dates": [day["news_date"] for day in days], "planned": len(FINAL_DATES), "rows": rows,
-            "fake_feedback": results["fake_feedback"], "limits": limits + ".",
+            "curves": learning_curves(days, outputs), "fake_feedback": results["fake_feedback"], "limits": limits + ".",
             "same_as_saved_report": results == read(folder / "results.json")}
+
+
+def learning_curves(days, outputs=OUTPUTS):
+    """How well the weights from each round predict the same unseen days. See evaluation/evidence.py."""
+    curves, stages = [], evidence.stage_weights(outputs, read)
+    for label, some in evidence.groups(days):
+        errors = evidence.learning_curve(evidence.tries_in(some), stages)
+        best, last = errors.index(min(errors)), len(errors) - 1
+        summary = f"From {errors[0]:.3f} at the start to {errors[last]:.3f} after round {last}."
+        if best != last:
+            place = f"after round {best}" if best else "at the start"
+            summary += (f" The lowest was {place} ({errors[best]:.3f}), but the final creator is still the one "
+                        f"after round {last}: choosing another now would mean learning from the test.")
+        curves.append({"days": " and ".join(day_name(day["news_date"]) for day in some), "label": label,
+                       "errors": errors, "summary": summary})
+    return curves
 
 
 def _row(rows, what, values, style="", words=None, lower_is_better=False):
