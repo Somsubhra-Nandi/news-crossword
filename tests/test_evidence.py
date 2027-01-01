@@ -90,11 +90,11 @@ def test_first_games_only_uses_game_1(days):
 
 
 def test_a_later_day_is_repeated_alone_with_the_same_checks(days, stages):
-    later = {**days[1], "news_date": "2027-01-02"}
+    later = {**days[1], "news_date": "2026-12-31"}
     found = evidence.groups([*days, later])
     assert found == [(evidence.EXPLORATORY, days), (evidence.REPEAT, [later])]
     text = evidence.evidence_text([*days, later], stages, evidence.training_tries())
-    old, new = text.split("## 2027-01-02\n")
+    old, new = text.split("## 2026-12-31\n")
     assert evidence.EXPLORATORY in old and evidence.EXPLORATORY not in new and evidence.REPEAT in new
     headings = [[line for line in part.splitlines() if line.startswith("### ")] for part in (old, new)]
     assert headings[0] == headings[1] and len(headings[0]) == 5

@@ -9,7 +9,7 @@ from crossword.evaluation import evidence, measures
 from crossword.evaluation.measures import VERSIONS
 
 OUTPUTS = Path(__file__).resolve().parents[3] / "outputs"
-FINAL_DATES = ["2026-12-28", "2026-12-29", "2027-01-02"]  # final-1, final-2, final-3
+FINAL_DATES = ["2026-12-28", "2026-12-29", "2026-12-31"]  # final-1, final-2, final-3
 FANS = {p: p.replace("_", " ") for p in config.MISS_LIMITS}
 
 # Prediction weight -> what a rise means, and what a fall means.

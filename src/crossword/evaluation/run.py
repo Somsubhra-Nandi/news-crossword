@@ -29,7 +29,10 @@ from crossword.referee import PlayerError
 from crossword.saved_run import PrivateDataError, save_run
 from crossword.train import TrainingError, check_officially
 
-FINAL_DATES = ["2026-12-28", "2026-12-29", "2027-01-02"]  # in the order of final-1, 2 and 3
+FINAL_DATES = ["2026-12-28", "2026-12-29", "2026-12-31"]  # in the order of final-1, 2 and 3
+# 31 December may be fetched from 18:00 IST the next day, like 2 January, the date it replaced. Set here
+# and not in config.py, which is part of the frozen code. See "The third date changed" in docs/design.md.
+config.EARLY_FETCH_DATES.add(date(2026, 12, 31))
 GAMES = 5  # per persona and puzzle; game 1 of the "after" puzzle is official
 GAMES_LIMIT = 0.20  # dollars for one date's games; its clue set has config.RUN_LIMIT
 OUTPUTS = PROJECT / "outputs"
@@ -51,6 +54,7 @@ class FinalWorld:
     def start(self, news_date):
         self.tags = [f"final {news_date}, clues", f"final {news_date}, games"]
         self.day = load_day(news_date, final_evaluation=True)
+        print(f"  Latest article available: {self.day['latest_article_ist'][:16].replace('T', ' ')} IST")
         clue_set = load_clue_set(self.day, self.claude_for(news_date, self.tags[0], config.RUN_LIMIT))
         self.claude = self.claude_for(news_date, self.tags[1], GAMES_LIMIT)
         return clue_set, self.day["articles"]

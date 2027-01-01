@@ -16,7 +16,7 @@ from crossword.show.saved import FANS, FINAL_DATES, MissingResults, day_name
 
 TEMPLATE = saved.Path(__file__).with_name("page.html")
 PAGE = saved.OUTPUTS / "crossword.html"
-COMING = "Coming 3 January"
+COMING = "Coming soon"
 
 
 def page_data(outputs=saved.OUTPUTS):

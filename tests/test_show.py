@@ -203,9 +203,9 @@ def test_a_missing_puzzle_says_coming_and_a_new_one_appears(outputs):
     third = outputs / "final" / "final-3.json"
     third.unlink(missing_ok=True)
     assert page.page_data(outputs)["puzzles"][2] == {
-        "day": "2 January", "date": "2 January 2027", "coming": "Coming 3 January"}
+        "day": "31 December", "date": "31 December 2026", "coming": "Coming soon"}
     shutil.copy(outputs / "final" / "final-1.json", third)
-    shutil.copy(outputs / "evaluation" / "2026-12-28.json", outputs / "evaluation" / "2027-01-02.json")
+    shutil.copy(outputs / "evaluation" / "2026-12-28.json", outputs / "evaluation" / "2026-12-31.json")
     assert "coming" not in page.page_data(outputs)["puzzles"][2]
 
 

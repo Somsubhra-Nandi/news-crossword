@@ -1,7 +1,7 @@
 """The before/after test, with fake players and made-up replies. No final date is opened."""
 import copy
 import json
-from datetime import date
+from datetime import date, datetime, timedelta, timezone
 from types import SimpleNamespace as Obj
 
 import pytest
@@ -11,6 +11,7 @@ from crossword.choose_grid import START_PLAYBOOK
 from crossword.evaluation import measures, run
 from crossword.evaluation.report import days_that_got_worse, report_text
 from crossword.fake_learning import SMALL_SEARCH, FakeWorld
+from crossword.news import LockedDateError, NewsError, check_date_allowed
 
 DAY = date(2000, 1, 1)
 TRAINED = {**START_PLAYBOOK, "version": 5,
@@ -242,6 +243,15 @@ def test_final_dates_are_locked_days():
     assert {date.fromisoformat(d) for d in run.FINAL_DATES} <= config.LOCKED_DATES
 
 
+def test_31_december_can_be_fetched_on_the_evening_of_1_january():
+    evening = datetime(2027, 1, 1, 12, 30, tzinfo=timezone.utc)  # 18:00 IST
+    check_date_allowed(date(2026, 12, 31), final_evaluation=True, now=evening)
+    with pytest.raises(NewsError, match="from 01 January 2027, 18:00 IST"):
+        check_date_allowed(date(2026, 12, 31), final_evaluation=True, now=evening - timedelta(minutes=1))
+    with pytest.raises(LockedDateError):
+        check_date_allowed(date(2026, 12, 31), now=evening)
+
+
 def test_all_final_dates_share_one_spending_cap(monkeypatch):
     limits = []
     monkeypatch.setattr(run, "Claude", lambda d, tag, limit: limits.append(limit))
@@ -274,7 +284,7 @@ def test_the_real_path_with_mocked_replies(tmp_path, clue_set, monkeypatch):
     monkeypatch.setattr(run, "Claude", lambda d, tag, limit: ai.Claude(d, data, client, limit, tag))
     monkeypatch.setattr(run, "usage_of", lambda tag: ai.usage_of(tag, data))
     monkeypatch.setattr(run, "spent_under", lambda prefix: ai.spent_under(prefix, data))
-    monkeypatch.setattr(run, "load_day", lambda d, final_evaluation: {"articles": []})
+    monkeypatch.setattr(run, "load_day", lambda d, final_evaluation: {"articles": [], "latest_article_ist": "2000-01-01T19:30:00+05:30"})
     monkeypatch.setattr(run, "load_clue_set", lambda day, claude: clue_set)
     day = run_one(tmp_path, run.FinalWorld(1.2))
     assert day["finished"] and day["usage"]["calls"] == client.calls == sum(len(g["attempts"]) for g in day["games"])

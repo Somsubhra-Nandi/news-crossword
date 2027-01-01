@@ -31,9 +31,9 @@ def test_final_3_is_made_as_soon_as_it_exists(tmp_path, official_check):
     text = (run.OUTPUTS / "final" / "final-2.json").read_text(encoding="utf-8")
     assert submission.make_submission(source, target) == ([], ["final-1", "final-2", "final-3"])
     (source / "final-3.json").write_text(text, encoding="utf-8")
-    with pytest.raises(TrainingError, match="should be for 2027-01-02"):
+    with pytest.raises(TrainingError, match="should be for 2026-12-31"):
         submission.make_submission(source, target)
-    (source / "final-3.json").write_text(text.replace("2026-12-29", "2027-01-02"), encoding="utf-8")
+    (source / "final-3.json").write_text(text.replace("2026-12-29", "2026-12-31"), encoding="utf-8")
     assert submission.make_submission(source, target) == (["final-3"], ["final-1", "final-2"])
     made = json.loads((target / "final-3.json").read_text(encoding="utf-8"))
     assert made["puzzle_id"] == "final-3" and official_check(made) == []

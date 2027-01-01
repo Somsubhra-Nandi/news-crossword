@@ -3,7 +3,7 @@
 Run with:  python -m crossword.evaluation.evidence
 
 They were thought of after the results of 28 and 29 December were known, so on those days they are
-exploratory. The same checks run unchanged on 2 January, by itself. Nothing here learns, and no
+exploratory. The same checks run unchanged on 31 December, by itself. Nothing here learns, and no
 other round's weights are ever chosen because of them: the submitted creator is always round 5's.
 """
 import json
