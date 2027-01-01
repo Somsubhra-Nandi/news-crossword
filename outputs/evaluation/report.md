@@ -4,6 +4,8 @@
 
 **Not finished: 2 of 3 dates are done, so this is not the result.**
 
+**One day got worse: on 2026-12-29, the trained creator did worse on share of games on 5-6 (60% to 53%) and average distance from 5-6 (0.40 to 0.53).**
+
 ## 1. Prediction error (main measure)
 
 How far the predicted chances were from what happened. Lower is better: 0 is perfect, and always saying 50% gives 0.25. Both are scored on exactly the same tries.
@@ -27,7 +29,12 @@ These tries cover only 23 different clues, played several times each, so they sa
 | current affairs fan | 3 of 10 (30%) | 4 of 10 (40%) | 0.70 | 0.70 |
 | all personas | 15 of 30 (50%) | 20 of 30 (67%) | 0.57 | 0.37 |
 
-Distance is in words: 0 for 5 or 6 solved, 1 for 4 or 7, and so on.
+Distance is in words: 0 for 5 or 6 solved, 1 for 4 or 7, and so on. Each day by itself, all personas together:
+
+| Day | On 5-6: before | after | Average distance: before | after | All three on 5-6: before | after |
+|---|---|---|---|---|---|---|
+| 2026-12-28 | 6 of 15 (40%) | 12 of 15 (80%) | 0.73 | 0.20 | 0 of 5 (0%) | 2 of 5 (40%) |
+| 2026-12-29 | 9 of 15 (60%) | 8 of 15 (53%) | 0.40 | 0.53 | 0 of 5 (0%) | 0 of 5 (0%) |
 
 ## 3. How often all three solved 5 or 6 together
 
@@ -44,7 +51,8 @@ The training results were shuffled 200 times and the creator was trained on each
 
 ## 5. What got worse
 
-- Nothing that was measured.
+- On 2026-12-29 alone, share of games on 5-6: 60% to 53%.
+- On 2026-12-29 alone, average distance from 5-6: 0.40 to 0.53.
 
 ## 6. What got better
 
@@ -59,6 +67,9 @@ The training results were shuffled 200 times and the creator was trained on each
 - Share of games on 5-6, all personas: 50% to 67%.
 - Average distance from 5-6, all personas: 0.57 to 0.37.
 - All three on 5-6 together: 0% to 20%.
+- On 2026-12-28 alone, share of games on 5-6: 40% to 80%.
+- On 2026-12-28 alone, average distance from 5-6: 0.73 to 0.20.
+- On 2026-12-28 alone, all three on 5-6 together: 0% to 40%.
 
 ## 7. Every game
 

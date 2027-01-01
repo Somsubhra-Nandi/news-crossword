@@ -9,7 +9,7 @@ import pytest
 from crossword import ai, config, learn, train
 from crossword.choose_grid import START_PLAYBOOK
 from crossword.evaluation import measures, run
-from crossword.evaluation.report import report_text
+from crossword.evaluation.report import days_that_got_worse, report_text
 from crossword.fake_learning import SMALL_SEARCH, FakeWorld
 
 DAY = date(2000, 1, 1)
@@ -186,6 +186,31 @@ def test_the_report_lists_what_got_worse(tmp_path, clue_set):
     text = report_text([day], results, 1)
     worse = text.split("## 5. What got worse")[1].split("## 6.")[0]
     assert "- Prediction error overall: 0.1000 to 0.2000." in worse
+
+
+def test_retrained_weights_may_differ_only_by_a_tiny_rounding_gap():
+    assert measures.same_weights({"a": 1.0, "b": 2.0}, {"a": 1.0 + 5e-10, "b": 2.0})
+    assert not measures.same_weights({"a": 1.0}, {"a": 1.0 + 2e-9})
+    assert not measures.same_weights({"a": 1.0}, {"a": 1.0, "b": 2.0})
+
+
+def test_the_report_says_when_a_single_day_got_worse():
+    """The average over both days is better, but the second day alone is worse."""
+    better, worse = made_up_day([(8, 8, 8)], [(5, 5, 5)]), made_up_day([(5, 5, 5)], [(5, 5, 7)])
+    better["news_date"], worse["news_date"] = "day 1", "day 2"
+    results = {"prediction_error": {"by_date": {d: {"before": 0.2, "after": 0.1} for d in ("day 1", "day 2")}}}
+    [(news_date, what)] = days_that_got_worse([better, worse], results)
+    assert news_date == "day 2"
+    assert "share of games on 5-6 (100% to 67%)" in what and "average distance from 5-6 (0.00 to 0.33)" in what
+    assert "prediction error" not in what
+    assert days_that_got_worse([better], results) == []
+
+
+def test_the_saved_report_names_the_day_that_got_worse():
+    text = (run.OUTPUTS / "evaluation" / "report.md").read_text(encoding="utf-8")
+    assert "One day got worse: on 2026-12-29" in text
+    worse = text.split("## 5. What got worse")[1].split("## 6.")[0]
+    assert "On 2026-12-29 alone, average distance from 5-6: 0.40 to 0.53" in worse
 
 
 # ----- Guards -----

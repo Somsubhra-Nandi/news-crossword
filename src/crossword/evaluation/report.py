@@ -1,6 +1,6 @@
 """Turns the measured results into a plain-language report. Rebuilt from saved files, never edited."""
 from crossword import config
-from crossword.evaluation.measures import VERSIONS
+from crossword.evaluation.measures import VERSIONS, day_scores
 
 VERDICTS = {
     "clearly better": "The trained creator predicted clearly better than the untrained one.",
@@ -21,6 +21,8 @@ def report_text(days, results, planned, practice=False):
         lines += [f"**Not finished: {len(days)} of {planned} dates are done, so this is not the result.**", ""]
     else:
         lines += [f"**{VERDICTS[results['verdict']]}**", ""]
+    for news_date, what in days_that_got_worse(days, results):
+        lines += [f"**One day got worse: on {news_date}, the trained creator did worse on {what}.**", ""]
     for news_date in results["same_puzzle"]:
         lines += [f"**Both creators chose the same puzzle on {news_date}.** Its games count for both, "
                   "so that date shows no difference in scores.", ""]
@@ -44,7 +46,16 @@ def report_text(days, results, planned, practice=False):
         b, a = (targets[v][who] for v in VERSIONS)
         lines.append(f"| {name} | {_share(b['on_target'], b['games'])} | {_share(a['on_target'], a['games'])} "
                      f"| {b['average_distance']:.2f} | {a['average_distance']:.2f} |")
-    lines += ["", "Distance is in words: 0 for 5 or 6 solved, 1 for 4 or 7, and so on.", ""]
+    lines += ["", "Distance is in words: 0 for 5 or 6 solved, 1 for 4 or 7, and so on. Each day by itself, "
+              "all personas together:", "",
+              "| Day | On 5-6: before | after | Average distance: before | after | All three on 5-6: before | after |",
+              "|---|---|---|---|---|---|---|"]
+    for day in days:
+        b, a = (day_scores([day], v) for v in VERSIONS)
+        lines.append(f"| {day['news_date']} | {_share(b['on_target'], b['games'])} | {_share(a['on_target'], a['games'])} "
+                     f"| {b['average_distance']:.2f} | {a['average_distance']:.2f} "
+                     f"| {_share(b['hits'], b['sets'])} | {_share(a['hits'], a['sets'])} |")
+    lines.append("")
 
     both = results["all_three"]
     lines += ["## 3. How often all three solved 5 or 6 together", "",
@@ -60,7 +71,7 @@ def report_text(days, results, planned, practice=False):
               f"- Error with real training {error['all']['after']:.4f}. Shuffled: best {fake['best']:.4f}, "
               f"middle {fake['middle']:.4f}, worst {fake['worst']:.4f}.", ""]
 
-    worse, better = changes(results)
+    worse, better = changes(days, results)
     lines += ["## 5. What got worse", "", *(worse or ["- Nothing that was measured."]), "",
               "## 6. What got better", "", *(better or ["- Nothing that was measured."]), ""]
 
@@ -70,7 +81,28 @@ def report_text(days, results, planned, practice=False):
     return "\n".join(lines) + "\n"
 
 
-def changes(results):
+def day_measures(day):
+    """(what, before, after, which way is better, number style) for one day, all personas together."""
+    b, a = (day_scores([day], v) for v in VERSIONS)
+    return [("share of games on 5-6", b["on_target"] / b["games"], a["on_target"] / a["games"], 1, ".0%"),
+            ("average distance from 5-6", b["average_distance"], a["average_distance"], -1, ".2f"),
+            ("all three on 5-6 together", b["hits"] / b["sets"], a["hits"] / a["sets"], 1, ".0%")]
+
+
+def days_that_got_worse(days, results):
+    """(date, what got worse) for every single day on which any measure got worse."""
+    found = []
+    for day in days:
+        error = results["prediction_error"]["by_date"][day["news_date"]]
+        measures = [("prediction error", error["before"], error["after"], -1, ".4f"), *day_measures(day)]
+        worse = [f"{what} ({before:{style}} to {after:{style}})" for what, before, after, good, style in measures
+                 if (after - before) * good < 0]
+        if worse:
+            found.append((day["news_date"], " and ".join(worse)))
+    return found
+
+
+def changes(days, results):
     """Every measure that moved, as (what got worse, what got better)."""
     error, targets, both = results["prediction_error"], results["targets"], results["all_three"]
     moved = [("Prediction error overall", error["all"]["before"], error["all"]["after"], -1, ".4f")]
@@ -82,6 +114,8 @@ def changes(results):
                    a["on_target"] / a["games"], 1, ".0%"),
                   (f"Average distance from 5-6, {name}", b["average_distance"], a["average_distance"], -1, ".2f")]
     moved.append(("All three on 5-6 together", *(both[v]["hits"] / both[v]["sets"] for v in VERSIONS), 1, ".0%"))
+    moved += [(f"On {day['news_date']} alone, {what}", *rest) for day in days
+              for what, *rest in day_measures(day)]
     worse, better = [], []
     for what, before, after, good, style in moved:
         if after != before:

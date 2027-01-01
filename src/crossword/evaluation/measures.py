@@ -82,10 +82,7 @@ def measure(days, weights, shuffles):
         targets[version] = {who: _target([g["words_solved"] for _, g in games
                                           if who in ("all", g["persona"])])
                             for who in (*config.MISS_LIMITS, "all")}
-        sets = {}
-        for news_date, g in games:
-            sets.setdefault((news_date, g["number"]), []).append(distance(g["words_solved"]))
-        together[version] = {"hits": sum(not any(s) for s in sets.values()), "sets": len(sets)}
+        together[version] = _all_three(games)
 
     results = {
         "dates": [day["news_date"] for day in days],
@@ -104,6 +101,21 @@ def measure(days, weights, shuffles):
     }
     results["verdict"] = verdict(results)
     return results
+
+
+def day_scores(days, version, first_games_only=False):
+    """How this creator's puzzles were solved on these days, over all personas."""
+    games = [(day["news_date"], g) for day in days for g in games_of(day, version)
+             if g["number"] == 1 or not first_games_only]
+    return {**_target([g["words_solved"] for _, g in games]), **_all_three(games)}
+
+
+def _all_three(games):
+    """games: (news date, game). Game 1 of every persona is one set, game 2 the next, and so on."""
+    sets = {}
+    for news_date, g in games:
+        sets.setdefault((news_date, g["number"]), []).append(distance(g["words_solved"]))
+    return {"hits": sum(not any(s) for s in sets.values()), "sets": len(sets)}
 
 
 def _target(scores):
