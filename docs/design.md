@@ -355,6 +355,21 @@ Written on 1 January 2027, before any news from a final date was fetched. They d
 
 **Deciding on version 2, after 28 and 29 December only.** Training counts as "helped so far" if the prediction error is lower overall and on both dates, and the average distance from 5-6 over all personas is not worse. Anything else counts as "not shown". This only decides whether to look into a version 2. It is not the final result, which needs all three dates.
 
+### Extra checks, added after seeing 28 and 29 December
+
+Written on 1 January 2027, when the results of 28 and 29 December were already known. On those two days they are therefore **exploratory: checked after seeing the results**. They cannot change the verdict or any measure above.
+
+Code: `src/crossword/evaluation/evidence.py`. It reads saved files only and writes `outputs/evaluation/evidence.md`. All errors are Brier scores on the same tries as the main measure.
+
+1. **Learning curve.** The error of the starting weights and of the weights saved after each of the five rounds.
+2. **Undoing one weight.** Each trained weight in turn goes back to its starting value while the others stay trained. The change in error shows how much the predictions rely on it. Weights work together, so these changes do not add up to the whole improvement.
+3. **Where it predicts better.** First tries and retries, the fan's own topic and other topics, and clues whose answer the headlines check ranked first and all others. In each half a clue counts once per game.
+4. **First games only, and each day separately.** Error, games on 5-6, distance from 5-6, and all three fans together.
+
+**On 2 January the same checks are repeated unchanged**, on that day alone, whatever they show. That is a fairer test, because they were fixed before its news was seen. It is still only one day.
+
+**No other round is ever chosen because of these checks.** The submitted creator is the one after round 5, as frozen before the final dates. On 28 and 29 December the weights after round 4 had a slightly lower error (0.0730 against 0.0743). Switching to them would mean learning from the test.
+
 ### Enjoyability and limitations
 
 - Evaluate whether clues are lively, varied, grounded and fair; passing the structural checker is necessary but insufficient.
@@ -415,10 +430,10 @@ A test suite passing on synthetic data is not a substitute for running the real 
 
 - A repository link containing the final code, instructions to install and run in PowerShell, and a reproducible command for all five learning rounds.
 - Three final puzzle files: `final-1.json`, `final-2.json`, and `final-3.json`, using the official schema and including each persona's actual play.
+- The files to send are in `submission/`. `python -m crossword.evaluation.submission` makes them as exact copies of `outputs/final/`, with only `puzzle_id` changed to `final-1`, `final-2` or `final-3` as the brief asks, and runs the official checker on each.
 - An automatically generated improvement log containing one entry per official training round, including solved counts and what changed.
 - One page explaining key design choices, alternatives rejected, what the creator learned, whether it improved, and where the simulated player differs from a real person.
 - Before sending, run the supplied checker against each of the three final files and preserve the genuine output.
 - Optional simple playable HTML demonstration, if approved and completed after the core requirements.
 
 Submit by email to the address stated in the assignment brief, from the address originally used to apply, with the required exact subject. Do not submit or send anything without my explicit request.
-- The files to send are in `submission/`. `python -m crossword.evaluation.submission` makes them as exact copies of `outputs/final/`, with only `puzzle_id` changed to `final-1`, `final-2` or `final-3` as the brief asks, and runs the official checker on each.
