@@ -89,9 +89,10 @@ def before_after(outputs=OUTPUTS):
     _row(rows, "All three on 5-6 together", {v: both[v]["hits"] / both[v]["sets"] for v in VERSIONS},
          words={v: f"{both[v]['hits']} of {both[v]['sets']}" for v in VERSIONS})
 
+    different = len({word["answer"] for day in days for puzzle in day["puzzles"].values() for word in puzzle["words"]})
     limits = (f"This is {'an early sign' if len(days) < len(FINAL_DATES) else 'a small test'}, not proof: it covers only "
-              f"{len(days)} news {'day' if len(days) == 1 else 'days'} and {results['different_clues']} "
-              "answers, and the fans are AI players, not people")
+              f"{len(days)} news {'day' if len(days) == 1 else 'days'} and {different} "
+              "different answers, and the fans are AI players, not people")
     if worse_days:
         limits += f"; on {' and '.join(worse_days)} the trained creator's scores were further from the target"
     return {"dates": [day["news_date"] for day in days], "planned": len(FINAL_DATES), "rows": rows,

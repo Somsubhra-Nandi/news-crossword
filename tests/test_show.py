@@ -76,6 +76,12 @@ def test_a_date_that_got_worse_is_said_openly(monkeypatch):
     assert result["limits"].count(".") == 1  # one sentence
 
 
+def test_an_answer_used_on_two_days_is_counted_once():
+    answers = {word["answer"] for path in (saved.OUTPUTS / "evaluation").glob("202*.json")
+               for puzzle in saved.read(path)["puzzles"].values() for word in puzzle["words"]}
+    assert f"{len(answers)} different answers" in saved.before_after()["limits"]
+
+
 def test_better_and_worse_point_the_right_way():
     rows = []
     saved._row(rows, "error", {"before": 0.2, "after": 0.1}, "{}", lower_is_better=True)
