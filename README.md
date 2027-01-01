@@ -90,6 +90,20 @@ The untrained and the trained creator each chose a puzzle from the same clues, o
 
 **Limits:** this is an early sign, not proof, because it covers only two days and 22 different answers, the fans are AI players rather than people, and the scores improved on only one of the two days.
 
+### Learning curve
+
+*Exploratory: checked after seeing the results.* This scores the same 28 and 29 December games with the weights saved after each training round. Lower is better.
+
+| Weights | Start | Round 1 | Round 2 | Round 3 | Round 4 | Round 5 |
+|---|---|---|---|---|---|---|
+| Prediction error | 0.098 | 0.085 | 0.079 | 0.077 | 0.073 | 0.074 |
+
+- Most of the gain came early, and round 5 was slightly worse than round 4. The final creator is still round 5's: picking another round now would mean learning from the test.
+- Two learned weights matter most: having read the full article, and being guessable from headlines. Undoing either one raises the error by about 0.01. Undoing the learned starting point would lower it slightly (by 0.001).
+- Retries improved least (0.232 to 0.226, only 29 tries).
+
+The same checks will be repeated unchanged on 2 January. [All the extra checks](outputs/evaluation/evidence.md)
+
 The third test day, 2 January 2027, will be added on 3 January.
 
 ## Where to find things
@@ -101,6 +115,7 @@ The third test day, 2 January 2027, will be added on 3 January.
 | Full before/after report | `outputs/evaluation/report.md` |
 | Design, rules and known limits | `docs/design.md` |
 | News fetching | `src/crossword/news.py` |
+| Extra checks, including the learning curve | `outputs/evaluation/evidence.md` |
 | Picking answers, writing and checking clues | `src/crossword/candidates.py`, `clues.py` |
 | Predicting difficulty, choosing the puzzle | `src/crossword/predict.py`, `choose_grid.py`, `grid.py` |
 | The player and the referee | `src/crossword/player.py`, `referee.py` |
