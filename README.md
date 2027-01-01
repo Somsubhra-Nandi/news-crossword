@@ -103,17 +103,17 @@ The untrained and the trained creator each chose a puzzle from the same clues, o
 - A simple rule is almost as good. Knowing only whether the fan reads that topic and whether the headlines give the answer away, fitted on the same five training rounds, gives 0.078 against the trained creator's 0.074. The rule was better on 28 December and worse on 29 December.
 - Retries improved least (0.232 to 0.226, only 29 tries).
 
-The same checks will be repeated unchanged on 2 January. [All the extra checks](outputs/evaluation/evidence.md)
+The same checks will be repeated unchanged on 31 December. [All the extra checks](outputs/evaluation/evidence.md)
 
 **Limits:** this is an early sign, not proof, because it covers only two days and 22 different answers, the fans are AI players rather than people, and the scores improved on only one of the two days.
 
-The third test day, 2 January 2027, will be added on 3 January.
+The third test day is 31 December. It replaced 2 January because of travel, [before any of its news was fetched](docs/design.md).
 
 ## Where to find things
 
 | What | Where |
 |---|---|
-| **Puzzle files to review**, with each fan's play | `submission/final-1.json` (28 December), `final-2.json` (29 December); `final-3.json` comes on 3 January |
+| **Puzzle files to review**, with each fan's play | `submission/final-1.json` (28 December), `final-2.json` (29 December); `final-3.json` (31 December) comes next |
 | Improvement log, one entry per round | `outputs/training/log.md` |
 | Full before/after report | `outputs/evaluation/report.md` |
 | Extra checks, including the learning curve | `outputs/evaluation/evidence.md` |

@@ -1,6 +1,6 @@
-# Checklist for Sunday, 3 January 2027
+# Checklist for the last run, Friday 1 January 2027
 
-Deadline: 11:59 PM IST. Run everything in PowerShell, in the project folder, in this order.
+The third date was moved from 2 January to 31 December ("The third date changed" in [design.md](design.md)), so everything must be sent on 1 January, before midnight IST. Run everything in PowerShell, in the project folder, in this order.
 
 **Do not edit any file directly in `src/crossword/`, or anything in `outputs/`, before or during the run.** The creator is frozen, and the run refuses to start if its code changed.
 
@@ -17,7 +17,7 @@ git status
 - Check the plan. This is free and opens no news:
 
 ```powershell
-.venv\Scripts\python -m crossword.evaluation.run 2027-01-02
+.venv\Scripts\python -m crossword.evaluation.run 2026-12-31
 ```
 
 It should say 30 games, about $0.48, and a project total of $3.5902.
@@ -25,7 +25,7 @@ It should say 30 games, about $0.48, and a project total of $3.5902.
 ## 2. After 18:00 IST: the real run
 
 ```powershell
-.venv\Scripts\python -m crossword.evaluation.run 2027-01-02 --run --max-dollars 1.40
+.venv\Scripts\python -m crossword.evaluation.run 2026-12-31 --run --max-dollars 1.40
 ```
 
 - The $1.40 covers all three final dates together. 28 and 29 December used $0.76, so about $0.64 is left for this one.
@@ -33,13 +33,7 @@ It should say 30 games, about $0.48, and a project total of $3.5902.
 - It is done when it prints `Game 5 of 5 played by all three personas`, then `Report: outputs/evaluation/report.md`.
 - If it stops, go to [If the run fails halfway](#if-the-run-fails-halfway).
 
-Then see how late the news goes. This is free, because the day is now saved:
-
-```powershell
-.venv\Scripts\python -m crossword.news 2027-01-02 --final-evaluation | Select-String "Latest article"
-```
-
-If it is well before midnight on 2 January, mention that in the README: the free news plan had not shown the whole day yet.
+The line `Latest article available` near the start shows how late the news goes. If it is well before midnight on 31 December, mention that in the README: the free news plan had not shown the whole day yet.
 
 ## 3. The three follow-up commands
 
@@ -51,7 +45,7 @@ All free. Run them in this order:
 .venv\Scripts\python -m crossword.show.page
 ```
 
-The second must say that all three submission files were made. Open `outputs\crossword.html` and check that the 2 January puzzle opens and the "How it learned" tab has a second line. On the "Watch the agents" tab, 2 January must be in the puzzle list.
+The second must say that all three submission files were made. Open `outputs\crossword.html` and check that the 31 December puzzle opens and the "How it learned" tab has a second line. On the "Watch the agents" tab, 31 December must be in the puzzle list.
 
 ## 4. The README tables
 
@@ -64,14 +58,14 @@ Get the numbers. This is free:
 It must say that the figures **match** `outputs/evaluation/results.json`. Then edit `README.md`:
 
 - [ ] **Main result** (top): "three news days", and the new "All fans on 5-6" numbers. Say on which days scores got worse.
-- [ ] **Before and after table:** change the heading to all three days, update every row, and add a "2 January only" row under the other two days.
+- [ ] **Before and after table:** change the heading to all three days, update every row, and add a "31 December only" row under the other two days.
 - [ ] **Verdict:** add the bold sentence from the top of `outputs/evaluation/report.md`, word for word, whatever it says.
-- [ ] **Learning curve table:** add a 2 January row. Its label is "repeat: the checks were fixed before this day's news was seen". Keep the 28 and 29 December row and its "exploratory" label.
-- [ ] Replace "The same checks will be repeated unchanged on 2 January" with what they showed, good or bad (`outputs/evaluation/evidence.md`).
-- [ ] **Simple rule:** add how the trained creator and the two-part rule compared on 2 January, whoever won ("Against simple rules" in `outputs/evaluation/evidence.md`).
+- [ ] **Learning curve table:** add a 31 December row. Its label is "repeat: the checks were fixed before this day's news was seen". Keep the 28 and 29 December row and its "exploratory" label.
+- [ ] Replace "The same checks will be repeated unchanged on 31 December" with what they showed, good or bad (`outputs/evaluation/evidence.md`).
+- [ ] **Simple rule:** add how the trained creator and the two-part rule compared on 31 December, whoever won ("Against simple rules" in `outputs/evaluation/evidence.md`).
 - [ ] **Limits:** use the "not proof" sentence near the end of the replay. It has the new number of days and answers.
-- [ ] Delete "The third test day, 2 January 2027, will be added on 3 January."
-- [ ] **Where to find things:** change "`final-3.json` comes on 3 January" to "`final-3.json` (2 January)".
+- [ ] Replace "The third test day is 31 December..." with one sentence on the change of date and the time of the latest article.
+- [ ] **Where to find things:** change "`final-3.json` (31 December) comes next" to "`final-3.json` (31 December)".
 
 Report the result as it is. Do not rerun the date for a better score, and do not switch to another round's weights.
 
@@ -102,7 +96,7 @@ git diff --cached --stat
 Nothing from `data/` and no `.env` may be listed, and nothing in `outputs/training` or `outputs/creators` may have changed. Then:
 
 ```powershell
-git commit -m "Add the 2 January results and the third puzzle"
+git commit -m "Add the 31 December results and the third puzzle"
 git add README.md
 git commit -m "Update the README with all three test days"
 git status
@@ -129,14 +123,14 @@ The brief also asks for one page on your key choices, what you rejected, what th
 **First, run exactly the same command again.** Every finished game and every usable AI reply is saved, so it carries on and pays for none of them twice:
 
 ```powershell
-.venv\Scripts\python -m crossword.evaluation.run 2027-01-02 --run --max-dollars 1.40
+.venv\Scripts\python -m crossword.evaluation.run 2026-12-31 --run --max-dollars 1.40
 ```
 
 Do this after a lost connection, a closed window, sleep, "too many requests" (wait a minute first) or "Claude stopped early". Never delete anything in `data/` or `outputs/` to make it work.
 
 | Message | What to do |
 |---|---|
-| `can be fetched from 03 January 2027, 18:00 IST` | It is too early. Wait. |
+| `can be fetched from 01 January 2027, 18:00 IST` | It is too early. Wait. |
 | `Free News API answered ...` or `could not reach Free News API` | Wait a few minutes and run it again. The news fetch starts from the beginning, but costs no money. |
 | `only N usable ... articles` | More news may appear later. Fetch again with the command below, then repeat the run. |
 | `did not accept the API key` or a message about credit | Fix the key in `.env` or add credit, then run it again. |
@@ -145,16 +139,16 @@ Do this after a lost connection, a closed window, sleep, "too many requests" (wa
 | `the code changed after the ... creator was frozen` | Run `git status` and `git diff`. Put back any accidental change directly in `src/crossword/`. |
 | The same error twice, or anything else | Stop and read the message. Do not change code to get past it. |
 
-To fetch the news again:
+To fetch the news again (this command only works from 00:00 IST on 2 January, when the whole day is visible):
 
 ```powershell
-.venv\Scripts\python -m crossword.news 2027-01-02 --refetch --final-evaluation
+.venv\Scripts\python -m crossword.news 2026-12-31 --refetch --final-evaluation
 ```
 
 **Only do this before the clues are made.** Check first; this must say `False`:
 
 ```powershell
-Test-Path data\2027-01-02\clues.json
+Test-Path data\2026-12-31\clues.json
 ```
 
 Once clues exist, new articles would no longer match them and the run would refuse to continue.
@@ -167,5 +161,5 @@ Decide by 23:00. Check whether the official game was finished:
 Test-Path outputs\final\final-3.json
 ```
 
-- **`True`:** the third puzzle is complete and can be sent. Only the repeat games are missing. Do steps 3 to 8. The report will correctly say that 2 of 3 dates are done, so keep the two-day tables and say in the README that the 2 January repeats did not finish.
+- **`True`:** the third puzzle is complete and can be sent. Only the repeat games are missing. Do steps 3 to 8. The report will correctly say that 2 of 3 dates are done, so keep the two-day tables and say in the README that the 31 December repeats did not finish.
 - **`False`:** there is no third puzzle. Push what you have and say so openly in the README and the email. Do not write one by hand or use another date.
