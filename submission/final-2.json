@@ -1,0 +1,256 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2026-12-29",
+  "grid": [
+    "S#GEMINI#",
+    "U#####U##",
+    "H#####R##",
+    "A#CARLSEN",
+    "N##N##E#O",
+    "ALIA##R#E",
+    "###N##Y#L",
+    "RAMDEV###",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "SUHANA",
+      "clue": "Newcomer listed in a cast with Deepika Padukone, earning Rs 178.50 crore",
+      "topic": "entertainment",
+      "source": {
+        "title": "King Box Office: Shah Rukh Khan starrer posts Rs. 14.50 Cr on Monday in India, Rs. 179 Cr in 5 days",
+        "url": "https://www.pinkvilla.com/entertainment/box-office/king-box-office-shah-rukh-khan-starrer-posts-rs-14-50-cr-on-monday-in-india-rs-179-cr-in-5-days-1407183",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "GEMINI",
+      "clue": "Google's family of AI models, hosted in a cloud testing environment",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Google says hacker exploited employee credential to copy code from two Gemini AI models",
+        "url": "https://www.cnbctv18.com/technology/google-says-hacker-exploited-employee-credential-to-copy-code-from-two-gemini-ai-models-20062365.htm",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "NURSERY",
+      "clue": "Shami says that in politics, he is still at this early \"stage\"",
+      "topic": "sports",
+      "source": {
+        "title": "Shami On New Political Pitch: 'I Am A Quick Learner'",
+        "url": "https://www.rediff.com/cricket/report/mohammed-shami-on-new-political-pitch-i-am-a-quick-learner/20261229.htm",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 3,
+      "answer": "CARLSEN",
+      "clue": "Norwegian chess legend who was forced to resign against Praggnanandhaa",
+      "topic": "sports",
+      "source": {
+        "title": "Praggnanandhaa stuns Carlsen; placed in top-10 on first day of World Blitz Chess Championship",
+        "url": "https://www.thehansindia.com/sports/praggnanandhaa-stuns-carlsen-placed-in-top-10-on-first-day-of-world-blitz-chess-championship-1157325",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 4,
+      "answer": "ANAND",
+      "clue": "Five-time world chess champion who now serves as FIDE deputy president",
+      "topic": "sports",
+      "source": {
+        "title": "Major Boost For Tata Steel Chess India With FIDE Circuit Inclusion",
+        "url": "https://www.rediff.com/sports/report/tata-steel-chess-india-joins-fide-circuit-elevating-global-chess/20261229.htm",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "NOEL",
+      "clue": "First name of the objector to Chandrasekaran's new five-year term",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Tata Trusts to meet on January 4 amid dispute, Charity Commissioner gives trustees January 15 deadline",
+        "url": "https://news24online.com/business/tata-trusts-to-meet-on-january-4-amid-dispute-charity-commissioner-gives-trustees-january-15-deadline/966889/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "ALIA",
+      "clue": "Who reportedly feared her chat-show remarks could be taken out of context?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Did Alia Bhatt ask for her episode on Koffee with Karan 9 to be shelved? Here’s what we know",
+        "url": "https://www.pinkvilla.com/cinema/did-alia-bhatt-ask-for-her-episode-on-koffee-with-karan-9-to-be-shelved-heres-what-we-know-1407192",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "RAMDEV",
+      "clue": "Who joined Mohan Bhagwat at Kolkata's Brigade Parade Grounds recitation?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Suvendu: UCC in Bengal Within 3 Months, 'Vande Mataram' Mandatory in Schools",
+        "url": "https://www.asianage.com/nation/politics/suvendu-vows-ucc-in-bengal-within-3-months-makes-vande-mataram-mandatory-in-schools-2018416",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "CARLSEN"
+        },
+        {
+          "word": "5D",
+          "guess": "ANAND"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": "NURSERY"
+        },
+        {
+          "word": "1D",
+          "guess": "SUHANA"
+        },
+        {
+          "word": "2A",
+          "guess": "GEMINI"
+        },
+        {
+          "word": "7A",
+          "guess": "ALIA"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "SUHANA"
+        },
+        {
+          "word": "7A",
+          "guess": "ALIA"
+        },
+        {
+          "word": "2A",
+          "guess": "GEMINI"
+        },
+        {
+          "word": "3D",
+          "guess": "NASCENT"
+        },
+        {
+          "word": "4A",
+          "guess": "CARLSEN"
+        },
+        {
+          "word": "5D",
+          "guess": "ANAND"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "GEMINI"
+        },
+        {
+          "word": "3D",
+          "guess": "NEWBORN"
+        },
+        {
+          "word": "4A",
+          "guess": "CARLSEN"
+        },
+        {
+          "word": "1D",
+          "guess": "SUHANA"
+        },
+        {
+          "word": "5D",
+          "guess": "ANAND"
+        },
+        {
+          "word": "8A",
+          "guess": "RAMDEV"
+        },
+        {
+          "word": "7A",
+          "guess": "ALIA"
+        },
+        {
+          "word": "6D",
+          "guess": "NOEL"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

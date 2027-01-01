@@ -421,3 +421,4 @@ A test suite passing on synthetic data is not a substitute for running the real 
 - Optional simple playable HTML demonstration, if approved and completed after the core requirements.
 
 Submit by email to the address stated in the assignment brief, from the address originally used to apply, with the required exact subject. Do not submit or send anything without my explicit request.
+- The files to send are in `submission/`. `python -m crossword.evaluation.submission` makes them as exact copies of `outputs/final/`, with only `puzzle_id` changed to `final-1`, `final-2` or `final-3` as the brief asks, and runs the official checker on each.
