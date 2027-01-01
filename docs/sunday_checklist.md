@@ -51,7 +51,7 @@ All free. Run them in this order:
 .venv\Scripts\python -m crossword.show.page
 ```
 
-The second must say that all three submission files were made. Open `outputs\crossword.html` and check that the 2 January puzzle opens and the "How it learned" tab has a second line.
+The second must say that all three submission files were made. Open `outputs\crossword.html` and check that the 2 January puzzle opens and the "How it learned" tab has a second line. On the "Watch the agents" tab, 2 January must be in the puzzle list.
 
 ## 4. The README tables
 
@@ -68,6 +68,7 @@ It must say that the figures **match** `outputs/evaluation/results.json`. Then e
 - [ ] **Verdict:** add the bold sentence from the top of `outputs/evaluation/report.md`, word for word, whatever it says.
 - [ ] **Learning curve table:** add a 2 January row. Its label is "repeat: the checks were fixed before this day's news was seen". Keep the 28 and 29 December row and its "exploratory" label.
 - [ ] Replace "The same checks will be repeated unchanged on 2 January" with what they showed, good or bad (`outputs/evaluation/evidence.md`).
+- [ ] **Simple rule:** add how the trained creator and the two-part rule compared on 2 January, whoever won ("Against simple rules" in `outputs/evaluation/evidence.md`).
 - [ ] **Limits:** use the "not proof" sentence near the end of the replay. It has the new number of days and answers.
 - [ ] Delete "The third test day, 2 January 2027, will be added on 3 January."
 - [ ] **Where to find things:** change "`final-3.json` comes on 3 January" to "`final-3.json` (2 January)".
