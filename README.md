@@ -2,7 +2,7 @@
 
 An AI **creator** turns one day's news into a 9×9 crossword of 8 words, and an AI **player** solves it as three separate fans: sports, entertainment and current affairs. The goal is for every fan to solve **5 or 6 of the 8 words**. After each day, the creator learns from the real games how hard its clues are, with no human changes.
 
-**Play it:** download `outputs/crossword.html` and open it in any browser. It needs no keys, no installation and no internet. You can also watch each AI fan play, guess by guess, and see what learning changed.
+**Play it:** open <https://news-crossword-indol.vercel.app>, or download `outputs/crossword.html` and open it in any browser. It needs no keys, no installation and no internet. You can also watch each AI fan play, guess by guess, and see what learning changed.
 
 **Puzzle files to review:** they are in [`submission/`](submission/), one JSON file per day, with each fan's play.
 
