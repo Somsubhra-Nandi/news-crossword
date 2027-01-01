@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- Blocks every download, so the page really is self-contained. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>News Crossword</title>
+<style>
+:root {
+  color-scheme: light;
+  --paper: #ffffff; --ink: #16191d; --soft: #5b636d; --line: #d9dde2; --wash: #f3f5f7;
+  --word: #cfe6f5; --here: #0b5c8a; --good: #1c6b45; --good-wash: #e0f1e7; --bad: #b4231f;
+  --serif: Charter, "Iowan Old Style", "Source Serif Pro", Cambria, Georgia, serif;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+  --cell: 40px;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.5 var(--sans); -webkit-text-size-adjust: 100%; }
+button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; touch-action: manipulation; }
+:focus-visible { outline: 3px solid var(--here); outline-offset: 2px; }
+h1, h2, h3 { font-family: var(--serif); line-height: 1.2; margin: 0; text-wrap: balance; }
+.wrap { max-width: 1080px; margin: 0 auto; padding: 0 16px; }
+
+header { border-bottom: 2px solid var(--ink); }
+header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 52px; }
+h1 { font-size: 21px; letter-spacing: -.01em; white-space: nowrap; }
+.tabs { display: flex; align-self: stretch; gap: 16px; }
+.tabs button { font-size: 15px; color: var(--soft); border-bottom: 3px solid transparent; border-top: 3px solid transparent; white-space: nowrap; }
+.tabs [aria-selected=true] { color: var(--ink); font-weight: 600; border-bottom-color: var(--ink); }
+
+.days { display: flex; gap: 8px; padding: 10px 0; }
+.days button { flex: 1; max-width: 190px; min-height: 44px; padding: 3px 6px; border: 1px solid var(--line); border-radius: 6px; font-size: 14px; line-height: 1.25; }
+.days small { display: block; font-size: 12px; color: var(--soft); }
+.days [aria-pressed=true] { background: var(--ink); border-color: var(--ink); color: #fff; }
+.days [aria-pressed=true] small { color: #d5dae0; }
+.days :disabled { background: var(--wash); color: var(--soft); cursor: default; }
+
+/* ----- Board ----- */
+.board { display: grid; width: max-content; margin: 2px auto 0; user-select: none; -webkit-user-select: none; }
+.cell { position: relative; width: calc(var(--cell) + 1px); height: calc(var(--cell) + 1px); border: 1px solid var(--ink); background: #fff;
+  display: grid; place-items: center; font-size: calc(var(--cell) * .56); font-weight: 600; line-height: 1; cursor: pointer;
+  touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+.cell i { position: absolute; top: 2px; left: 3px; font: 500 max(9px, calc(var(--cell) * .24))/1 var(--sans); }
+.cell.word { background: var(--word); }
+.cell.sure { color: var(--good); }
+.cell.wrong { color: var(--bad); }
+.cell.here { background: var(--here); color: #fff; }
+.cell.shown::after { content: ""; position: absolute; right: 3px; bottom: 3px; width: 6px; height: 6px; border-radius: 50%; background: currentColor; opacity: .6; }
+.cell.wrong::before { content: ""; position: absolute; inset: 0; background: linear-gradient(to top right, transparent 48%, currentColor 48% 52%, transparent 52%); }
+.cell:focus-visible { outline: none; }
+.cell.missed { background: #fbe9e7; color: var(--bad); }
+
+.actions { display: flex; gap: 8px; justify-content: center; margin: 12px auto; }
+.actions button, .plain { min-height: 44px; padding: 0 16px; border: 1px solid var(--line); border-radius: 6px; font-size: 15px; background: #fff; }
+.actions button:hover, .plain:hover { border-color: var(--ink); }
+.holder { position: relative; }
+.menu { position: absolute; z-index: 15; bottom: 48px; left: 0; width: 168px; background: #fff; border: 1px solid var(--ink); border-radius: 6px; padding: 4px; box-shadow: 0 8px 24px #16191d2e; }
+.actions .menu button { display: block; width: 100%; text-align: left; border: 0; padding: 0 12px; }
+.actions .menu button:hover { background: var(--wash); }
+
+/* ----- Clue bar and keyboard ----- */
+.bar { display: flex; align-items: center; background: var(--word); border-radius: 6px; min-height: 56px; }
+.bar button { min-width: 44px; align-self: stretch; font-size: 24px; line-height: 1; }
+.bar .now { flex: 1; min-width: 0; min-height: 52px; padding: 5px 0; text-align: left; font-size: 16px; line-height: 1.3; }
+.bar b { margin-right: 6px; white-space: nowrap; }
+.keys { display: none; user-select: none; -webkit-user-select: none; }
+.keys div { display: flex; justify-content: center; gap: 5px; margin-top: 6px; }
+.keys button { flex: 1 1 0; max-width: 56px; height: 44px; border-radius: 5px; background: #fff; font-size: 18px; font-weight: 500; box-shadow: 0 1px 0 #9aa3ad; }
+.keys button:active { background: #c5ccd4; }
+.keys .wide { flex: 1.6 1 0; max-width: 84px; background: #dbe0e6; font-size: 20px; }
+
+.clues h3 { font-size: 18px; padding-bottom: 6px; border-bottom: 1px solid var(--ink); }
+.clues ol { list-style: none; margin: 0 0 20px; padding: 0; }
+.clues li button { display: flex; gap: 10px; width: 100%; text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--line); line-height: 1.4; }
+.clues li b { min-width: 16px; }
+.clues li button:hover { background: var(--wash); }
+.clues .full span { color: var(--soft); }
+.clues .current button { background: var(--word); }
+.clues .current span { color: var(--ink); }
+
+.toast { position: fixed; z-index: 20; left: 50%; top: 64px; transform: translateX(-50%); width: max-content; max-width: calc(100vw - 32px); background: var(--ink); color: #fff; padding: 10px 16px; border-radius: 6px; font-size: 15px; opacity: 0; pointer-events: none; transition: opacity .15s; }
+.toast.on { opacity: 1; }
+dialog { border: 1px solid var(--ink); border-radius: 10px; padding: 22px; max-width: min(360px, calc(100vw - 32px)); color: inherit; }
+dialog::backdrop { background: #16191d80; }
+dialog p { margin: 8px 0 18px; }
+dialog div { display: flex; gap: 8px; }
+dialog button { flex: 1; white-space: nowrap; }
+.plain.main { background: var(--ink); color: #fff; border-color: var(--ink); }
+.plain.main:hover { background: #333a42; }
+
+/* ----- Results ----- */
+#results { outline: none; }
+#results h2 { font-size: 26px; }
+#results h3 { font-size: 20px; }
+.score { display: grid; grid-template-columns: repeat(4, 1fr); margin: 14px 0 8px; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+.score div { padding: 10px 4px 9px; text-align: center; font-size: 13px; line-height: 1.25; border-left: 1px solid var(--line); }
+.score div:first-child { background: var(--ink); color: #fff; border: 0; }
+.score strong { display: block; font: 700 30px/1.1 var(--serif); }
+.share { display: grid; gap: 10px; margin: 16px 0 24px; }
+.share pre { margin: 0; padding: 12px; background: var(--wash); border-radius: 6px; font: 14px/1.55 var(--sans); white-space: pre-wrap; user-select: all; -webkit-user-select: all; }
+.row { display: grid; grid-template-columns: 1fr repeat(4, 44px); gap: 0 2px; padding: 10px 0; border-bottom: 1px solid var(--line); align-items: center; }
+.row.top { font-size: 12px; color: var(--soft); padding: 4px 0; border-color: var(--ink); text-align: center; }
+.row b { overflow-wrap: anywhere; }
+.row b small { color: var(--soft); font-weight: 400; margin-right: 6px; }
+.row p { grid-column: 1 / -1; margin: 3px 0 0; font-size: 15px; line-height: 1.4; }
+.row a { color: var(--here); }
+.mark { text-align: center; font-size: 18px; font-weight: 700; color: var(--good); }
+.mark.no { color: var(--bad); font-weight: 400; }
+.mark.help, .mark.none { color: var(--soft); font-weight: 400; }
+.note { color: var(--soft); font-size: 14px; }
+
+/* ----- How it learned ----- */
+.story { max-width: 720px; padding-top: 24px; padding-bottom: 48px; }
+.story h2 { font-size: 25px; margin: 34px 0 6px; }
+.story h2:first-child { margin-top: 0; }
+.story p { margin: 6px 0 12px; max-width: 64ch; }
+table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+th { text-align: center; font-size: 13px; font-weight: 500; color: var(--soft); padding: 6px 2px; border-bottom: 1px solid var(--ink); vertical-align: bottom; line-height: 1.25; }
+td { text-align: center; padding: 9px 2px; }
+th:first-child, td:first-child { text-align: left; }
+.rounds td { padding-bottom: 2px; }
+.rounds .why td { padding: 0 0 10px; border-bottom: 1px solid var(--line); color: var(--soft); font-size: 14px; line-height: 1.4; }
+.hit { display: inline-block; min-width: 30px; padding: 1px 6px; border-radius: 5px; background: var(--good-wash); color: var(--good); font-weight: 700; }
+.compare td { border-bottom: 1px solid var(--line); line-height: 1.35; }
+.compare td:nth-child(n+2) { white-space: nowrap; padding-left: 6px; }
+.compare .better { color: var(--good); font-weight: 600; }
+.compare .worse { color: var(--bad); font-weight: 600; }
+.limits { border-left: 3px solid var(--ink); padding-left: 14px; }
+
+/* ----- Phones and tablets: the clue and the keyboard stay at the bottom ----- */
+@media (pointer: coarse), (max-width: 719px) {
+  .keys { display: block; }
+  .dock { position: fixed; z-index: 10; left: 0; right: 0; bottom: 0; background: #e9ecf0; border-top: 1px solid var(--line); padding: 6px 6px calc(8px + env(safe-area-inset-bottom)); }
+  .dock > * { max-width: 560px; margin-left: auto; margin-right: auto; }
+  .play { padding-bottom: 32px; }
+  .playing .play { padding-bottom: 250px; }
+  .toast { top: 0; left: 0; right: 0; transform: none; width: auto; max-width: none; border-radius: 0; min-height: 52px; display: grid; place-items: center; text-align: center; }
+  #results { padding-top: 22px; }
+}
+@media (min-width: 720px) {
+  h1 { font-size: 27px; }
+  header .wrap { min-height: 64px; }
+  .tabs { gap: 24px; }
+  .tabs button { font-size: 16px; }
+  .days { padding: 16px 0 20px; }
+  .columns { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 40px; align-items: start; padding-bottom: 32px; }
+  .left { width: calc(var(--cell) * 9 + 1px); min-width: 320px; }
+  .row { grid-template-columns: 1fr repeat(4, 64px); }
+  .row.top { font-size: 13px; }
+  .share { grid-template-columns: 1fr auto; align-items: start; }
+}
+@media (pointer: fine) and (min-width: 720px) { .bar { margin-bottom: 14px; } }
+@media (min-width: 960px) { .clues { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; } }
+@media (max-width: 374px) { h1 { font-size: 18px; } .tabs { gap: 10px; } .tabs button { font-size: 14px; } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>News Crossword</h1>
+  <div class="tabs" role="tablist">
+    <button role="tab" id="tab-play" aria-controls="play" aria-selected="true">Play</button>
+    <button role="tab" id="tab-learned" aria-controls="learned" aria-selected="false" tabindex="-1">How it learned</button>
+  </div>
+</div></header>
+<noscript><p class="wrap">This puzzle needs JavaScript to be turned on.</p></noscript>
+
+<main>
+<div id="play" class="wrap play" role="tabpanel" aria-labelledby="tab-play">
+  <nav class="days" aria-label="Choose a puzzle"></nav>
+  <div class="columns">
+    <div class="left">
+      <div class="dock">
+        <div class="bar">
+          <button id="previous" aria-label="Previous clue">&#8249;</button>
+          <button class="now" id="now" title="Switch direction"></button>
+          <button id="next" aria-label="Next clue">&#8250;</button>
+        </div>
+        <div class="keys" role="group" aria-label="Keyboard"></div>
+      </div>
+      <div class="board" role="group" aria-label="Crossword grid"></div>
+      <div class="actions">
+        <div class="holder"><button data-menu="check" aria-expanded="false">Check</button>
+          <div class="menu" id="check" hidden><button data-do="check-word">This word</button><button data-do="check-all">Whole puzzle</button></div></div>
+        <div class="holder"><button data-menu="reveal" aria-expanded="false">Reveal</button>
+          <div class="menu" id="reveal" hidden><button data-do="reveal-letter">This letter</button><button data-do="reveal-word">This word</button></div></div>
+        <button data-do="give-up">Give up</button>
+      </div>
+    </div>
+    <section class="clues" aria-label="Clues"></section>
+    <section id="results" aria-label="Your result" tabindex="-1" hidden></section>
+  </div>
+</div>
+<div id="learned" class="wrap story" role="tabpanel" aria-labelledby="tab-learned" hidden></div>
+</main>
+
+<div class="toast" role="status"></div>
+<dialog aria-labelledby="ask"><h2 id="ask">See the answers?</h2><p></p>
+  <div><button class="plain" value="no">Keep playing</button><button class="plain main" value="yes">Show answers</button></div></dialog>
+
+<script type="application/json" id="data">__DATA__</script>
+<script>
+"use strict";
+const data = JSON.parse(document.getElementById("data").textContent);
+const $ = (selector) => document.querySelector(selector);
+
+function make(tag, className, text) {  // text is never treated as HTML
+  const node = document.createElement(tag);
+  if (className) node.className = className;
+  if (text !== undefined) node.textContent = text;
+  return node;
+}
+const unseal = (text) => JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(text), (c) => c.charCodeAt(0))));
+const plural = (n, word) => `${n} ${word}${n === 1 ? "" : "s"}`;
+
+// ----- The open puzzle -----
+let puzzle, secret, cells, words, state, at, word;  // at: the chosen cell. word: the chosen word.
+const store = (id) => "news-crossword:" + id;
+
+function load(id) {
+  try { return JSON.parse(localStorage.getItem(store(id))); } catch { return null; }
+}
+function save() {  // some phones do not allow storage for local files; the game still works without it
+  try { localStorage.setItem(store(puzzle.id), JSON.stringify(state)); } catch { /* not saved */ }
+}
+
+function open(next) {
+  puzzle = next;
+  secret = unseal(puzzle.sealed);
+  cells = new Map();
+  words = puzzle.words.map((w) => ({...w, cells: []}));
+  for (const w of words) {
+    for (let i = 0; i < w.length; i++) {
+      const row = w.row + (w.down ? i : 0), col = w.col + (w.down ? 0 : i), key = row + "," + col;
+      if (!cells.has(key)) cells.set(key, {key, row, col, words: [], answer: secret.answers[w.id][i]});
+      const cell = cells.get(key);
+      cell.words.push(w);
+      if (i === 0) cell.number = parseInt(w.id, 10);
+      w.cells.push(cell);
+    }
+  }
+  words.sort((a, b) => a.down - b.down || parseInt(a.id, 10) - parseInt(b.id, 10));  // the order of the clue list
+  // sure: checked and right. shown: revealed. helped: words with a reveal. done: words solved alone, once finished.
+  const fresh = {letters: {}, sure: {}, shown: {}, wrong: {}, helped: [], checks: 0, done: null};
+  state = {...fresh, ...load(puzzle.id)};
+  word = words.find((w) => !isFull(w)) || words[0];
+  at = word.cells[0];
+  drawDays(); drawBoard(); drawClues(); fit(); refresh();
+  if (state.done) drawResults(); else $("#results").hidden = true;
+}
+
+const isFull = (w) => w.cells.every((c) => state.letters[c.key]);
+const isRight = (w) => w.cells.every((c) => state.letters[c.key] === c.answer);
+const solvedAlone = () => words.filter((w) => isRight(w) && !state.helped.includes(w.id)).map((w) => w.id);
+
+// ----- Drawing -----
+function drawDays() {
+  $(".days").replaceChildren(...data.puzzles.map((p) => {
+    const saved = p.id && load(p.id);
+    let note = p.coming || "8 words";
+    if (saved && saved.done) note = `You got ${saved.done.length} of ${p.words.length}`;
+    else if (saved && Object.keys(saved.letters).length) note = "In progress";
+    const button = make("button", "", p.day);
+    button.append(make("small", "", note));
+    button.disabled = !!p.coming;
+    button.setAttribute("aria-pressed", p === puzzle);
+    button.onclick = () => { if (p !== puzzle) open(p); };
+    return button;
+  }));
+}
+
+function drawBoard() {
+  const all = [...cells.values()].sort((a, b) => a.row - b.row || a.col - b.col);
+  const top = Math.min(...all.map((c) => c.row)), left = Math.min(...all.map((c) => c.col));
+  puzzle.rows = Math.max(...all.map((c) => c.row)) - top + 1;
+  puzzle.cols = Math.max(...all.map((c) => c.col)) - left + 1;
+  const board = $(".board");
+  board.style.gridTemplateColumns = `repeat(${puzzle.cols}, var(--cell))`;
+  board.style.gridTemplateRows = `repeat(${puzzle.rows}, var(--cell))`;
+  board.replaceChildren(...all.map((cell) => {
+    const node = make("div", "cell");
+    node.setAttribute("role", "button");
+    node.style.gridArea = `${cell.row - top + 1} / ${cell.col - left + 1}`;
+    if (cell.number) node.append(make("i", "", cell.number));
+    node.append(make("span"));
+    node.onclick = () => tap(cell);
+    cell.node = node;
+    return node;
+  }));
+}
+
+function drawClues() {
+  $(".clues").replaceChildren(...[["Across", false], ["Down", true]].map(([name, down]) => {
+    const box = make("div"), list = make("ol");
+    for (const w of words.filter((some) => some.down === down)) {
+      const item = make("li"), button = make("button");
+      button.append(make("b", "", parseInt(w.id, 10)), make("span", "", `${w.clue} (${w.length})`));
+      button.onclick = () => { scrollTo({top: 0}); choose(w); };
+      item.append(button);
+      w.item = item;
+      list.append(item);
+    }
+    box.append(make("h3", "", name), list);
+    return box;
+  }));
+}
+
+const docked = () => getComputedStyle($(".dock")).position === "fixed";
+
+function fit() {  // the biggest squares that fit next to the clue and the keyboard
+  const phone = docked(), narrow = innerWidth < 720;
+  const wide = narrow ? document.documentElement.clientWidth - 33 : Math.min(500, innerWidth * .48);
+  const high = phone && !state.done ? innerHeight - 385 : innerHeight - 320;
+  const size = Math.min(wide / puzzle.cols, Math.max(high / puzzle.rows, 34), 54);
+  document.documentElement.style.setProperty("--cell", Math.floor(size) + "px");
+}
+
+function refresh() {
+  const over = !!state.done;
+  document.body.classList.toggle("playing", !over);
+  for (const part of [".dock", ".actions", ".clues"]) $(part).hidden = over;
+  for (const cell of cells.values()) {
+    const key = cell.key, letter = state.letters[key] || "", wrong = !over && state.wrong[key];
+    cell.node.lastChild.textContent = over ? cell.answer : letter;
+    cell.node.className = ["cell", !over && word.cells.includes(cell) && "word", !over && cell === at && "here",
+      state.sure[key] && !state.shown[key] && "sure", state.shown[key] && "shown", wrong && "wrong",
+      over && letter !== cell.answer && "missed"].filter(Boolean).join(" ");
+    cell.node.tabIndex = !over && cell === at ? 0 : -1;
+    const names = cell.words.map((w) => `${parseInt(w.id, 10)} ${w.down ? "down" : "across"}`).join(" and ");
+    cell.node.setAttribute("aria-label", `${names}, ${over ? cell.answer : letter || "empty"}${wrong ? ", wrong" : ""}`);
+  }
+  for (const w of words) w.item.className = [w === word && "current", isFull(w) && "full"].filter(Boolean).join(" ");
+  $("#now").replaceChildren(make("b", "", `${parseInt(word.id, 10)} ${word.down ? "Down" : "Across"}`), `${word.clue} (${word.length})`);
+}
+
+// ----- Moving -----
+function tap(cell) {
+  if (state.done) return;
+  if (cell === at) { turn(); return; }
+  if (!cell.words.includes(word)) word = cell.words[0];
+  at = cell;
+  moved();
+}
+function turn() {
+  const other = at.words.find((w) => w !== word);
+  if (other) { word = other; moved(); }
+}
+function choose(w) {
+  word = w;
+  at = w.cells[0];
+  moved();
+}
+function moved() {
+  const typing = document.activeElement.classList.contains("cell");
+  refresh();
+  if (typing) at.node.focus({preventScroll: true});
+  if (!docked()) return;
+  const square = at.node.getBoundingClientRect(), room = $(".dock").getBoundingClientRect().top;
+  if (square.top < 0 || square.bottom > room) scrollBy({top: square.bottom - room + 60, behavior: "smooth"});
+}
+const step = (by) => choose(words[(words.indexOf(word) + by + words.length) % words.length]);
+
+function arrow(down, by) {
+  const along = at.words.find((w) => w.down === down);
+  if (along && along !== word) { word = along; moved(); return; }  // the first press only turns
+  for (let i = by; Math.abs(i) < 9; i += by) {  // jump over gaps
+    const cell = cells.get((at.row + (down ? i : 0)) + "," + (at.col + (down ? 0 : i)));
+    if (!cell) continue;
+    at = cell;
+    if (!cell.words.includes(word)) word = cell.words.find((w) => w.down === down) || cell.words[0];
+    moved();
+    return;
+  }
+}
+
+// ----- Typing -----
+const fixed = (cell) => state.sure[cell.key] || state.shown[cell.key];
+
+function type(letter) {
+  if (state.done) return;
+  const wasFull = words.every(isFull);
+  if (!fixed(at)) { state.letters[at.key] = letter; delete state.wrong[at.key]; }
+  // One square at a time, even over letters from crossing words, so a whole word can always be typed.
+  const after = word.cells[word.cells.indexOf(at) + 1];
+  if (after) at = after;
+  else if (isFull(word)) {  // the end of the word: go to the next one with a gap
+    const next = words.slice(words.indexOf(word) + 1).concat(words).find((w) => !isFull(w));
+    if (next) { word = next; at = next.cells[0]; }
+  } else at = word.cells.find((c) => !state.letters[c.key]);
+  changed();
+  if (!state.done && !wasFull && words.every(isFull)) say("The grid is full, but something is not right. Try Check.");
+}
+function erase() {
+  if (state.done) return;
+  const index = word.cells.indexOf(at);
+  if ((!state.letters[at.key] || fixed(at)) && index > 0) at = word.cells[index - 1];
+  if (!fixed(at)) { delete state.letters[at.key]; delete state.wrong[at.key]; }
+  changed();
+}
+function changed() {
+  if (words.every(isRight)) { finish(); return; }
+  save(); moved();
+}
+
+// ----- Check, reveal and finish -----
+function check(some) {
+  const filled = some.filter((c) => state.letters[c.key]);
+  if (!filled.length) { say("There is nothing to check yet."); return; }
+  let wrong = 0;
+  for (const c of filled) {
+    if (state.letters[c.key] === c.answer) state.sure[c.key] = true;
+    else { state.wrong[c.key] = true; wrong++; }
+  }
+  state.checks++;
+  save(); refresh();
+  say(wrong ? `${plural(wrong, "letter")} ${wrong === 1 ? "is" : "are"} wrong.` : "Right so far.");
+}
+function reveal(some) {
+  const needed = some.filter((c) => !fixed(c));
+  if (!needed.length) { say("You already know that is right."); return; }
+  for (const c of needed) {
+    state.letters[c.key] = c.answer;
+    state.shown[c.key] = true;
+    delete state.wrong[c.key];
+  }
+  if (!state.helped.includes(word.id)) state.helped.push(word.id);
+  at = word.cells.find((c) => !state.letters[c.key]) || at;
+  changed();
+}
+function finish() {
+  state.done = solvedAlone();
+  save(); drawDays(); refresh(); fit(); drawResults();
+  $("#results").focus({preventScroll: true});
+  scrollTo({top: innerWidth < 720 ? $("#results").offsetTop - 12 : 0, behavior: "smooth"});
+}
+
+function resultText() {
+  const marks = words.map((w) => `${w.id} ${state.done.includes(w.id) ? "\u2705" : state.helped.includes(w.id) ? "\uD83D\uDCA1" : "\u274C"}`);
+  const help = [state.checks && plural(state.checks, "check"),
+    state.helped.length && `${plural(state.helped.length, "word")} with a reveal`].filter(Boolean);
+  return [`News Crossword, ${puzzle.date}`,
+    `I solved ${state.done.length} of ${words.length} (${help.join(", ") || "no help used"})`,
+    marks.slice(0, 4).join("  "), marks.slice(4).join("  ")].join("\n");
+}
+
+async function copy(text) {
+  try { await navigator.clipboard.writeText(text); return true; } catch { /* try the older way */ }
+  const box = make("textarea");
+  box.value = text;
+  box.style.cssText = "position:fixed;top:0;opacity:0";
+  document.body.append(box);
+  box.select();
+  let worked = false;
+  try { worked = document.execCommand("copy"); } catch { /* the text can still be selected by hand */ }
+  box.remove();
+  return worked;
+}
+
+const SIGNS = {yes: "\u2713", no: "\u2717", help: "\u25D0", none: "\u2013"};
+function mark(kind, label) {
+  const node = make("span", "mark " + kind, SIGNS[kind]);
+  node.setAttribute("role", "img");
+  node.setAttribute("aria-label", label);
+  node.title = label;
+  return node;
+}
+
+function drawResults() {
+  const mine = state.done.length, score = make("div", "score");
+  const tile = (number, name) => { const box = make("div", "", name); box.prepend(make("strong", "", number)); score.append(box); };
+  tile(mine, "You");
+  for (const fan of data.fans) tile(secret.fans[fan.id].score, fan.name);
+  const beaten = data.fans.filter((f) => mine > secret.fans[f.id].score).length;
+
+  const share = make("div", "share"), text = make("pre", "", resultText()), button = make("button", "plain main", "Copy my result");
+  button.onclick = async () => {
+    const worked = await copy(text.textContent);
+    say(worked ? "Copied. Paste it in a message." : "Press and hold the text to copy it.");
+    if (!worked) return;
+    button.textContent = "Copied";
+    setTimeout(() => { button.textContent = "Copy my result"; }, 2500);
+  };
+  share.append(text, button);
+
+  const table = make("div"), top = make("div", "row top");
+  top.append(make("span"), ...["You", "Sports", "Ent.", "Affairs"].map((name) => make("span", "", name)));
+  table.append(top);
+  for (const w of words) {
+    const row = make("div", "row"), name = make("b", "", secret.answers[w.id]);
+    name.prepend(make("small", "", w.id));
+    row.append(name, state.done.includes(w.id) ? mark("yes", "You solved it")
+      : state.helped.includes(w.id) ? mark("help", "You used a reveal") : mark("no", "You missed it"));
+    for (const fan of data.fans) {
+      const {solved, tried} = secret.fans[fan.id];
+      row.append(solved.includes(w.id) ? mark("yes", `${fan.name} solved it`)
+        : tried.includes(w.id) ? mark("no", `${fan.name} missed it`) : mark("none", `${fan.name} did not try it`));
+    }
+    const news = secret.news[w.id], link = make("a", "", news.title), source = make("p");
+    if (/^https?:\/\//.test(news.url)) link.href = news.url;
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+    source.append(link);
+    row.append(make("p", "", w.clue), source);
+    table.append(row);
+  }
+
+  const again = make("button", "plain", "Clear and play again");
+  again.onclick = () => {
+    try { localStorage.removeItem(store(puzzle.id)); } catch { /* nothing was saved */ }
+    open(puzzle);
+    scrollTo({top: 0});
+  };
+  $("#results").replaceChildren(
+    make("h2", "", `You solved ${mine} of ${words.length}`), score,
+    make("p", "", beaten ? `You beat ${beaten === 3 ? "all 3" : `${beaten} of the 3`} AI fans.` : "None of the 3 AI fans scored lower than you."),
+    share, make("h3", "", "Word by word"), table,
+    make("p", "note", "\u2713 solved \u00A0 \u2717 missed \u00A0 \u25D0 used a reveal \u00A0 \u2013 not tried"),
+    make("p", "note", "Each AI fan read every story on its own topic that day, and only the headlines of the rest. Words where you used a reveal do not count towards your score."),
+    again);
+  $("#results").hidden = false;
+}
+
+// ----- Messages and menus -----
+let timer;
+function say(text) {
+  const toast = $(".toast");
+  toast.textContent = text;
+  toast.classList.add("on");
+  clearTimeout(timer);
+  timer = setTimeout(() => toast.classList.remove("on"), 2600);
+}
+function closeMenus() {
+  for (const button of document.querySelectorAll("[data-menu]")) {
+    button.setAttribute("aria-expanded", "false");
+    $("#" + button.dataset.menu).hidden = true;
+  }
+}
+for (const button of document.querySelectorAll("[data-menu]")) {
+  button.onclick = () => {
+    const menu = $("#" + button.dataset.menu), opening = menu.hidden;
+    closeMenus();
+    menu.hidden = !opening;
+    button.setAttribute("aria-expanded", opening);
+  };
+}
+document.addEventListener("click", (event) => { if (!event.target.closest(".holder")) closeMenus(); });
+const jobs = {
+  "check-word": () => check(word.cells), "check-all": () => check([...cells.values()]),
+  "reveal-letter": () => reveal([at]), "reveal-word": () => reveal(word.cells),
+  "give-up": () => {
+    $("dialog p").textContent = `This ends the puzzle. Your score will be ${solvedAlone().length} of ${words.length}.`;
+    $("dialog").showModal();
+  },
+};
+for (const button of document.querySelectorAll("[data-do]")) button.onclick = () => { closeMenus(); jobs[button.dataset.do](); };
+for (const button of document.querySelectorAll("dialog button")) {
+  button.onclick = () => { $("dialog").close(); if (button.value === "yes") finish(); };
+}
+$("#previous").onclick = () => step(-1);
+$("#next").onclick = () => step(1);
+$("#now").onclick = turn;
+
+// ----- Keyboards -----
+for (const letters of ["QWERTYUIOP", "ASDFGHJKL", "ZXCVBNM<"]) {
+  const line = make("div");
+  for (const letter of letters) {
+    const back = letter === "<", key = make("button", back ? "wide" : "", back ? "\u232B" : letter);
+    key.tabIndex = -1;
+    if (back) key.setAttribute("aria-label", "Delete");
+    const press = () => (back ? erase() : type(letter));
+    key.addEventListener("pointerdown", (event) => { event.preventDefault(); press(); });  // at once, even when typing fast
+    key.addEventListener("click", (event) => { if (event.detail === 0) press(); });  // screen readers
+    line.append(key);
+  }
+  $(".keys").append(line);
+}
+document.addEventListener("keydown", (event) => {
+  if (event.ctrlKey || event.metaKey || event.altKey || $("#play").hidden || $("dialog").open || state.done) return;
+  const onCell = event.target.classList.contains("cell");
+  const arrows = {ArrowLeft: [false, -1], ArrowRight: [false, 1], ArrowUp: [true, -1], ArrowDown: [true, 1]};
+  if (/^[a-z]$/i.test(event.key)) type(event.key.toUpperCase());
+  else if (event.key === "Backspace" || event.key === "Delete") erase();
+  else if (arrows[event.key]) arrow(...arrows[event.key]);
+  else if ((onCell || event.target === document.body) && (event.key === " " || event.key === "Enter")) turn();
+  else if (onCell && event.key === "Tab") {  // next clue, but never a trap: past the last one, Tab leaves the grid
+    const next = words[words.indexOf(word) + (event.shiftKey ? -1 : 1)];
+    if (!next) return;
+    choose(next);
+  } else {
+    if (event.key === "Escape") closeMenus();
+    return;
+  }
+  event.preventDefault();
+  closeMenus();
+  if (!state.done) at.node.focus({preventScroll: true});
+});
+addEventListener("resize", fit);
+
+// ----- Tabs -----
+const tabs = ["play", "learned"];
+function show(name) {
+  for (const tab of tabs) {
+    $("#" + tab).hidden = tab !== name;
+    $("#tab-" + tab).setAttribute("aria-selected", tab === name);
+    $("#tab-" + tab).tabIndex = tab === name ? 0 : -1;
+  }
+  scrollTo({top: 0});
+}
+for (const tab of tabs) {
+  $("#tab-" + tab).onclick = () => show(tab);
+  $("#tab-" + tab).onkeydown = (event) => {
+    if (event.key !== "ArrowLeft" && event.key !== "ArrowRight") return;
+    const other = tabs.find((t) => t !== tab);
+    show(other);
+    $("#tab-" + other).focus();
+    event.stopPropagation();
+    event.preventDefault();
+  };
+}
+
+function tableRow(tag, parts) {
+  const tr = make("tr");
+  for (const part of parts) { const box = make(tag); box.append(part); tr.append(box); }
+  return tr;
+}
+function drawStory() {
+  const {rows, limits, done, left} = data.compare;
+  const rounds = make("table", "rounds"), compare = make("table", "compare");
+  rounds.append(tableRow("th", ["Day", "Sports", "Ent.", "Affairs", "Error"]));
+  for (const r of data.rounds) {
+    const scores = r.scores.map((s) => (s === 5 || s === 6 ? make("span", "hit", s) : String(s)));
+    const why = tableRow("td", [`It learned that ${r.lessons.join(" and that ")}.`]);
+    why.className = "why";
+    why.firstChild.colSpan = 5;
+    rounds.append(tableRow("td", [r.day, ...scores, r.error]), why);
+  }
+  compare.append(tableRow("th", ["", "Before", "After", ""]));
+  for (const row of rows) {
+    const unbroken = row[0].replace("5-6", "5\u20116").replace(" December", "\u00A0December").replace(" January", "\u00A0January");
+    const tr = tableRow("td", [unbroken, ...row.slice(1)]);
+    tr.lastChild.className = row[3];
+    compare.append(tr);
+  }
+  $("#learned").replaceChildren(
+    make("h2", "", "Five days of practice"),
+    make("p", "", "An AI wrote a crossword from each day's news, and three AI fans played it. The aim was for every fan to solve 5 or 6 of the 8 words. After each day, the results changed how hard it expects clues to be."),
+    rounds,
+    make("p", "note", "Green scores are on target. Ent. is the entertainment fan and Affairs is the current affairs fan. Error is how far its predictions were from what happened, so lower is better."),
+    make("h2", "", "Before and after"),
+    make("p", "", `On ${done}, the untrained and the trained creator each chose a puzzle from the same clues. Every fan played each puzzle five times.${left ? ` ${plural(left, "more test day")} to come.` : ""}`),
+    compare,
+    make("h2", "", "How sure is this?"),
+    make("p", "limits", limits));
+}
+
+drawStory();
+open(data.puzzles.find((p) => !p.coming));
+</script>
+</body>
+</html>
